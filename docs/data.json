@@ -1,107 +1,107 @@
 {
- "updated": "2026-11-28T12:54+09:00",
- "weather": "날씨 정보를 가져오지 못했어요 (HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15))",
+ "updated": "2026-11-29T12:03+09:00",
+ "weather": "안산 현재 3.8°C · 오늘 대체로 맑음\n최저 -2° / 최고 6°\n강수확률 0%",
  "events": null,
  "market": "• 환율: 1,333.9원\n• VOO: $669.79 (약 893,433원)\n• QQQ: $650.99 (약 868,356원)\n• TQQQ: $48.85 (약 65,161원)\n• SOXL: $36.57 (약 48,781원)\n• SCHD: $35.67 (약 47,580원)",
- "hotdeals": "• [롯데온] 난각번호1번 HACCP 무항생제 당일산란 유정란 20구 (8,990원/무료)\n• [무신사] 이니스프리 올리브 비타민 E 리얼 스킨 170mL + 리얼 로션 170ml (11,080원/무료)\n• [카카오선물하기]대구축산농협 1++등심 600g (49,400/무료배송)",
- "trends": "1. 닥터 둠\n2. 샌안토니오 대 la 레이커스\n3. tear gas",
- "summary": "[자동차 부품]\n• 美, 중국차 이어 부품까지 막는다···현대차에 기회될까 - 서울파이낸스\n[현대차]\n• “현대차 70만원 때 더 팔걸”…김구라도 아쉬워한 주가, 지금은 - 이데일리\n[기아]\n• 기아가 폴란드서 출시한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적표 - 글로벌이코노믹",
+ "hotdeals": "• [카쇼라] 마이디어 초톡딜 라이브 할인 유선 청소기 첫구매 체감 (14,900원/무배)\n• [지마켓] 프로스펙스 겨울 상하의, 구스다운 모음 (26,220원~/무료)\n• [오늘의집] 매직캔 히포 올화이트 오브제 21L (40,356원/무료)",
+ "trends": "1. tsmc\n2. mls\n3. 제주특별자치도",
+ "summary": "[자동차 부품]\n• 인천TP 자동차 부품산업, AI·로봇 입고 제조혁신 승부수 - 브릿지경제\n[현대차]\n• 현대차그룹, 美 사막서 지구 883바퀴 달리며 품질 검증 - Chosunbiz\n[기아]\n• 전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝' - 파이낸셜뉴스",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "美, 중국차 이어 부품까지 막는다···현대차에 기회될까",
-    "source": "서울파이낸스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5adDUwUi03dkRfeXN0RGtmMnBZQm1UMUpKMW1qT0x5ZGd2dXNUWGZPNS1ZN2NEWERaeExFZnFHNUNPYWF3LTNqMVZNYnlUTHFRd19iQm40bE1oTXc5d1pTeXFEc0hvSXhqX2c?oc=5"
+    "title": "인천TP 자동차 부품산업, AI·로봇 입고 제조혁신 승부수",
+    "source": "브릿지경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HOVFvdFlQRmFEWXZhZHVMQml4ektheDl4TkRxczREOUZsRHFrU3BVSVNBN2JQR0NnbHktempzU0c4Z1ZSUi1TWGs2bTQ2WDFaV28zX1BBbFdCdw?oc=5"
    },
    {
-    "title": "美 '중국 車부품 금지법' 내달 표결…현대차엔 기회와 부담",
-    "source": "자본시장뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEb2hjWFZhYjhZcGN2X1hsZWZwNmFHT0EzR1o3M2tvZXJEcXlUdGNlSkpCbmd1Y1FFWmZaVXR3YTl2RnRoXzBFdXFPM1JJY1VQbTZHTWxIWk5aX1g0VnlLZXRxamRGTzQ?oc=5"
+    "title": "日 자동차 부품, 전기차 지체로 1위 獨에 내줘… 韓·中 약진에 입지 축소",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTZ3aDExaHZIbVpOX0tkZU00UUZ3Wm9wUl9GRHFqYzZSYU5ka1M1aVpQcWNhTzgtby05TUhYemdiU0VPeWs4RlI4RFdFRHdGZmptSWZrbFVfemFRWVJZY3ViSUc4TTUzT29kOHdYWDc0QW0xYkduYUR4X09HOEZSdUdNZlN3UmV4?oc=5"
    },
    {
-    "title": "미 관세 직격탄 맞은 캐나다 자동차 부품업계, 방산으로 눈 돌린다",
-    "source": "시큐리티팩트",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9remFSckdFZndQV0k3UWJzVDBMbkNZU0NKZG1YVWFQMUVub0xZOVM5TnVKVHBOTzA2TkltQW93RTJKaUx1Q244RTVrN2ZIVUxGRF9pZUN6WmdYT3hobkg2eA?oc=5"
+    "title": "한온시스템, 印 트리톤 밸브스와 현대차·기아용 공조 부품 개발 착수",
+    "source": "더구루",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mOUNCRFk5TWxsVDJtbzYybzVsV1hLbGNrM2lTVnZzd0RZNWpLTWZOQ0JFUDFMNDlpRlBjTzJuSUJKVXM4TGJ0blp6UkdGWjVrdlBkWlpTdWIzbWxyNk45Qzkxaw?oc=5"
    },
    {
-    "title": "노동자 74명 임금 11억 체불…자동차 부품 제조업체 대표 구속",
-    "source": "안전저널",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQXY3ekdLRjVVTWNNdmFXZkEzODBTMk9kazVucEZBb3NJZDdJaFlTLWNfRlRIUkQ0QXBtNGpzLWh0MDk1WmswaDFMUGtlVTg1UGsxMmN3cjA4cHBPRUVxWEc5V2hZYnc?oc=5"
+    "title": "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결",
+    "source": "블로터",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05STQzU0lORHBjNlQ3bzJQTU1DdkdmQmwxbHYySGVFUU9mMlQ4NkF1QWc1NDBIeE9kRHJvWlRhaXB0UmJXYVFzTThJS2JsSkJldGpnUmVaWU9kdXhTNS1xOS1lc1ZVTjJ4VlROS9IBbEFVX3lxTE05STQzU0lORHBjNlQ3bzJQTU1DdkdmQmwxbHYySGVFUU9mMlQ4NkF1QWc1NDBIeE9kRHJvWlRhaXB0UmJXYVFzTThJS2JsSkJldGpnUmVaWU9kdXhTNS1xOS1lc1ZVTjJ4VlROSw?oc=5"
    },
    {
-    "title": "“자동차 부품 하면 일본산” 이제는 옛말",
-    "source": "서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00ZEZXZWpoOHNiSTl0ejNsc3Y3c0U1TXJFYTNEeG9aOXVLTUFGa3VLRGkxUXBWR011cnBSU3pLWVJONndVZVF2ZDlZeWRsZ1haTWfSAVNBVV95cUxNc1NERDBud056NEdxeHh1NWhNWWtfWnpkSW9nWnFmX2luT2tpNGR1dGpVWFg3R1I3TVVRS2N3bEV6Q3phVjZ4UjZxOTdMX3VISW1jRQ?oc=5"
+    "title": "대구 자동차부품업체 대표 구속",
+    "source": "농어업경제귀농신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CVGMtekhUa0dhNFhjM2pBUjNNVDF3bzZLSXY2a29wR2tIM0Q4OUVrZFA4TUVSSE8xankxa2tJUFIwdjk2cmR2ZTJYOXJ4dWhnS3MtNVRqa3NYeUtsak9DZlBrWFpCRkwwdjFz?oc=5"
    },
    {
-    "title": "'50대 女 직원 추정 사망' 인천 자동차 부품 공장 화재 합동감식",
-    "source": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUUFZaHRHM29YQklxQ1JLWnZrTlBMc1N4OWE5enBkYnlQNUliXy1aT0JDTGpNSmhNNWhYeWowLTRJN2dMVk80Y1VnRzV5T2Y3ZUd6eA?oc=5"
+    "title": "자동차주 다시 움직이나…현대모비스·현대위아에 쏠리는 눈길",
+    "source": "핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Q0phS2ZDbV9oZ1hraUVNUS03QmVhbkhhU01ybUhjVmdQRUlDbUF2alBRUE9meG91Y0c2MnYwRDVKVkNpTDNodVlhckwzNHRJQUhmMEFxangtcTJTSWdabmg4TGVDNXJVLXBjeDZnWEpzLVhLdzln0gF3QVVfeXFMT3hDSmFLZkNtX2hnWGtpRU1RLTdCZWFuSGFTTXJtSGNWZ1BFSUNtQXZqUFFQT2Z4b3VjRzYydjBENUpWQ2lMM2h1WWFyTDM0dElBSGYwQXFqeC1xMlNJZ1puaDhMZUM1clUtcGN4NmdYSnMtWEt3OWc?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "“현대차 70만원 때 더 팔걸”…김구라도 아쉬워한 주가, 지금은",
-    "source": "이데일리",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGNCM09oZFdHTW1kU1ZONldVdXNnTmx0Rlg4LXQ4eGQ4Y254OFBNRVlwWGswNG9QU1BQbjFESTBRbjlEdnRKcjI3RDZhTlI4MWt6Y3Y5aGhZNkxQLVFFMlZUR2RxQkpEQTZTUEJXQzZPS0xzMEJuRm5BeGdFUW1lSQ?oc=5"
+    "title": "현대차그룹, 美 사막서 지구 883바퀴 달리며 품질 검증",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSXhXZ2hhOFFYNUVjeEtMY21ZXzR4NEpvSk9ZYi1UNk9VRmYwX1ptcHJnRTlDRnFPeThGUkhjUU5oYkhQX1ZvSF9paU02bVhUWXl4RFRucTVpeU9yemo2aHhhc29abmxTODJzeVJBc29XdFBEZkw5WThIUDloaVllcHZvaEzSAZgBQVVfeXFMTmEzeTZPRkxWNzNwb1k5bDBEVUp3ZDRsS1hvZWYtR200S285WlpxSmlIQkFBV1g2SW9LZ1pWN1pZVjROZTNMQW5acGQwdjV2dFpWQldFUnNoTmlzX2lkcko2RWoyTWpSZDZIX0RLbHJUMDQwdkRfUy1QNzFrSzlhZnh3c2FLUWJzSGM0OS1TU05md0NvZzViME8?oc=5"
    },
    {
-    "title": "\"현대차 70만원일 때 더 팔걸\"…김구라도 '한숨' 쉰 이유",
+    "title": "현대차그룹, 미국 모하비 사막서 지구 883바퀴 달리며 테스트",
+    "source": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaNIBYEFVX3lxTE05Tm5PdEJJN3p0V0ZDWUxiV1l0NGRCXzBZWUpjVFp0LVRmN1pmUFdoMXozNUp0TE1Gcmh4SWRxaU1pZ0I0REI5OWl5cWE1Qll5MkZYR182MXNDSEJQMDlOaA?oc=5"
+   },
+   {
+    "title": "\"한때 100만대 넘게 팔았는데\"…현대차, 중국서 다시 승부수 [최수진의 모빌리티톡]",
     "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uU09mNC1yYkxYdlJ2LVl1eWJPbUtHTGdqYVB3Tk1YWUFsQzlQa3hiTXYxd1huNjdfYWJzdTBqc0hQX0J0UlljY05hUXNNNDBCY3dzbXZEM2oxQQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUi1xWGxJVHlyX2o0alRsUUNaejRMUjZJUDFHdEpEY2hTQm1wUU5DWm1jTzJpMFRHcHNEVVRUM181RVlkTnEtV01Ibl9VbnJya1c4YlhxNU1pdw?oc=5"
    },
    {
-    "title": "중국 권토중래 외친 현대차 ‘아이오닉V’, 870대 판매…후속은 전기 SUV",
+    "title": "현대차그룹 캘리포니아 주행시험장, 누적 테스트 3천540만km 돌파",
+    "source": "BBS불교방송",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fSlllRjRzY3lkemdyOHZTNEIyU2hSREZBUkJ4TGZZaUpieG1hYnZGZVliMThKb3pmZEoxaUdxSzZETTg3RGkzdTVINmthMVltbmdqUG9XVFZZaEhsS2pUeWJuT011eEl5bGVv?oc=5"
+   },
+   {
+    "title": "국민성장펀드, 현대차 GPU 사는 데 1.2조 투입…두산·대한항공도 지원",
     "source": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uRFh6ajdlZmI5MkFOeDJ1a2tCZ25TVFhIWjBpVk1tNWFyRnRuTm1lTGswMjhlbV93emx5Tk5hemZVSF9wRjJfal9xbzZ0NlFSUEhRb1RiYXFyWWwzNHdkaWp3?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQ0xxcUlvOHhqak40VGtDT2RJOVBwa2JTdEx5Qmw4R2V0ZE9SZFAyUEpPWVM2Y29vSUttbjVFWFZXRDBQOVFTY1dBME9HYnoxUzRhTjVzTjE3VTJBUUl5TWF0TmZJaGc?oc=5"
    },
    {
-    "title": "현대차 '아이오닉 M' 첫선…2030년까지 中 신차 24종",
-    "source": "자본시장뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3cWJ3SG16ZHJ2LTdSaUhjdDJFaVdaWUZFVDVSZ0lCbUZEd1ZSYmZ1V2ZoNDBpcXFJTFRHUVZIQTMyM3pDWHRHV2ZzVHRhYUFjMnlmbUZPWlN2bW11ekFncm45enNBWG8?oc=5"
-   },
-   {
-    "title": "장재훈 현대차 부회장 \"중국과 원가 30% 차이… 3년 내 최대한 좁힐 것\"",
-    "source": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFhqSFR4eWJTSGhUMWg1SnNEZkVmc3E1QW1OZUJZWnlpRXZhY3M5Vldpc2ZYUXdBSnRSM0FqR3JiT0huSGwtVGp3cElxSzJmeC1INmREM01MNVpKUmZXN0hYdktZR2VUSVFYWExBVHJYXzJ5Qy10NGhNOWVVcWVPNnpnUjJDRUNhSk84MXB1OA?oc=5"
-   },
-   {
-    "title": "현대차그룹, 슬로바키아에 1조 4526억 투자 논의…EU 원산지 규제 공동 대응",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXFhRmp3YldOQ3R0OTY5cUprQUpPbnVKS0ljcmE3TDJuZF9JS2dGOUtSQVhPVkZjdV9PMU96QTJZS2lDRUpQTmdHZ0c5S3kwS1pHS2w0cldpOW0wSXJaYXkyZzhRU3lNN2JnZ281d1hkTmFUME54bnd0bWdBUF9YcmNuUF9ISm9V?oc=5"
+    "title": "현대차그룹, 美 사막서 '지구 883바퀴' 시험주행…누적 3540만km 넘어",
+    "source": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Fd3N4WmU5STZKRWJJUk00ZmpQZkd5WG9rUlZNay1KQmYzQmVVZ0RXajhiMUlYcWsyOGVNVDlSNXBvWVlOWDJ5M01NNER3ZmM2akx5UC1uZ1JvZzhZQWtjU3dFaDVGWjlsamhZaGRCeE5mWEQzZVZPUNIBeEFVX3lxTE1Fd3N4WmU5STZKRWJJUk00ZmpQZkd5WG9rUlZNay1KQmYzQmVVZ0RXajhiMUlYcWsyOGVNVDlSNXBvWVlOWDJ5M01NNER3ZmM2akx5UC1uZ1JvZzhZQWtjU3dFaDVGWjlsamhZaGRCeE5mWEQzZVZPUA?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "기아가 폴란드서 출시한 도심형 전기차 EV2, 영하 기온서 달린 실제 성적표",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMng1RlI3cEItY1RCQnhMOExwSnN1V1J1cWZJcUVncEtLWlpRX2ZHOE9QS3QydTNlSHFjUy1hNDRCNHhyQnk1X1lOd2cwX2w5RjF3N0VtVVowenBTdjBGNFhCa3h6NDc1Vm5fZlhjSzJ4bUVGdEFpZnloT1I5dU5RQ1Uzdjc1WmUw?oc=5"
+    "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
+    "source": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vRUVac2U1Z1gtdWprTjY0SVo4aTI0NG5Qc1RYS2xzcEVmSWF3cUFxYjRmalItZFpUUTVVUDVWYlBYZk4zdXRlSFVJdy1SQXVpUmRybVB0QWcxZw?oc=5"
    },
    {
-    "title": "기아 3.1조 투입 印 공장 증설 주정부 공식 승인",
-    "source": "한국신용신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hM0E5OUhNRVFkVWFFaU5WbUZyUUpKWjM5OVZsOXhSc19YX3NySXhXM1d0ZHR4cVdlQ1FiNlpPT1dtdHNkVUFHNEZNMW9WVnpwWWFNQjR3aDFPUkhBY01Ma0hlZWZwM0JzTlNj?oc=5"
+    "title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용",
+    "source": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htM9IBYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htMw?oc=5"
    },
    {
-    "title": "테슬라·기아 빼고 톱10 다 중국차…글로벌 전기차 판도 뒤집혔다",
-    "source": "뉴스로드",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82dUJyaVlDdTB6ZC1YaURqNEF0NWN6YUJIakZvVHl6bmJLd0ctdHV4NU9lTFhsRmc5SF9ndVZ4Q19pTE9VQjFYVUozT2dZVjkxU1lxSXV1cU9wMVNDSGVGY21pRnRuNVBDamhkM9IBb0FVX3lxTFBobk1PdEROeWVBVEgzVnlEVTc5S3M5YnljWnd6VVV3eEZpYk80X3lfTi05QVU3OEQ4b0xUZ1duYkNUOXAwbndRUjF6WURXemxBSHhmX2lGUFhCZC1tU29Ceng1aWRUR1JJaG03UFZnaw?oc=5"
+    "title": "[세 번째 엔진, 정의선] 호랑이코 그릴, 기아의 새 얼굴",
+    "source": "글로벌E",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mdUpBNUdiU1diWk5BMjJaVk9kWjFINGpTN1NJenVGM3BUNUdTWXVweU82QnJLWDBXU1BHNzM0UGFUVjJ1Y1RZbHNPUXZnS1ZQUnY1ZlZLUHBNd21OSDIwdU1vRnU1QjdIMDhB0gFvQVVfeXFMTTlwa3VaLWFZRjdfRG5DTHBrQzJsN3dlcWlJT3lqOVhKT3lQSUNiRFdFV1JwdUhTeV9FX2NxNTBWVUxKOEhadExjbVRWc0ozaUF0OGs4ZFdpVkpUM0VUSHIzbEpJZjdabzFJek5Nc1Nr?oc=5"
    },
    {
-    "title": "현대자동차·기아, 3년 연속 안전관리 최우수 연구실 선정 | HMG TV | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcy1HODlyeFExNVhuYkdlV1YtTklrWFdPZVdFdXd3emh2UWYyMzUtM3RSWmJpb19FcGZWRGpvYjVpUTl2TU9rNGFPaXpaRmpvbkpyLUtaTmRxLUdaeHNXcjlHbFUwNXhtUXpQZVlRQnFtb0JXOFRuUG1qWXQtT3Z5cWNsNXRkREFrSnJjbThxVVZnYzdnUkVj?oc=5"
+    "title": "현대차그룹 캘리포니아 주행 시험장 누적 테스트 거리 3천540만km 돌파",
+    "source": "연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xMFVOcTFzSmpqaU5pXy1ISDFKcVpXSnlWazFwN3NGeU9rbF9KRzRETXpVeGN3blFVZWc0Q0ItcHE2VmVKVkc0RXZEdHNSb283Vjg3eWdpZnh0Zl9jRGE2TWhqbGxBZGRSbzZ0ME44b3J1Mzl3?oc=5"
    },
    {
-    "title": "[오늘의 부고 : 11월 27일] 김익환(전 기아자동차 부회장)씨 모친상 外",
-    "source": "뉴스투데이",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BQm9SQ1Ntd0c5bW1HUVh2MVFEd2dSRURxNE9zS0czMmVjZ1hDbnA1aEV4MElnREZSV1lRTldwOThvS1pjMUtfaDhYanJFWnAwQVg2aGR1bmdGeThPUWc?oc=5"
+    "title": "이규복 현대글로비스 사장 \"해상운송 효율화로 현대차·기아 가격 경쟁력 강화\"",
+    "source": "아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2NpRWd1M21zQWhQTzMzQ0toVTRENG1WSURDV2p0RnFrZ3BLWWZua3d2cW5JdUY2LUVqbTFGRFhsLTJxZGxNaWNlQnRRRWEzU1FmejN2RDRrZDlmQllKRTl2bDFlRWZDd1dJUHBITGRZOXRHWjFDWHo2Y3RzQjZTMjNR?oc=5"
    },
    {
-    "title": "전국금속노동조합 기아자동차지부, 오산시각장애인연합회에 2천만원 상당 점자인쇄기 기탁",
-    "source": "뉴스파노라마",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZ3pRblVLSkZpMmZFZENfcElpMW9pOEtCLVFaYkJoWE1JTU9HM2tGYUdLV1ZtU1pRNGpvQ3phRjZacTJGV3NYRHRHbVY3azlYMnpVVTkwNU9NMlIxcE8xdFJCNlhHT3pIZzNINExRQQ?oc=5"
+    "title": "현대차그룹, 美 사막서 3540만km 시험주행 품질 검증",
+    "source": "스페셜경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yWmxxeWFMMk1HR0pPNjJYcFM2QjdJd3lsYlFrVEVnNXlGMEs4YUp0RlhKZHNPNDJYMDNkZVNqbzJtTE5kSlU0OC1DWEFILXUtZ09qWVhWaUhON3FPVXplZ3NHQlZSY2FKQW9VaQ?oc=5"
    }
   ]
  }
