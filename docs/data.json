@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-04T20:03+09:00",
- "weather": "안산 현재 6.8°C · 오늘 흐림\n최저 -0° / 최고 10°\n강수확률 2%",
+ "updated": "2026-12-05T12:39+09:00",
+ "weather": "안산 현재 6.6°C · 오늘 강한 비\n최저 3° / 최고 9°\n강수확률 100%",
  "events": null,
- "market": "• 환율: 1,322.1원\n• VOO: $679.48 (약 898,340원)\n• QQQ: $672.16 (약 888,663원)\n• TQQQ: $53.67 (약 70,957원)\n• SOXL: $47.62 (약 62,958원)\n• SCHD: $35.59 (약 47,054원)",
- "hotdeals": "• [스토브] (무료배포 11건) 네이처 외 (무료/무료)\n• [네이버] 반스 토들러 어센틱 엘라스틱 스니커즈 (17,000원/무배)\n• [롯데온] 국내산 청송 부사사과 4kg 중과 18~22과 (15,310원/무료)",
- "trends": "1. qwen4 35b a3b\n2. 문현빈\n3. 김건학",
- "summary": "[자동차 부품]\n• '무역의날' KBI동국실업, '2억불 수출의 탑'…자동차 부품 수출 23%↑ - 신아일보\n[현대차]\n• 현대자동차, 서비스 온 유어 데이 론칭 | HMG TV | 현대자동차그룹 - Hyundai Motor Group\n[기아]\n• 데이터로 움직이는 자동차 공장을 만들다, 기아 제조데이터전략 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹 - Hyundai Motor Group",
+ "market": "• 환율: 1,322.7원\n• VOO: $669.37 (약 885,376원)\n• QQQ: $654.41 (약 865,588원)\n• TQQQ: $49.39 (약 65,328원)\n• SOXL: $38.20 (약 50,527원)\n• SCHD: $35.71 (약 47,234원)",
+ "hotdeals": "• [네이버](네멤) 풀무원 김치왕만두 1.4kg 3봉 (23,310원/네멤무배)\n• [gs샵] 여성 미디/맥시 셋업 6종 택1 10매입 (11,900원/무료)\n• [현대홈쇼핑] 경동나비엔 숙면매트 카본 (212,000원/무료)",
+ "trends": "1. 오경미\n2. 이찬원\n3. 보이스 피싱",
+ "summary": "[자동차 부품]\n• \"中에 밀릴 순 없다\"…토요타·닛산·혼다 '부품 동맹' - 더구루\n[현대차]\n• '톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다 - 머니투데이\n[기아]\n• 데이터로 움직이는 자동차 공장을 만들다, 기아 제조데이터전략 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹 - Hyundai Motor Group",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
+   {
+    "title": "\"中에 밀릴 순 없다\"…토요타·닛산·혼다 '부품 동맹'",
+    "source": "더구루",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xNWQ5cEdpSm1fSy1VZzJ3dFBraFBpamJSREtONV84TzBwdkI2bVNsUTZ4bm9sLUNJdVZacWZJeUJwX1NaNWw5WGlraXE2aDZZM3hxZUc0ZnJxY0JqTThMTE9Zaw?oc=5"
+   },
+   {
+    "title": "키르기스스탄 중고차 시장, 한국산 자동차 수출의 새로운 기회",
+    "source": "뉴스비전e",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CakRVQVRFWk5JZENUWnJmNEl1Z1dIWDlnT3JhN0NxQVl0NzJScFphVVNWR1RJRzVDZWdJYXU1UXlyc1hfNkE4bnlqeWI1WGJfOE5JVE4zaEVfMjZLY0g1cEV4SXBQNWs?oc=5"
+   },
+   {
+    "title": "마일레, 'EV 익스피리언스 센터' 오픈…보증 끝난 전기차 배터리 진단부터 하체 정비까지... : 네이버 블로그",
+    "source": "Naver Blog",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbXkwNFFRMFV5QXFwbExKQmtrMERGZHdncU5NUU90MUpwT09NdjZVOFJRMmFoVTZ0eG92SlBCYTJoYXZscVBZRDE1bW5CaUFhcGlPTlRjR0dsdzRIZWVOOW9NN1dMeVNMVGxuV25wQXRyNW1nWE9SWjZOMjRJWnV4bFYxakxrV0RsOGtVWXhEaEw5MFVDN0Q5OA?oc=5"
+   },
+   {
+    "title": "[심층진단] 한국 전기차 산업, 보조금 중심에서 기술·생산 경쟁으로…2030년 생산 200만 대 승부수",
+    "source": "뉴스밸류",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iNERMOHNwdV9QMFMySVZWcUpkTzVfRVNfRklMNVRrSkwwLVhHM1BFWGFESV9JR2tqM20yV0M0Y2NfcHF4WnZoNlIwOE9nelJYaVo0YmJUdFZOSlNPTTVTTkNrandQREUwbUE?oc=5"
+   },
    {
     "title": "'무역의날' KBI동국실업, '2억불 수출의 탑'…자동차 부품 수출 23%↑",
     "source": "신아일보",
@@ -17,59 +37,39 @@
    {
     "title": "김해시, 자동차 부품기업 12곳 미래차 기술개발 성과 공유",
     "source": "중도일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxN1dsaVRYZkh1MlBBWXBMQS1iZ2tlOEJWT29oLUhGemZXRU5xMlVjbjUzdzEyN3FRdzBqcmY3QWZraWNleFVhVGFxX0xTSXV5RG1GeWFTbDEyYlBUYUhkWFBjLS0?oc=5"
-   },
-   {
-    "title": "한자연 “車산업 인력난은 생존 문제”…부품사 외국인력 도입 정착 연구",
-    "source": "대한경제",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83dlM2WENuZ2d5WUZmMk1DQWp6aHFTV0VwSk9SMUtibGRjU0o2TW9Xc29MdmN2dGx6VE10M3UtQlhNdDUwOFlXaElTN1BvaEpoNVdLeUwzV0tZRHliV2RkMXNQRzgyaXUyVlMzRkZkQ2xnQkVS?oc=5"
-   },
-   {
-    "title": "JLR 코리아, 7일부터 ‘겨울철 차량 점검’…부품 최대 30% 할인",
-    "source": "미주중앙일보",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PdVFZZlBaeVRadldkVUZKdjNBcmppZjRIVVRob2wyQ0JQT0NZVy02YVNrU0F4cTVpLVY1T2t1cmNxclVpWkprYk1abHRJcWk3UGFZcVYySExDcEllelJERXVn?oc=5"
-   },
-   {
-    "title": "김해시, 미래자동차 기술세미나 및 기업지원 성과보고회 개최",
-    "source": "경기뉴스원",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05S2ZBcXdnT0hMb1Z4YWpCdGgwRVdpS19KVHN3V2h0VTBKWDYwU3FaNm1LSGJxVDNJTXgzaHRkekFWdzRMZl9GUjRlejhoU1o1NEt6TzlSdlpCclFybzJpWjVQMA?oc=5"
-   },
-   {
-    "title": "KBI동국실업, ‘2억불 수출의 탑’ 수상…자동차 부품 수출 23% 증가",
-    "source": "뉴스플릭스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qZVZya2JBaFJBVXFuN1V0VGNoTzZmWjhQOU00N2hBUHRSVnE2QndvblllTU5uWUtsMUx0RUphb0cxMF9tU0ZhM0tsSmladnYwNGE5eG8wUHhCd3pmc1NyM25hNFg1RXBVeWQtVA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRVhsNFZNcWtGMkNyb0VEamp2UU50YWhqbzBFcXJkdDhCSVBaei1iOGxXZ3IwSXI3eUFKTUNGMHFocDVsaThsT09pUE94RldoSFQtN2pJekVwVWVNRi04RWFQWQ?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "현대자동차, 서비스 온 유어 데이 론칭 | HMG TV | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUdTemx5LWZFYktaMWM4TXhuWVdPMk1TWlllVlB1RG1aQWdxdXZUWkRoaUFITGo5Z2x1RXNhdXNjTWN0VE9oWmRPQ2VzZERRNFRmTWJaanZxUWRDSnlCRWF1aGJ2NVdQSEREY05FQ19vUzJtejFQaF9wZVpVNnIzcWw5VzBLUFdqWGM2c0Q0RUlZN1ZuVF9LcjVyVS0?oc=5"
-   },
-   {
-    "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화",
-    "source": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5"
-   },
-   {
-    "title": "울산시, 현대차에 4대 분야 공동협력 제안…자율주행·수소산업 등",
-    "source": "국제뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TNWF6d3AtWjl3RDcyd1ItTlNfREdWX2xOZThiM2IwQnVlWk9lZVAwZFV1Ym9pbmVESUVUX3dneVhjc25FY0xPSkU0by01akJvejd0R04wZUxSWm1sN0xhc0dNWlJ1UnVxVFdkbUVn?oc=5"
-   },
-   {
-    "title": "농심, 원부자재 비용 부담·해외 매출 둔화…목표가↓-현대차",
+    "title": "'톱3' 역사 시작된 울산서...\"새로운 미래\" 현대차, 전기차 시대 연다",
     "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoV3V3RUJXUnFwWkVzalM1QlYwMzM3Rm5rX0h5YTVxazJrdnBUaUNrU3FLY3hkQmRPck80cEJsamJLYmhxZXhsbjU3b2doWF90ZVREMll5bXZHWjB2TWtIUHZveDM2dWZE0gFuQVVfeXFMUG00V0xBNjlpelpPLXh1M2dCSkEzZ0ZqYldPSkJLNnp6a2pUWDY0Y2dKWHdyTFZpN2owUmtGOGxrVWFKWEFXQkxaSWlNeEFqZ3pQQk5MMFJvUlVWb3dqV2dsMTRDNnFzMXBWZFRpMFE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Q0U2MWxiZmI5RDNTVlJ6bFBkcnItN1NLZ3lJSTB4cUNOMTdHUTJxVWRlN3FoTDBORi1LMzRUaFBEdmRCX0VtdElNNFJKUkxaX01fcVN2UXFCNk5OYzJwZXlYNTZSZVhtMEpwY9IBckFVX3lxTE1rOUtLcmJxU2N0T3dOcE9BcHRUMk10M3hJUlhqalR2eVJTN21KdjRvbmxJUzZXLVBUNk95anNXNHdFZV93MGdoNUVMV25TWGcxamZQeTZabnVpdHo1dVptOXFQTWFFSlJETDRsNGdGbjZTUQ?oc=5"
    },
    {
-    "title": "울산에서 확인한 현대차의 ‘저력’",
-    "source": "ER 이코노믹리뷰",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DR24zZkphTGhwdUhxRVRaVWt0MEtBajJtR1BWdDlPejBpOGRoWG5mQ0hDRnBlQVJqVmJNcUFHNWlGb1hWdVN0bDVBNEJZdzZTUGNhQ1NQREk1TVUzSDFtOW40WURnRWk3dER2Sw?oc=5"
+    "title": "현대차, 새만금에 9조 원 투자…로봇·AI·수소 거점 조성",
+    "source": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMXZQQXVHSFFDcDRiUzI5M1VXanl4RWJURnU4bmt0ZHFGODR3OENFaGN2c2NJQ0xqRExSTTJCRVl2Zm1qQThRSkRBOVJveWlQTkN4NlpFSzA4TGI1ZC1JajRQLWV3dw?oc=5"
    },
    {
-    "title": "울산시, 현대차에 로봇훈련센터·자율주행 실증 등 4대 협력 제안",
-    "source": "울산저널i",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdXRnMU5BVzZlZ0l0LUtVSTd1dG81REFPOGlNWHJiaV9lTGJlVmppMkVWTjJ6OGR0QTdZVHhPT2RzcmJ6dy1HU3JfWERKbEtzcEN3ZlFHNDlEZGN5SmVDVnRGaTlXMjVWM0FVWXhEY2ZZWms?oc=5"
+    "title": "현대차, 인니 7인승 전기차 ‘네이라’ 사전주문 사흘 만에 세 자릿수…연내 1000대 목표",
+    "source": "더구루",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSM0Q1R0JobzhTNUptUnRTTjM2Y0VJcnprekNkZHBERzZNRVUwancySmMtaVg5aWFmX2oyYXlMbjFycnVMbUdDSEtWdmExZzVqaGZueWxoRktkZWFrbmc?oc=5"
+   },
+   {
+    "title": "[정의선의 새로운 도전①] 현대차, 58년 울산 생산기지 재편…세계 제조 표준 도전",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1g1MlBHLUozZ09YQTd3UGo2VEtKdzB5Y01VNTBLMUxmXzgxLXV6OURaQWxFaTVOdmdxaUtJWnNhaFA0WU5lekEwM29mOXBJaXl4a29LUldfNkJyS0J0MzNJR3BPM0JsUlFzVnlta29yWGs3MjE5WHZlOXFGTFQ1UmxMc1A3UQ?oc=5"
+   },
+   {
+    "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVliRmREZHExdWJPaWgza3NLM08yUVY1NU1Ia0VHa2RYd0U1TXlweFJlRlNDbmZmRzZsTHFjLXBHb2dHeUNqaHlYN09CSGNXLVQxREJkTXJRUQ?oc=5"
+   },
+   {
+    "title": "현대차그룹 싱크탱크 “내년 중국과 경쟁 더 심화…글로벌 수요 1.6% 증가 그쳐”",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52THVKQU9OcHZwTWIxRzlkQVV0UEVZbldZaHpFM2VhTUdlTDBNVFp5X0lrTEpGVXpZRTdMZ05PczZxcEc5bXIxNzVPXzlJbU9VS1VDTldEYw?oc=5"
    }
   ],
   "기아": [
@@ -81,27 +81,27 @@
    {
     "title": "[세상 사는 이야기] 정예림(37) 기아자동차 해나루대리점 카마스터 “자동차 영업 현장에서 사람 만나는 즐거움 느껴”",
     "source": "당진시대",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TM0w3OGhBVlBheV9rbzNTTzNtVXNTMXQzRDhpSWdmVThDSW1KMmg0ekZaT2c5RElKVE1TQ01oYzEyVnhSbERIbmZ4alZ1VHNJUFhfTTBnVzUxN09jUHNGX3djdm9lblE3TFdj?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qbEdweU5kSjEzVzYyaGxVN19JSnNTNldHemlTQTZ1MVB0SmRBWUYyZXJwNm1oTllad2toOUZmWFhUcTFhTjNJUXU1cWR1Y2xlaDJrVUUtNWQ0UnliVmhET09CZlNqY050X2dQb1VGcw?oc=5"
    },
    {
-    "title": "큰 차 좋아하던 한국인들…준중형 이하 車 등록 20% 늘었다",
-    "source": "에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CVlR5RlRVV0Vvbkl6VWl6Yy1UM191SmFYaGdheHdFdGh0YTFxYktTSUlVcWtOSThTQ1d5SXAxdS1RRVkxNF9pXzE0anZMM2FMWFMzQld2OUdCNGM?oc=5"
+    "title": "현대·기아 등 5개 사, 18개 차종 94,584대 자발적 시정조치",
+    "source": "교통뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13d0ZRdGh1STFfSmdzdnY5UGJPQ2NXWmNqd3BSYV92QjRCSTA3bF94Y2FTTWlVTVl3dVNaT25nNDJSaGt2LXptdGF6a2RhSHJiRWZPUE5EOHQxeVFaN3FmaHc2RHZlS1dqRGdPUA?oc=5"
    },
    {
-    "title": "치열한 집안싸움…현대차-기아, 올해 내수 격차 1만8000여 대",
-    "source": "데일리한국",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JT0pPdXlqbHBDYy1uOXF6c19xOFVjazVrSjFQLU1pdWhiVHdhTkI3RHBNWlFEZTN4eGgyVzhrQWoxMnpDYjk1SUIzUmxNOS1FU2FHZ0g4U1BlRHFkZzJXX2Q3dXpudjNBM0pBdlhPWdIBc0FVX3lxTE01MDR5WWZ5Wk9KR0pGdTctQ3dBS2dUWGtTcDEzc0hBN1NxUmhGYzQtNUN1dlVGMVlCYlh3Ymg3TEE4clAxX0FRQnVOWnR6ZHdualE1NGo3bnh2bTdjSW05RTItd0V4UjdXcnpIVFM5YXJoa1k?oc=5"
+    "title": "[단독] 현대차·KCC글라스, 차량 유리에 디스플레이 심는다",
+    "source": "www.ebn.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CbkZVQklKYU9NT0ZNajgxRWtybF96SDhrOURnSFVpc0ktekt6eHExYWhtYlFVYTRWSWlJemdaUHBZREZ2MG1jZUNUQXNUaFh2d0pPZ1AyWjBEM3VhWGFpRTJnM2ZySTNx?oc=5"
    },
    {
-    "title": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5X9IBYEFVX3lxTE1LcjRMQ3JRODhjaEZvd3ZzRS1sdERQVFR1Rk1ZRGVKbkF6U3Y4bDI2bFNxQ1RraGpLQVdtbFk0TDZYT2FRYjZmUndMRjVkckZZTWRoNi1CeGZPRUx0Vkp5Xw?oc=5"
+    "title": "“악재는 주가에 선반영”…세액공제·대미 수출 업고 반등 노리는 자동차株",
+    "source": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMdU04dzdhVTFDbTAtZUhILXlnSXYyR05uckdDb1JBSmxIcjBLMHIzN0UtVnU1ckNlNDBxOFVRcW4yX2QyUXI0YlpVazllY3V0czFDNA?oc=5"
    },
    {
-    "title": "“2042년까지 중국차 못 들어온다” 美 초강수…현대차·기아 반사이익 기대",
-    "source": "더드라이브",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tN3E5d29POU1nMm8zQ0RMS0wxOHdnQ1VGXzJYdmdSX050T1JQdURxYWNCSXRDa1ZDVnBaQmdaeE8zd0JPYzM0azdRamNPMnBNek9FLV9xY3AzazE2TTZHVnplbnpheWUybTJpR01TQzbSAWtBVV95cUxQVzJHeFluRnQ4MmR6cU1tUjdiUEFleXJZN0lFd3B4cmEtMUN3eDNUV2lSZnp1STZCaFhWWFJBcGpwNnZTMWVvS0JhMnUyaEVKNXRxSWd5RFc2cmN5enRfT0VfTWhldzVVVlFlWQ?oc=5"
+    "title": "“연말에 한 대라도 더”… 완성차 5사, 12월 내수방어 총력전",
+    "source": "IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yUnFYT0FUckhMbHFhUW82cjd2NHFLc3c2c3dFVFVSM1B3ZFhVcHRfMm9aZWN5elhmZXlEWFJRNVRIUV9hOUsza3pUVW16VHlPUl8yMWo5VzE3N2djUVBGZ0VMRENHMlIzRXQwY3RMelHSAXRBVV95cUxQdUdBZ0ZqLS1HTHd2bC1KcS1xYjNIMmozVmxJMG9weVcyTGZnMFN5RWhOUVRuM3N5U21TR2g5LWRvZzdkUXhpSXN1YXA4WEp1UzJydEthUDdSYjd3c2JSZ21FU3ZRV3FEOWw3MzdLOF9DSkNVMA?oc=5"
    }
   ]
  }
