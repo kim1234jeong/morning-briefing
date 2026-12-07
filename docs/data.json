@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-06T12:15+09:00",
- "weather": "안산 현재 11.1°C · 오늘 이슬비\n최저 10° / 최고 12°\n강수확률 98%",
+ "updated": "2026-12-07T12:30+09:00",
+ "weather": "안산 현재 11.8°C · 오늘 비\n최저 8° / 최고 12°\n강수확률 100%",
  "events": null,
- "market": "• 환율: 1,322.7원\n• VOO: $669.37 (약 885,376원)\n• QQQ: $654.41 (약 865,588원)\n• TQQQ: $49.39 (약 65,328원)\n• SOXL: $38.20 (약 50,527원)\n• SCHD: $35.71 (약 47,234원)",
- "hotdeals": "• [우체국쇼핑] 보성녹차김치 얼갈이+열무김치 2kg (7,900원/무배)\n• [네이버](네멤) 풀무원 사계절아삭 김치 10kg (38,930원/무료)\n• [네이버] 뉴트리션메이트 비타민C 3000mg 60포 (5,190원/네멤무료)",
- "trends": "1. 방탄소년단\n2. 육아휴직\n3. 남대문시장",
- "summary": "[자동차 부품]\n• 디트로이트, 자동차 기술의 새 고객 찾다 - 한겨레\n[현대차]\n• 23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상 - 한국경제\n[기아]\n• 기아, 네덜란드서 폭스바겐·토요타 제쳤다…모닝·EV2 쌍끌이 - 더구루",
+ "market": "• 환율: 1,314.5원\n• VOO: $669.37 (약 879,873원)\n• QQQ: $654.41 (약 860,209원)\n• TQQQ: $49.39 (약 64,922원)\n• SOXL: $38.20 (약 50,213원)\n• SCHD: $35.71 (약 46,940원)",
+ "hotdeals": "• [하프클럽] 닥스 남성 블랙 로고장식 양가죽 장갑 (34,500원/무료배송)\n• [로지텍 공홈] 로지텍 G915 X  (149,000원/무배)\n• [지마켓] 하림 닭가슴살 100g 4종 5+5팩 골라담기 (20,620원/무료)",
+ "trends": "1. 전주시의회\n2. 게임\n3. 야구",
+ "summary": "[자동차 부품]\n• 케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주 - 에너지경제신문\n[현대차]\n• 현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group\n[기아]\n• ‘The Moving Room’ 국내 어워드 2관왕 | 인포그래픽스 | 현대자동차그룹 - Hyundai Motor Group",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "디트로이트, 자동차 기술의 새 고객 찾다",
-    "source": "한겨레",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMnhoWFVCYlk4ZTNHYVR3aW1EZEFZWlRuUkFObGdSbzdiYm90bi04QmVXc3MyQjhVQUJnLWh4UFNjbi14YmhrNnlkTFJ3V0hiTjlGdjBqbHkwa1lGR0QydWtHLU5XX0tqQy1jRS1lTlJIZw?oc=5"
+    "title": "케이엔알시스템, 현대모비스 인도법인에 94만달러 규모 시험장비 수주",
+    "source": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPaTRkUFJHNWY1eEc0Y2lRaHBfODdyclJfOTZEbU41WWVZMGFwTjlzdExCcFBxdTJPZGh2WEZRa2Y5Vl9XSk1qa3doOEgwS0FhWWVaQ0x2eWoxaVBLa2l1LWhldw?oc=5"
    },
    {
-    "title": "\"테슬라보다 싸다\"…전세계 놀란 '4600만원' 중국 車의 비밀 [최수진의 모빌리티톡]",
+    "title": "[해외브리핑] EU, 자동차 탄소배출 규제 완화…韓 부품도 역내산 인정",
+    "source": "ESG경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByczdvNHh4NHRhancwcVVia0NIYk1Rb0RLQVpGd0FnZUQtNWpXM3RxNVJEZFNwTnBCSFRhSFV0VGdMZ09rUHRCODg0c3h6c2JYNUxaczVGUFZqbGloZ3N4TmdQSjhaaTdZa25ZUg?oc=5"
+   },
+   {
+    "title": "\"중국산 없이 가격 못 맞춘다\"…공개 반발에 정부 '발끈'",
     "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tWU00WjRTb19xcEFESlhvM19zMUwzRmdLNFRUWmJ4OXk3clhaZmo0WkNOMGs0QUZZRGJrZnRwNjZmUWNZdkhhaDJURFRueDNwYW5jZ19qM3BnUQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdXZtU0Nxakk1WmRDVkpPYlozY19zVWQ4UkMtZW4zaUhIalFUemY5QndSVmJPUHJxNEllX2xCUkg3ZU9yTlNEb2VHamNLN3RxOWFmbUZGZjhjZw?oc=5"
    },
    {
-    "title": "40년 車부품 기술로 로봇 만든다…티엘리우 \"월 5만대 생산능력 목표\" [오토메카니카 상하이]",
-    "source": "파이낸셜뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wdnpuUWFKNFAycnJCZUZHOXdhN3drbDRCUURmVWlwMDRxRVNHanhrRXozMkJDdV9UaXF2dnk5WlFPRnIycGd3c1BPWXM3b1NyQmppSnRQTklJQQ?oc=5"
+    "title": "\"차 반도체 전략품목은 국내 육성…선별적으로 내재화해야\"",
+    "source": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVUmdZREVXS3Fya1hlcDFXOExNNEZKaEMtbkxubWZlTUZNanB5NFVjUDR3RXZtWUlQdXVVUlFlcWZLSzVsV3pVT1FNOEQxZkFLWGRkU2FwZ25uc2ZnSGlDVdIBYEFVX3lxTFBVUmdZREVXS3Fya1hlcDFXOExNNEZKaEMtbkxubWZlTUZNanB5NFVjUDR3RXZtWUlQdXVVUlFlcWZLSzVsV3pVT1FNOEQxZkFLWGRkU2FwZ25uc2ZnSGlDVQ?oc=5"
    },
    {
-    "title": "미래차 전환 6.1%·채산성 악화 40%…대구·경북 차부품업계 ‘이중고’",
-    "source": "영남일보",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cGt6N0lvcmtMaEExRDlmYW1lWGlKRncwY2F2QkFnT1lLVFdmT3l4RzhfYnk4eHhHaTcwQ0dYUldBbjBqZ2hhVHZuVFNaVEdWd2xkcHVXYjgySGItd19rVmRjLXdTM3N0cWJj?oc=5"
+    "title": "자동차부품주 상승 '부르릉'… 아우토크립트 현대모비스도 뭉칫돈 유입",
+    "source": "핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yQXV0VGs3UWlZUWlEdUFfc1hQVktrcGZkOXJlOGpicUg0aTZ3ajBkMHN5WGRVQlJLTW1jaWE4b1oyWjhWVDZwaWpWdDl2NFJkazFhRUduelZ0TGppcGtuaXJyaDUtOXk1ek1lUUhEdmlySjDSAXdBVV95cUxQZ3RsMV91UW5JcUVKZnNSMlZMQ1JadVZDNWJQRjc0ZXo1TkdVdkRtTUtodHdEYzczNVNUamtIdVVjYTEyV01rOHhNbzVGeURjd3E2T2RGRXZOWm1tMmVwR3hQNkp2dF9FcGFCZV9oUDRzYXV0X2dDRQ?oc=5"
    },
    {
-    "title": "르노, 유럽산 부품 70% 규정 연기 요구에 대주주 프랑스 정부와 정면충돌",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkZZOUIwMHMwQlR2azJTa2t5bFlFa1h6LVhWdWpIVnZqVXdkNmZDdTlCQzRseks3RExFWFpWUFlXamNjZzF6YVFKa0FPcEV6NHVmOTAwZ3MtUkptdGNHQ1JfdWJfTDljcXBpNFBJTmFCVDNSODVSOUZwY1pFREZwcnNxemQ?oc=5"
-   },
-   {
-    "title": "[CES 2027] 현대모비스, 로보틱스 핵심부품 공개…모빌리티 넘어 피지컬AI로 확장",
-    "source": "나눔경제뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1naXhxSS02cXMzU2p3X3hpZG5xVm5mYThuWGNoa1lGUG9WWEx2VnEtSmRCQ25Ed0k1NDZXQllGcVVBdk1hblk2WWlVWnhSVzRBYTdIZXMtT0pRVUxZdGI3Qk5pb0lYUF9iVFpPVA?oc=5"
+    "title": "[단독] ‘중국산 부품 무단 납품 의혹’ 현대차 정의선 회장 등 9명 고발",
+    "source": "세계일보",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkOUhESDVpSnM3dVJaUEtvUWc0OVI3aF9aVnVvTl9SOXFfVm01bDdiaHBreFplYjgtSy0xTUtwc003aXdzVWNkV1JHemRKcDlyZlc5TUVfU1TSAVRBVV95cUxNYV84RUU1VTNreVkxcjl1UHl6Q25uWjlQR1EtaW9sUDRxUmdIUTVlbzdCdEZ2bzZVczlGR2tTM2tITEJVZnZkRGpJeFBOeFBaWlhSOTc?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상",
-    "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS0RHdHZMdm5MRGtWV1BwY3dBNGhUX240U1JNQWJLcUJxZHN2V1JKWG9jSGQtODl3MXZGTEV5UUVRaTBxbk5odjlwdllZRE5ndm9XbWJlQjdDQQ?oc=5"
+    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상 | 뉴스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGpRa0NBYk1tc190eV83bmpXN0QzLTJyRklndDBSOHFTY2NhNkNJcHlYbEh3WGhFVW00OHFlYlFENVVpTXJmcHM4ZkJvVXVSZWdiMTJ6Ukx1eVp6QktqMkxwc0RkdTVqaUgxTkN3Sy1nM2YxeUZNTTVqTUNsUGw1OHpfWmpkREkxcnd0UDFWbw?oc=5"
    },
    {
     "title": "현대차그룹, PV5 기술 스토리 영상으로 국내 광고상 2관왕",
@@ -52,56 +52,56 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DMkNuWWRGaWExbENPR1R0ejBTdDFrcVN4eGd6eVpYVWkzUktIeW0ybjJ1Zm1iQVZfY1F6a3FiZWNRWEtGQ0lSX0ItM2hlbm1IUVlMbTVha1B0eHpkbHEwTEFfUkFfT3ozc0N1ZtIBckFVX3lxTE01TklnbWVVLVNIcUJZWUdRa1JjS2NFVHBWa1h2ZFpJdUIwRy05N3ZBWkYybWZOeW5Jd2ppNHJjRjQtblVOQzNlVzE2VHd1LUxuVXl5RTQyZWQxYWZrY2I1VHJfTndMeWxCRlJtT3ZiejROdw?oc=5"
    },
    {
-    "title": "23년만의 가족여행…현대차그룹 '더 무빙 룸' 국내 어워드 2관왕",
+    "title": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
+    "source": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZFVsS1RwaUVsTzQwTHdVaGRTeDZxa2tEaUxTdlVkVG9VWjlwVmlYbGU3MW8yc29mYV9FYVc3T1NWZ3owNjBMbzlaZjJ3b1dld09fTXVB?oc=5"
+   },
+   {
+    "title": "현대차그룹, 수소·에너지 전환 시민참여 성과 인정…공공브랜드 대상",
+    "source": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVGRhZThROTB1VU1TZHR0RWhVSkkyd25RNlNqTVlGYzFXZEhJQk9naVE3bGNnNE90UTNOQzdTVFVSSHhBcXhhclZvQUNVeG9kb0dOTFZSVUpRRmRs?oc=5"
+   },
+   {
+    "title": "현대차그룹·구몬학습, 대한민국 공공브랜드 대상 수상",
     "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OMnprOVhQZWxSeTlsejZPZjdXek9iaUo1VVpuR0dWSFJMbUFCY1g5RTlhUXlvMjVoSVZwdENheXlPM29JYTVhakl0b2w3d0I4QmVVb1N4M2VIRkJmZmNBZ9IBYEFVX3lxTE9OMnprOVhQZWxSeTlsejZPZjdXek9iaUo1VVpuR0dWSFJMbUFCY1g5RTlhUXlvMjVoSVZwdENheXlPM29JYTVhakl0b2w3d0I4QmVVb1N4M2VIRkJmZmNBZw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMGltVEpBSkpQQWt5YWxlSUhhNGxNdUE4enJOdUVQbEVoaERDN3Vwd1UzdVI3Y3ZIbHdvNjBSZ0FFMzlITk1sV2pLeWkyTVBhalE0WUZiRFR0dWdqVkxQb9IBYEFVX3lxTE1FMGltVEpBSkpQQWt5YWxlSUhhNGxNdUE4enJOdUVQbEVoaERDN3Vwd1UzdVI3Y3ZIbHdvNjBSZ0FFMzlITk1sV2pLeWkyTVBhalE0WUZiRFR0dWdqVkxQbw?oc=5"
    },
    {
-    "title": "현대차그룹, ‘23년 만의 가족 여행’ 영상으로 시상식 2관왕",
-    "source": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEdCZ0RJd2VVQ01KSVNOMEV5OW14NWNoQkU2bDM1NnplRzZTc2xMUHhhblBCRkJoWVJ6OG85VDM1blBTQTNmTG95VWtBbWFqS182c3ZqVm5rV0czYXp4eThDQ1RWT1VmWUtDaFpmTVF0T3lHRURCTG5tR0N0czNuczF0M1dEWHhXV2FWazVNYzlzR3PSAZMBQVVfeXFMTkhHQmdESXdlVUNNSklTTjBFeTlteDVjaEJFNmwzNTZ6ZUc2U3NsTFB4YW5QQkZCaFlSejhvOVQzNW5QU0EzZkxveVVrQW1haktfNnN2alZua1dHM2F6eHk4Q0NUVk9VZllLQ2haZk1RdE95R0VEQkxubUdDdHMzbnMxdDNXRFh4V1dhVms1TWM5c0dz?oc=5"
-   },
-   {
-    "title": "현대차, 싼타페 HEV 질주…美 연간 판매 7만대 눈앞",
-    "source": "전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXN2hLdkFibkpIT2VBVlhRek1SbFVfQU9xZk9nenlqZkVOTHlFMEttZU80MGtiTmlfU21yZVRMb21TQmRucHpLZ1QzbGgydw?oc=5"
-   },
-   {
-    "title": "현대차그룹 ‘사람 중심 모빌리티’ 국내 광고어워드 2관왕",
-    "source": "서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nUE9xR056SUI1d1VWSFZMMG1tYUR4amRucXNMWl9GZ2xUblRwRFZSbEViU1NmVmM0RFJoWFdzNVc2TG1XVk5xSUZpUVIyZHJ5d1HSAVNBVV95cUxQXzdSTlhCZXUtODY2OUhWd1UwNFU0NEtfVG5CZ2R6ejlvbTBsbWdaRzcwcWotNnhlZGNRZlNTTEQ3Mk1nOVJFa0VJSGRvZ3hhVFM0RQ?oc=5"
+    "title": "현대차그룹·구몬학습, ‘대한민국 공공브랜드 대상’ 수상",
+    "source": "오토뷰",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ubmc2UGVyc3doUGtKRDhqWTZjbWNrM2Rza2draEQ0X29CcHVUTWtGMlVBUmo1NmFoblJ4dEJvajFYSkdZc281Qk4tWnFoUVZCOFR2M3RkVnNYbHBK?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "기아, 네덜란드서 폭스바겐·토요타 제쳤다…모닝·EV2 쌍끌이",
+    "title": "‘The Moving Room’ 국내 어워드 2관왕 | 인포그래픽스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1ktUHZvazdGSTNtekVZQk1sU2JUSHhpRlpkN3pFdWNNN25FS2JXa1lNYmdNRzJ3TER5d3R6Sm9qZEdydi04eWhqZlBqT0tTc0RJNE5MOV8ybk5DaHl5MDJUNE5QMFp5aVNTUWxMZmUtUlBWZGdPZEZucFVicVNDUFlZZ2VMT1N5NFVTeE42TQ?oc=5"
+   },
+   {
+    "title": "현대차·기아, 11월 中 특허 117건 확보…배터리 화재 진압·로봇 기술 '눈길'",
     "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JMGh1RzZMRkVFUnJ4RkxqeHRkSGxTWUNyMG5vTjZjMGo0ak15MFNnMlAzczdQNlV3ck5zcGVlSnhTT2ZJaXBvMmpnSjVvTFJPUjV3U3ZteGlSMmJ3eUlJR2REVQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUS2IxaThVNV82ZmctTFdwX2VQZEtFb0NRS2dJVW1ueS1GRHFjN0kxTXFTVElEWVdnQUtaRXB0d0toczhHVXFQVFlHQ0xkNWEtWDNSNEtjZ2taLVB2TE9MMTlsSQ?oc=5"
    },
    {
-    "title": "23년 만에 여행 떠난 환자 태운 기아 PV5, 트렁크 탑승 버린 이유",
-    "source": "브릿지경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLQWxLQjU0SjRwcjRqdk9nUWNnQWo2cGc5WmNTYndWd3FQazBTQUtlTkVrTG9VRTdZTzdGYW5CamxTcmlDWGJyXzV6VDg2QWhTN0hFUzJqUVYxdw?oc=5"
+    "title": "[2026 자동차결산③] 전기차시장 커졌지만…빈부격차 여전",
+    "source": "프라임경제",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FS0hvVGhyMHZndlV4dEd3QTdzM21aamhScElQUWVQS2VoY05uUXlBbllfNVQtMVpiN1dobmw5NlRUd3pOTEFwbzdYQnJEWXdzZDR1SG81bk9ESEJzYVBDS1JVa0hpNHdacm9Rd2FSSnFPUQ?oc=5"
    },
    {
-    "title": "현대차그룹 '움직이는 방' 영상, 국내 광고·CSR 어워드 2관왕",
-    "source": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Rb1dVUzVScjBxN1JfRkxwdkJMa1lCUjVaaFZqbEU0dExGUk1Bak0tcnpsdWJGcFFQYlV0ZFBjVmpFU09HOHhNZ2E0VVRJUVlfU3lQSTc0ZkFoalE1cm9LeQ?oc=5"
-   },
-   {
-    "title": "국산 차량용 냉동기, 글로벌 수출 경쟁력 입증",
-    "source": "콜드체인뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HcjBQOTRnVDhCSmpoUjg2aVNmQ0VaSVlGS3JKWDROUTdKVWhEM0g0OE5EWEJ1QkRKRnlxTlJ3NDQzSFA1c2tPUlVYRmNyQUpqcVVJTWFGSmowZ0p5eVptNzhWdTlRdw?oc=5"
-   },
-   {
-    "title": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권",
+    "title": "중국차 35개 브랜드 스페인 점유율 16.4% 돌파에 기아 늘고 현대차 줄었다",
     "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcExDSzZwQmZlam54MlZmdGd5WWxpRWdCT0txNkdTanZkMEprOXpXajZQNTUzbFVraVliSG51X0Fydy1Wak40R1EyaUlfUU5nR0gxcU5ya3RWYUtLWUJmOTdqRHdJZDlmODJRTkNfUGpzYVlXVTdrNTZJeG43WjJOOHFQTmo?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlkxTXZTZU5TX0luZno4UjNydW50UV9QalNZNkZpbTBLb2xsOFA2MVo2WVo1cGhZMWhSOEpSUllKZzNJQW41SU5MT2pMejlIRDZRQWl2UGdiVHNOaWJSQmlDeHM5VEZEWE9BeHdiOTFDRE55ZHNLYklTZDJsOE50REpLdHk?oc=5"
    },
    {
-    "title": "12월 1일, 기아가 기아 오토랜드 슬로바키아(이하 기아 질리나 공장)에서 현지 생산 20주년 기념행사를 개최했다고 전했다.",
-    "source": "Naver Blog",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xTi1UVk11TW04R200cENYM2RpUEtkYWxzUmxWZVFQTnBHY3FQZXpsSDdSUk1DVWVHUGc3VEpWRGdjVVlMUDNTYzlvanc3LXpQMm1xNmt2bWkwWW10RC1nakxZRlVJNGtKWFRpdEZhNFZzRERIZl9sbEY5T20?oc=5"
+    "title": "더 뉴 BMW 7시리즈, ‘한국자동차기자협회 12월의 차’ 선정",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YUjI1V2VZTmpSeEdEMjJFOHExTkhSNjhsWVA1X0VkalhYT3pYOG9ReWNfelJxNFJSUExpemExbnNFQXA5RFhJRktLTDRLQXY5aGVtQjU2ZktqZm1oa2U5ZTBSSk5ra0k3eDM0T3BUQWZqVHNqd0FqNUVOOVJ2RTDSAZMBQVVfeXFMTkZXOTBac202dm41Z3NEVGlUT2hpZUQzLVZCWjVSa1VHdkVVaW9HTTBQTTVvMWhxaHVnR25jMXYzTjJocEQyX0psdE5fRXZxSGdfdzhhZ3NoaHNaekxtT2F1T1R0SFJzSGJMT1BCSkx6ZlIyVFAyaVJYX1Jyakw3QzFjUjdzSURoaVREeEpmR0JDSjNF?oc=5"
+   },
+   {
+    "title": "한국타이어, 안전한 자동차 튜닝 문화 정착 기여 外",
+    "source": "톱데일리",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ucUI5OWlvTjhNaWxCNDNGd2libTB6S2loNV9FbXJWeE1aOWw2am0xNmhEdzBPV05aQkpIWjd5c05DSjdvWFVORFF4MFZKaldH?oc=5"
    }
   ]
  }
