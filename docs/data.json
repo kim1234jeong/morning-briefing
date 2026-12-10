@@ -1,107 +1,107 @@
 {
- "updated": "2026-12-09T15:45+09:00",
- "weather": "안산 현재 5.8°C · 오늘 이슬비\n최저 5° / 최고 7°\n강수확률 100%",
+ "updated": "2026-12-10T19:24+09:00",
+ "weather": "안산 현재 4.4°C · 오늘 약한 비\n최저 3° / 최고 5°\n강수확률 100%",
  "events": null,
- "market": "• 환율: 1,320.7원\n• VOO: $665.88 (약 879,408원)\n• QQQ: $649.73 (약 858,079원)\n• TQQQ: $48.19 (약 63,643원)\n• SOXL: $32.65 (약 43,120원)\n• SCHD: $35.57 (약 46,976원)",
- "hotdeals": "• [카카오] 팸퍼스 기저귀 2박스 골라담기 최대혜택 120,993원 (144,900원~/무료)\n• [지마켓] 명장김치찌개 250g 5팩+실비김치찌개 250g 5팩 혼합형 총 10팩 (21,280원/무료)\n• [신세계] 크록스 바야밴드 클로그 (36,100원/무료)",
- "trends": "1. 손빈\n2. 베트남\n3. 이혜숙",
- "summary": "[자동차 부품]\n• EU, 韓·日 자동차 부품도 '유럽산' 인정 추진…현대모비스·LG엔솔 수혜 기대 - 더구루\n[현대차]\n• 현대차·기아, ‘코리아 테크 페스티벌’서 고객 중심 PBV 핵심 기술 선보인다 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group\n[기아]\n• 현대캐피탈, 12월 기아 주요 차종 대상 자동차금융 프로모션 실시 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+ "market": "• 환율: 1,321.3원\n• VOO: $666.08 (약 880,092원)\n• QQQ: $653.69 (약 863,721원)\n• TQQQ: $49.12 (약 64,902원)\n• SOXL: $36.05 (약 47,633원)\n• SCHD: $35.18 (약 46,483원)",
+ "hotdeals": "• [네이버] 호주 마카다미아 오일500ml (11,700원/무료)\n• [롯데백화점] 만석닭강정 순살 (18,000원 /무배)\n• [토스] 야채핫바 400g 1팩+문어핫바 400g 1팩 총 10개입(8,504원/무료)",
+ "trends": "1. chatgpt\n2. 가결\n3. 새마을금고",
+ "summary": "[자동차 부품]\n• EU, 한국산 자동차 부품 '유럽산' 인정 합의 불발…16일 재논의하기로 - 더구루\n[현대차]\n• [단독] 현대차그룹, 1차 협력사 부품 관세 보전키로 - 한국경제\n[기아]\n• 슬로바키아 기아자동차 생산 20주년 기념행사 - 월드코리안뉴스",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "EU, 韓·日 자동차 부품도 '유럽산' 인정 추진…현대모비스·LG엔솔 수혜 기대",
+    "title": "EU, 한국산 자동차 부품 '유럽산' 인정 합의 불발…16일 재논의하기로",
     "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQkN5Nndrb2dVM1E5UXIwTVdEZVpJbGp0bE9HSTJlRGFvdmVCaFctUDF4bkVZYTVFbTNuS0JvOTZ3Z2VGSVN3c2tVRXM4Q3EtQWtpYWNzNzJ1MWNydVFZNG5Pdw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sUTNfazRQVS1rQUlKYkZnSjdBelpadTl3elFkM203Tk85cEJNVmgxVThKLW1EUVBJdWxYSmF6eHpQQ0dDQWt1dlhfa0VTalI2U1c0MFRqOVJmQlJwOFVRNG11dw?oc=5"
    },
    {
-    "title": "직원 임금·퇴직금 5700만원 체불한 자동차부품 제조업체 대표 징역형 집유",
-    "source": "경남신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tWFdRMDVHYmRBRnpsaDR0d2lsM2cwb2czaEc5M1NMeXlicTFnZlhxVXZnaXV5NllQc19hRk5LUFdtblVLR1ZKZk4wb05RSFJmdXkyWVJacDQ3MEl2RGJEVlE0aTR1RkN2bHBF?oc=5"
+    "title": "자동차 부품 기술로 美 방산시장 공략…코렌스, 한화에어로와 '맞손'",
+    "source": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rbXN2Nkpmald1eExZb2xtRVFBZjR4eTdfM2YyWDBaT0FCRkZKN0czWUZrUEhrS3d6Qkl3Q1V5amZvOTRGTTRza3ZxWElKMnNkOHJTM2E3MHJ2dw?oc=5"
    },
    {
-    "title": "유럽의회, 한국·일본산 자동차 부품 ‘유럽산’ 인정 예비 합의... 최종 입법 협상 전망",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdm9RSm5jMG9DckZGWlVXOVBmNEJJREs1dUpFMnl1X3YwUWliNWxkRS1kdnFGQjhBUkRGc3dTUW5DUGdGV0V5LXpmdE1xZjZOOC12RlB0RnctNEVlSHJZRHBrWHMtNGtzRmpqVkNYWmpFQk5CVjZIQjYzc2JOSk5wUm5n?oc=5"
+    "title": "[포스코 자동차 세미나] 전기차 충돌 부품에 알루미늄 대신 강판…양산 땐 원가 40% 절감",
+    "source": "스틸데일리",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GNjFFNl9BX1lwVGJ3dFM3eVlfajJEUnltSFNBS0ZNZjN0Yjl1RWNreXVkTVhKdUw4SHd4VDk4RXZxMU5YT1RCVmd3YjRPb0hmVkV5TW5ub2dpcDJJNl94dnd5Tm91VTJxSTBGbnJkTl_SAXRBVV95cUxOSVVrNmVSUFNORENya25RUThvSUtha0JNTDJfVmJjN1hQLUdNZDdxV1lYeF9aLXp2SGxxU1VnRGpPbFlhUldtOEJJV2tsMXMzZmdKaFFQcTBybnBIcUNzcnFtdGtDaXN3RkFIazdOck51TEFONg?oc=5"
    },
    {
-    "title": "로이터 \"EU 현지생산 우대 정책에 한국과 일본산 자동차 부품 포함하기로 잠정 합의\"",
-    "source": "비즈니스포스트",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjT2p5VW51Qlc3emxIVnFWQXViOFBBWk9oU3MwV3p3U0J0LWhBSC05ZEpFSkFMX1Q4V3dRdUtVQUU5UjNTMFFYRHpSNnN0Sk9kSEFmSG1ielpJalBhODNKaV8ta0NmdnNsdE5UT3dGUnFjaEU?oc=5"
+    "title": "자동차 부품강자 코렌스, 한화에어로와 손잡고 美 방산시장 공략",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVUptb1hmdkJMZkdpclVSeG1GNFBzczRSS1MtMG40cjNjemNsNks5VGZ5VE5MbnNDLWhvMGpJM2RLVkpzVWdxS3NrUnBFS3NhdGl5WnNicGxuQQ?oc=5"
    },
    {
-    "title": "29세 이하 6.8%뿐인 인천 자동차부품업계… 숙련 기술 단절 위기",
-    "source": "한국일보",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQR0dlU0VLZUN2aWNKaHpxaGRBMFdXS3pvWEhEZFBtVlVPYWY1QUxYUkZKQUExU0ZjWG9USDU4MDlUYUFPQXR1NUZ2OTlJY0xadUw2Uk1fNHFMdlBHTGRhcUF6RkdDN3pSd0tSOVp30gFzQVVfeXFMTzF5SGkteWhYSE8tNHFkaW8zcURTZ19mM0ctNFdRWUFiWVd0a0dvLWNOUDg5M0dFS0gxWFlLRXBuYi1QOTVEcVRCSTlyaU5KU0o0MDZ5bFE4bmxPNUEwVnZhM09hOWk0clJlbWtnX1ZMY0xzUQ?oc=5"
+    "title": "김해시, 〃자동차부품기업 로봇산업 전환〃 세미나 개최",
+    "source": "한국시사경제",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pdHlIQjJKRHllTUtuT2U0V3ZQejR6R29pZ3lTU2twYWNGRUhNVjVQRWVTc2FndzFzUkxQYjNVOGNDSTl2djIzaHhvbFZCOWtsUGJHWDdmTEFDVVh1OUxqQ0ZhcUZKb2F5Nnc?oc=5"
    },
    {
-    "title": "포스코, ‘2026 자동차솔루션 세미나’ 개최…기가스틸로 여는 미래차",
-    "source": "철강금속신문",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlUTFxMnZxc296TEpHcUJBeDRqSk1LbW1FTU1sVlRXTkotZ2Q2RkRZNGd6S2hDTkdmWS1qNzJCN1ZSNk5fY1VpUkt6YjJPeHU1NVN0VnFDT0JyaXFCSXBLM0FkMmIyV290N3c?oc=5"
+    "title": "김해시, 자동차부품기업 로봇산업 전환 세미나 개최",
+    "source": "웹이코노미",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pVHk4NTcwSzBQX3MyRDB0aDJ4ZTZLNHBkUENTWGNfTi1uSUVJdXJFRWZmSjhaVGZNeWJ0NVpORkMzZWNTTE9NNEJhM0FqQTVhR0ktNFctNlBQT3UxSjdzNUdBdDZUYkkwZWtyYVdkaHk2dw?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "현대차·기아, ‘코리아 테크 페스티벌’서 고객 중심 PBV 핵심 기술 선보인다 | 뉴스 | 현대자동차그룹",
+    "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0VlQklpVU0tSGJkMFNLQmlzVVpuWUFCZlVXUWxoQU0wOTFWVExla1BuVUpLTlNDbW9LSEtYa1h3bzUwZFFWb1I1WUwyN1RrWXd1TkxnQ0ZoQQ?oc=5"
+   },
+   {
+    "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
+    "source": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZGZZRWZLNTcyYkk3VmRNVk9XalU3dEhKdzFLRFV3UzlmdU5jZlc4aTZWYld5Q1RUazlnYkJyYnNVeU5qRzlEZEZZMHN5RTNGNE1ScDNrMklvT0VNV19fQnFjSC1fQQ?oc=5"
+   },
+   {
+    "title": "2026 환경 CSV 캠페인 ‘Colorful Life’ | Hyundai Continue | 현대자동차 | 영상미디어 | 현대자동차그룹",
     "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlZ4SlcwWWJ2cUJiaFNtdGNpczR1WEVpdnhEbTFTbk93SWZUcUVTVUZRdU9BWUFBMEpza0t5YkFGWkEtSU8ydnd2UkVxOE40VnhCcTMxWUpCUVlkenFjTUhhMWlLcmlFZmZHME02UFlabVZ3VENNb1lnSEdzbDFNX294YXA1R1pWamU3aFkzQ0JMWGYydktwMktUYTdmdDZYR3VMekxORXJiNWpSellvQlFOcw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3RkZGlMSnBQQ2UyRTU2ajBRRk5mbTRpWG1NSVlXYlhwem1YeGtoRElnOVB6SXhiSnVGZjFKcm1XMFVQY2JqYW1Qd1hDYzFYX1A4b05NVzdQU1RrZ1FlRHpSbkFlRUQtYlRNU2xBN1FMaFB3X0p1Nk82alc0UDdYdGpwZFcxT0V4QkI2dkNVNXlROGNFZENhV2JrRF9hR0c2S0FRWA?oc=5"
    },
    {
-    "title": "홍은희 현대차그룹 부사장 \"수소차 '넥쏘', 유럽 진출 준비 중\"",
-    "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ibHdOUTZDZEYyX0ZzdEhVNF90cDd2OTlPTWo3WW9mY3FZZjNZTW5QX1BNa3NpMGR4aVVJYlVpWjhKYXJqRUpUalFXVkEyVVhIb01CRmRHSzBObDVzQ1l5bkdCSEY0OUpvblYyWNIBckFVX3lxTE1uWGY4UzVka3BNdEp4VTNIOWRPUWJ2YnA1cnNqaDJNbGpnZXJ1RWxONzNMbUZXVGZyWExVNTZma3dodl9iUkZIYjAyNFlBWmRtZXAxcEcxTnliNjAxek9mODlMT3lfSDNqWHFYdDVuVmFwdw?oc=5"
+    "title": "정의선 ‘상식이 바로 서는 일터’ 약속했지만…현대차 숨진 연구원 메모엔 ‘충성 맹세’",
+    "source": "뉴스필드",
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNMWVxNTZyV1VQd0dzQ0NQR3J2TkMyenVFMmE5UDhOTnZMWDBmc1ViMUdOSl9jUjVleWp2Um1lSjFKN213MGtZZG92bXppSWFaOTVSY2tjRHc4Q2hEVm5sV0JwRkhzcDUzTUJtQmtyMHhSR1NablRnanc1eVJXSEdqWUlNSWU2UmFJblFOeFd1b2p0MEM0Y1RvUkNHNE9QNmFmVW5tN3FBX2ppN2IyVFBVdkZ2b1dLZ2RGSUQwWE9PUFJmRW52T3g3UGUyX3FWRGo3dHI4T0xtZVU1SjBIR1NTeFFReEZXSGlkbzlWWUFwdExHVllEQjJldDB1U0w3V1NGOXBRZGJpUS1LcnV5ektSb1NaM2x0RktUT0VkYm9FbF9jejFybmJHWkROVnc3bGM5eWc?oc=5"
    },
    {
-    "title": "현대차, 해외 생산 확대 속 울산공장 로봇 투자 시험대",
-    "source": "시사저널e",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XcGQydHhuaXQwdGVuU3NPNWlndlpBVkNRV0tLOVVyVDNkM1liQ2djdGhUVWVqLTZpOUNyVGVlck5JMm52SzJxbnVmMEdQTlEtaVMtT3lncXpEV3pQbXdZeTZfOEZoVVlqUF8yMUFLamlxMDRwQ3fSAXZBVV95cUxOV3BkMnR4bml0MHRlblNzTzVpZ3ZaQVZDUVdLSzlVclQzZDNZYkNnY3RoVFVlai02aTlDclRlZXJOSTJudksycW51ZjBHUE5RLWlTLU95Z3F6RFd6UG13WXk2XzhGaFVZalBfMjFBS2ppcTA0cEN3?oc=5"
+    "title": "기아, 직원들에 40만원 짜리 선물주려하자…현대차 노조 \"자존심 건드려\" 동일 지급 요구",
+    "source": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uRmdWQXozRG5iM1VfVHhrOXF6YUZiOXNIVENodk9xc25QSzNaOEtRS3ZHTC1TTmlmY3pyRzRZR0V3NjR4dXdXZ3VvdEVSUnBPUWE3WENTa05RTkJaSWNnadIBeEFVX3lxTE1nMGFmYVJucmF1QVdrUHRuTjVXNE5DZHdIWC14T3JadGItbWN2RVVleGV2aFRIWkNfajVzOExDMnBPbEVhVXd0N1lwbXNzVkc5TlJ4WTNzRlhnbUV4V0lucklyYjhtZFYxaDh0cmZibTFoYloyd2NMNg?oc=5"
    },
    {
-    "title": "단순 조립 넘어 설계까지 참여…현대차 체코 공장, 5세대 신형 투싼 본격 양산",
-    "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GNUZmS3BZVHA2SUNUUS1WZENWbERkTkNxVVllTG55Qkc0VV9vYW1GZjdjcFhVQW5xRG5GM0Qtclk5SkJsZDhRNW5iOTZ0YUNua0lOZTc2VWpyRXpheVExWVZOYw?oc=5"
-   },
-   {
-    "title": "현대차 넥쏘, 도요타 안방 日에서 수소차 주행거리 기네스 기록",
-    "source": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NYkNLNUszVDZLTW9rRkxaWlVCTlR3S0dJZlF5cG1seW90dmFTX3VhY1J0bms1RThOTlhsNEpqS0NIR1RDb2g3dF9VS25sTC00OFFlUzhNYlNLN3ZYdFBxQXFJYWJZLU85bHk4cFBsZnNaUWJUbW41b08wcFhVcUk?oc=5"
-   },
-   {
-    "title": "현대차·기아, ‘2026 코리아 테크 페스티벌’서 PBV 핵심 기술 공개",
-    "source": "BBS불교방송",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nT3NRSEpaUnVubUswd2owWDYzM19UM19HeF9YT1JiZ3doYU1helE0YV9tTGQ3XzBzWFFIeE1IRTd6TzBTWXpsa0FyZGdDQlZTWkdfWDBRMTdMSS1sOW5ac3cwMHZMTjFwazI4?oc=5"
+    "title": "코람코, '현대차 리츠' 연 7% 이상 배당 설계…\"딜클로징 목전\"",
+    "source": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82Q2NvdUJWZUFxZlY4NG92STY4N08yR0VvRlRMd0tUc0NrYzhvMnBjTUJKT204VUNHOTM1WDh4M05EVGlQWGZzNXU1SWhSQkNrOGc?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "현대캐피탈, 12월 기아 주요 차종 대상 자동차금융 프로모션 실시 | 뉴스 | 현대자동차그룹",
+    "title": "슬로바키아 기아자동차 생산 20주년 기념행사",
+    "source": "월드코리안뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xczc3VkIxTGY4RjFQZE5uUTEyY0w5VkJVVVh5ckptRlBxU05TWWlqenBlY1JObWJtbWJqX2VqRmZXOG1haFdtQTk4UE1WT0wybER2eVRKci1Va0lUSkJKMDVpcDUxZ0VCXzVGbGZ3?oc=5"
+   },
+   {
+    "title": "현대자동차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시 연장 | 뉴스 | 현대자동차그룹",
     "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUprUVhfQmphN19oWGxEYWtXZi0ybEZRY3JGaXVUUFh5c01xY0FwZHlMaEs1dWpaRVV0RFJDNDhTNmxhVTRSSEFOY1RaTTRTakNIZldmRkl4cnpuRU5RX0E1a1BPZ0ZvdkpCaDA3dWFoYnZUYlZtUF9ndWkyaFg3aG5pdWxxTmhsSFlVY09vUTJ3T3BqaWloRUpR?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVNOeGhiNVZYTlN6NDNuUmNmOS16LTBZZUM0dDdkMDczOUtEOEhwNnYzSjB4WDkzT256S2dDajJDZUVzUk1ULTE2dlJ1VTNwbzZZSGF6TFVYUmY1MDhfcTQ0UFZuSk5VUExISm5adUxBS0tEOURqZUtoNHVIX29OWDRIU05STFVDWV9RNGl6T21DX1ljTU1TYVFqdXpSYVc4YzZzUmdRVnVtZ1p3STk2ODBnZnFoMkFsNFJETw?oc=5"
    },
    {
-    "title": "“레고처럼 조립하는 자동차” 현대차·기아, PBV 핵심 기술 공개",
-    "source": "ER 이코노믹리뷰",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NWDBPQVdMTmFjc1VWa3o5Q05Jd3J6d0RQd1JZVDlHMXRoVDZTaE4yWF9rX1ItbEdWdnAtajU5Rk5NZGFYb1VuR3BuZ1lZM2xPN2stUlUta2FJb29jMTMtc181QlVadUlzTGVnbQ?oc=5"
+    "title": "[단독] \"왜 기아 직원만 주나\"…40만원 선물에 현대차 노조 반발",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFJNd0dPSWZmY19sbHlvMjI2dXZUNGcxOTk2OHN1RVVpdW9zLWZKVlRKZU15VkxlVzA2S19SRlVrWHNRNlh3bF9JM3VfQnlueTdXWUVDT2ZBZw?oc=5"
    },
    {
-    "title": "레고 블록처럼 조립하는 자동차⋯현대차·기아, 고객 맞춤형 PBV 기술 선보여",
-    "source": "엠투데이",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xeFltSGpRZGZDUHV5TFRRbXVxS3VoTDM2SndRWm5LaFZBWGxHdTd4WFBuOVJCSXJaNllRTl9nVlBzY3Y4NmtpSUp3RVg1Wm4wTk1nUzZGalI0NENhd01XOXdrZnh5WnNxZXJKMUI1NA?oc=5"
+    "title": "현대차·기아, 中 중고차 시장서 존재감…中 잔존가치 ‘5위·7위’",
+    "source": "더구루",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JS0M4OU5ES3J0SWZ1cG9TNVVncTQyRzI3V3MyUS1RNVAzNGktVkhCUVpiT0ozMG56bGM0aVFDSmgwSTZkUVBiX0Q0TU53MVVzNTNyT0xCeUJ3VEVlYVFidjBCYw?oc=5"
    },
    {
-    "title": "현대차·기아, 코리아 테크 페스티벌서 PBV 핵심 기술 공개",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1F5dmlGVnNib3NxUW0zYnBuTVFKcHhsTzNtemlsdkhqT1BXcTFyU19CN0dQTU81RlFwZ1NVWXl6TWdOOTVIYmR2MVpiSG1uR2JPQnFydE9wUjRNUzZXZ3o4eFZxNmp5MkFYV01WODRMNkpCYXJXQnZXNmFtLXhwSUN4YWc?oc=5"
+    "title": "美, 중국차 수입 15년 빗장…현대차·기아, ‘반격의 시간’ 왔다",
+    "source": "인사이트코리아",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56R1d0VlFsby1sN1ZoZDVod29lWXBQMS12bHYtcFRETzdlSHFuZ09sUDdpQnBONEpJQldoXzJRWTBIRVBiWVpfcUJPaW1DUllPM1FSLUV2dHpoc0ExQS0ySmNFWll5eUFObUlnYTlUR3pSUlp2Rkpv0gF3QVVfeXFMTnpHV3RWUWxvLWw3VmhkNWh3b2VZcFAxLXZsdi1wVERPN2VIcW5nT2xQN2lCcE40SklCV2hfMlFZMEhFUGJZWl9xQk9pbUNSWU8zUVItRXZ0emhzQTFBLTJKY0VaWXl5QU5tSWdhOVRHelJSWnZGSm8?oc=5"
    },
    {
-    "title": "현대캐피탈, 12월 기아 주요 차종 대상 자동차금융 프로모션 실시",
-    "source": "오늘경제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45emRMTHlpR2xQZjNOZzgtc0R4N3BJRlp4OV9UOGxtdE1kcGcyX01ZLVd2eHNyTDhUcTJHQUVmTGswTUZSNjdvRXJvdGNQQV9sbXRTZ25LZ2puZXVxQ0JKRERqRzhCYTVCUjRmemhPenZkWUk?oc=5"
-   },
-   {
-    "title": "현대차·기아, “레고처럼 조립하는 PBV”... 미래 모빌리티 기술 공개",
-    "source": "뉴스로드",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QjdDY1N6Q0tVRjN0U0M3dDZ6YzFZQzZTNWVQUDFYNFBhVHhxWlhuNlo5Wnd5SU5VRUJXRC1WUXdVUlBkTVc4c1FaYlZkUkh2ZzZhWFg3LTVaX2FaSWd2VGhYa0U2ODRLSkVB0gFvQVVfeXFMTllYRnpFV19oeEJPcWk2VkdfNVRDa05Ha1l4Y0NTc3d2VjBFakhrWjZ6MU1NNW5Vb2hKNC1IUjdheGhGUURFaEMzc0x4M09zd3kzS3BYVWFYTGxDMWFkcmF1MUdWdnNaQzZsTVpZYTNB?oc=5"
+    "title": "美하원, 中자동차 2042년까지 퇴출 법안 통과…현대차·기아 수혜?",
+    "source": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDVQeHdXMUw3NDdrUXdtSy16N1FWc0xORzFoODFtSWhuMXNVS3ItTm1Lc3F1SUFFdWkyeHFjdHBvX2I0UkhSdFZzd2VCRkxJNXByUHA3N29wRk1qN05GeVdMS2FaUXFfY28xeW1oZG9iYkVKOHY4Z20wVjF3TFlxWg?oc=5"
    }
   ]
  }
