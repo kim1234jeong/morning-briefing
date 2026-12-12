@@ -1,113 +1,107 @@
 {
- "updated": "2026-12-11T20:34+09:00",
- "weather": "안산 현재 3.9°C · 오늘 흐림\n최저 2° / 최고 6°\n강수확률 65%",
+ "updated": "2026-12-12T20:51+09:00",
+ "weather": "안산 현재 1.8°C · 오늘 구름 조금\n최저 -2° / 최고 5°\n강수확률 0%",
  "events": null,
- "market": "• 환율: 1,324.2원\n• VOO: $646.73 (약 856,374원)\n• QQQ: $632.60 (약 837,664원)\n• TQQQ: $44.38 (약 58,766원)\n• SOXL: $30.56 (약 40,466원)\n• SCHD: $34.35 (약 45,485원)",
- "hotdeals": "• [롯데온] 파렌하이트 25FW 코듀로이 팬츠 3종 택1 (37,800원/무료)\n• [네이버] 초임계 식물성 알티지 오메가3 60캡슐 6박스 (58,900원/무료)\n• [11번가] 국내산 골드키위 실속 혼합과 2kg (9,570원/무료)",
- "trends": "1. kbl\n2. 강호동\n3. 천천히 강렬하게",
- "summary": "[남양넥스모]\n• 남양넥스모(주), 초록우산 2026 산타원정대에 후원금 전달 - 대한경제\n[자동차 부품]\n• 자동차 부품제조회사 ‘코아비스’, 세종시 기업대상 받았다 - 세종의소리\n[현대차]\n• [단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명 - 아주경제\n[기아]\n• 오산시, 금속노조 기아차지부와 지역 상생 협력…4년 연속 인권행정 우수 지자체 선정 - 대한경제",
+ "market": "• 환율: 1,323.7원\n• VOO: $648.43 (약 858,327원)\n• QQQ: $640.57 (약 847,922원)\n• TQQQ: $45.92 (약 60,784원)\n• SOXL: $33.73 (약 44,648원)\n• SCHD: $34.02 (약 45,032원)",
+ "hotdeals": "핫딜을 가져오지 못했어요.",
+ "trends": "1. 하루\n2. 도경완\n3. 메이플 자유전직",
+ "summary": "[자동차 부품]\n• 이름은 화성, 시선은 '우주'로…시, 지역 자동차 부품에 항공산업 날개도 모색 - 전자신문\n[현대차]\n• 중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 추진 - 머니투데이\n[기아]\n• 2026년 12월 기준 기아 자동차 가격표 업데이트. - Vietnam.vn",
  "news": {
-  "남양넥스모": [
-   {
-    "title": "남양넥스모(주), 초록우산 2026 산타원정대에 후원금 전달",
-    "source": "대한경제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42TjdzbURxSm8xaTRiVWVqOTBDR3JhTEx5NGRyY19hTDJSc3VRYjYyLVFrRVNlQlU5cmhhMl80UVMtbVplVTZEY2l4cHRvNnR2T1hQZTI1eDlQaW1OOC1mZ2k3TnlqRi11MC1OYk1mM0tRTlU?oc=5"
-   }
-  ],
+  "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "자동차 부품제조회사 ‘코아비스’, 세종시 기업대상 받았다",
-    "source": "세종의소리",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fc1Rvb3RnZ3ZRYlJvU1RGbG9mdWEycHZZSHdxVHJ4c3JfaDhzRDlXZ2xkeElFWUZHT25YVDNBZVpKWlZMTWxZU05JMVEweU9YUXg5U1NJU1FSUEZJb241aHVwN21tU1E?oc=5"
+    "title": "이름은 화성, 시선은 '우주'로…시, 지역 자동차 부품에 항공산업 날개도 모색",
+    "source": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcDRxU3F3dThmLXB3bEl6T1RIOF9YN190dEJMYXBVVmNsX2l6REpscDRGaEppcUxyZnY4U2JPMWNST3dvMUhHYVJCVVBpQQ?oc=5"
    },
    {
-    "title": "[AI로 읽는 경제] 유럽산 부품 써야 보조금 준다는 EU…한국 자동차·배터리 운명은",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PVlVPVFF4dnZjVXlBRmF6WVQ4cUJWTGF5V2RTNjNWZjVVN2NJWlRaN3FIOWNlcDA3bnFHaEhHOGk1eEQtWG9lSkJHYkVIOW1OYzROUi15aWNTVjB0?oc=5"
+    "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+    "source": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTVVSZ0NVSjFENzhhRmJILUVZelZJX0tUc2xQc1dpZ3RxdTgzZUFhanE1d3lUZGQ4cXRUVFJDWlBJRW9fWjVndWFWUTlRVmpreXQyUg?oc=5"
    },
    {
-    "title": "“부품사 경쟁력이 곧 자동차 공급망 경쟁력”… 민관 합동 8.5조 원 상생 생태계 구축",
-    "source": "기계신문",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PNmlJODB5cy1HYjdLZUhrMlM0QndCcFk1RjdJOGhJR2lpSGNnYXRVZ0cxTzdxVlpKWTFEQnR3UktuWk94bW1QNVhtbU9hRzJrT2tpeVVvdElCTmVqTHlfSEFTYVZmUQ?oc=5"
+    "title": "[글로벌 인사이트] 美무역대표, 한국 자동차까지 정조준…\"中부품 원산지 세탁, 美에 피해“",
+    "source": "https://www.moneystorm.kr/",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MYi1ZVkhNeEtyWk16Tk05dElEYTN5b0lzb013dWkyYUkya1VacTRnakZNQTVTRmliRXBBWFV5cUhWa0s1TUU1TzNEVUVWVmVIelJoWWRrS3VtNHhTS1c4MmZDcWNwUXFPbXc?oc=5"
    },
    {
-    "title": "美무역대표, 한국 자동차 산업 직격… \"중국산 부품 세탁\"",
-    "source": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVl9faDBIY2pQSzVLOUQzM2lSc2d2ZS00dTZvYTVKYXJYcjBISVBNMU9Bam1xdGhMUnVhQnNiWXFRMHBaRWhrVFZSeXhvS2pKU1Jfd3JBTXhWRUV1M1I2YkxHYmdhdkIySXdDTzNWT1cxSXh0TXZaT0xjbjBTRnRjR0pNRzc?oc=5"
+    "title": "경남TP, ‘미래자동차 부품실증 및 사업화지원사업 수혜기업 최종평가 및 성과교류회’개최",
+    "source": "경남포스트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oVWhYdGszLWwzcE5Na2F4emNFaUlJUDQ4QkU3NHItT1FpSDFhSHR4VzdCeWl3OE1ZUVJBT3ZxMHF3V1g0c0tobXNPY2ZsdzRQ?oc=5"
    },
    {
-    "title": "자동차부품기업 로봇부품 전환 세미나 개최…16일 아이스퀘어호텔",
-    "source": "https://www.newfilenews.com/",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aVHdNVEhSUHVqdlRtaHdzNkRLNmhfMzF2aFQtRlpteFJzbGhhRGtVejlpeEM0SjRqRHVabWxRYUVTSUQyY19JVkxWYU4yQ3R5YTJQLXREVFdvRXh6OGFOVi1lY2hmZ2JQcXFoamtn?oc=5"
+    "title": "미국 무역대표, ‘한국 자동차기업 중국산 부품 세탁’ 강력 비판",
+    "source": "씬짜오베트남",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VWm5jcXdoOG00YXRlX09QSjdfdThHRUk5M2VoRVlGOExxSnFUNUl5em43OVNRR2o0UTNZaWNIaUZKSzYxWDFRWg?oc=5"
    },
    {
-    "title": "[K-테크 페스티벌] 한국자동차연구원, AI자율주행부터 전기차 부품까지 '눈길'",
-    "source": "녹색경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtWjZLdlI5NW5QWHR3dEk3SHFjY0F0cnNKOFhVTk5BN3BpYjMtZjVUcHFoNHNyZ2tMMnNPWEVidzZWWHF3SEUxd0dqNU1ORmNJVFRVYndiYVRCWGZNeEFFUTZLR3dJRGtm?oc=5"
+    "title": "현대차 아이오닉5, 배터리 결함에 외장 부품 오조립 의혹까지…품질관리 도마",
+    "source": "뉴스필드",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "[단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명",
-    "source": "아주경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUkJhQW9pdHpDQmUtV1NSQkdCRWs4MzlGRDZpQnAxTXFuclBYSWZKOTVVTEN4U2FzcjlzWWRpZ3RqN1hpbmdTOGROeHZIWWs0ZkNWdG5sUGNrd9IBWEFVX3lxTE1yVWQyMDNzU0pSVUZocTVoQ2RrNVhvNmJEWk1iaXVSZEZodGx6YTJUUzFUV3BFTUd1bDBnZ2gxVl9IVFFYQ1Nrd05MMDBoQkh0UjJoNlZLZzM?oc=5"
+    "title": "중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 추진",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RRDJiaVJ0WjJOOUhDaFpiUExZTlJIYXE0ZC1xRy1HNHhzNXV3TUdnVkpPd2g5MzNOMFhTQkwyMll1TXBNaV82UFVkajBPN01YbUF5eVhldnNWMVpaZEROV3NfTndkazI4b3lN0gFwQVVfeXFMUDRMcjlpX1VtdW83eDdpN2wxd2ozYTZQaDgwbUhuNVFxSzNoQzYtcUxzaGx0LThVczhsaVp4LVRHSkNCT3M4UXJvUC1QcjE1ZFoyM3dpc0MwMzE2MlFrdF93OURTTTB2bHcycEVqNGNYTA?oc=5"
    },
    {
-    "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-    "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YclItOXJTSFdmWGh2cUZ1M3lxVXBtRmpfMVFDOTRDX1VQYS13VkFYSDFNQ3V2ZnV5Z29kMngxZFdhdUtsZlFsdElVU21tT01qTFA1RS1SUnYxdw?oc=5"
+    "title": "정의선 현대차그룹, 전기차 생산 확대했지만…수출 18만대 세액공제 사각지대",
+    "source": "뉴스필드",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWlFEekxkcXFfelFPTlFUVTYyNW1xR3RxSjVpSllhRTdKeEplcmZlYU1LempmOEJqUTBOcEpsRzloNjlvVjFmUURNR0VMYWI3UlhyYW9VeU5HZ2xxbElDQnF0NFUyNTFqVXV4TjRJWEtfX0VUU0hqQ2dmaTB3Sk5ac3lZM2lreFdFVXdXRzA5QXBheWdFX3hfMTB1ODhUcFcydnhCLUhQZGNrZzk5YllSaXFBWW9UZkdnVmM4eTRzdlRDTE00dWk5NWJab0ppNWVhMnRZZlNpYXFqTnZkNzRyaEZhdF9Ba3ZLc3gxaThZU1lPUXdXaEVZekliU0tMVWxQbEJqTWFNVWxVUF9kN2ZvLWF1X3I4VWpMRl9vVjh3aURtX2cyTmNYV1R3VjFHTlZtUG5wcw?oc=5"
    },
    {
-    "title": "중기부·산업부, 현대차그룹과 함께 8.5조원 규모 미래차 전환·협력사 상생협력 추진",
-    "source": "대한민국 정책브리핑",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzdtT2tZSldLLWtxNHdsVGM5UlQ1aU5OUDBVamh0ZGlrbUt3WmhOMldXY2taTmVod3pCc1pQalZMLWRpMG8zNHZQMnJFeGdlTmJMUm1teXBxQ25Ec1FETFFBT3VXTWFDRUx2aXNjQW9oM2tzWFlyT0VKeHJBUG9CZnBXV1FMUUxzNWpWd1VxdEF4Zw?oc=5"
+    "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
+    "source": "Naver Blog",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1GNVZELXhrZ0Q0blpENzhwREprbVpQYU80T2hobDJ3bHpIT1pEV01TWHdLaXNJT0hGZjRqTmdHeHFoaVNyRnltN3YwSFQ1OFY2aDR6a2dRTUF3b0FCQnRQYU4weENnWF9vcHQwcXNkOVRiYmlRV2VIVEFiaHl5UGVjU1dubHFaaUowVG96WQ?oc=5"
    },
    {
-    "title": "현대차증권, ‘행복나눔 베이커리’ 봉사활동 실시 | 뉴스 | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3otczdicmZXWEpLdFJ2a1NRbHZRbm9RdVZTMGphVHRQZmthMDMyZkxGN1Vra2dhWDhUZ09MOS15QlN4QTNTN3pka0wwNExDTkEyVHNlQTlTZE55eF9pQUVscDI1bWZFVEFVWXNfWWRqSVBWcl9xeFc5T292bHg4Tk9aZnJwMkVRZW5UU19VdWRFcDZyUmhuUzlURWR1OE5QZHdr?oc=5"
+    "title": "현대차 울산공장서 50대 관리자 기계에 끼여 이틀째 의식불명",
+    "source": "뉴스토마토",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5"
    },
    {
-    "title": "현대차 울산공장서 50대 관리자 기계에 끼여 의식불명",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RTC05WlVfYzZSSUg0OTNtNG0tamtGdjhMUFJHdU1WZUwyN3lmZkJQNkRrdXprZXRjWnFVd3JXSE9WZi1Dcm9ONmlXQU1TbmJfdDR6d253QV9CS2s?oc=5"
+    "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
+    "source": "elec4",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5"
    },
    {
-    "title": "정부, 현대차와 미래차 전환에 8조 5천억원 투입...2·3차 협력사까지 ‘상생’",
-    "source": "JTBC",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQ055Z2FHWlRlZHEzRXJHQU9jS1IwWEJkcG9HdnpGSDVvU3FmVmtBOFVZMEZJX2E1M241V1NjdTF0eHV4a3BPQi1uSTAwUHVDbGRFMA?oc=5"
+    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
+    "source": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "오산시, 금속노조 기아차지부와 지역 상생 협력…4년 연속 인권행정 우수 지자체 선정",
-    "source": "대한경제",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YMFdORjVRQS1XZElwQW8xb2MwY3BCWkNaS2VYVEhsWVhMcGlDd0RGYThLdjdTenZiTVEyMExNN3c2MTVYSV9iU1o2bXFfV2pQVlZzQkdid2oyd3BiUlRQOWdjdTdRb3gyTG5mMVkxUjhuT1k?oc=5"
+    "title": "2026년 12월 기준 기아 자동차 가격표 업데이트.",
+    "source": "Vietnam.vn",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTljRUlOV0gzOGlwVF9kRE1RQlplczNxY3B2d3ItaDViVnRDcnJSRXRlRG9lT0Jhb1FUSjZWZ1oxV05aelYtTzdyVzNfMFVTQXI2SzJxZEJDQkdWdWVKSXFwTWRtb0RfQTIySHNneXBMRTNoVGFERGZ4V09NOXVNVGxhV0w?oc=5"
    },
    {
-    "title": "군의 안전한 이동과 임무 수행을 지원하는 기아의 모빌리티 | 영상미디어 | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1pLSHlBWFlBMmZqMXJMN0pYdlBWT0Z6UzZTX3FhN0pUaEFURjQ0UWczVkxkX21kQnNvbDFsLXRla0k3a1A5WFFQWWUzNE1wSlVEQUQ2NzhPR2UxUWxjN3JiOG1qcEVpOGJaTUJxejdJNlpiOWJyaE5IZC1QdloxNkc4QlRUTTlvdVpua29OYw?oc=5"
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "source": "다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtMkF1ci1GN0RxSVRZSXFHcnhlbFFmQVVXMVh5SkZJeVNoQWZEdDJWQTJVd2lBS0dtSlFWWmJUN2Q2clRmX1Ayb2E5Q2k?oc=5"
+   },
+   {
+    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5"
+   },
+   {
+    "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGFRMlA1YVhUeHI4OW1mZlNBTGl3ZkdNVm5PQ1NtNmlDUURFQ2pfRmhlOEdudUF1M2o3Q2F0eExoOEw0RmE0dTBBU1BISjNOXzRrMXdHV09rNnJpR3RwNUt1cGpTWWlTWnE0cHdGQ2pXTG1FNDg4VnVqZXZra1F3SkJ3?oc=5"
    },
    {
     "title": "조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회…지역 인재 육성·복지·체육 협력 손잡아",
-    "source": "경기포커스",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6LVZEcVlFYXdMMF91NVc1RXJpdU1KdnJaX1o2VS1FVFB4bUlRT05LUE01Z044LXFnYWNLeWJPR1FPN2dNLTl1b2hXTmhsN0ZxWUZJQUVQTGJnLTc2ZktHclVKRG1PR2ZPcWlZTA?oc=5"
+    "source": "정도일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5peTJpLXYzN0NZQ2lfVFVLa0dyd2puUlM0WWRwSmdRRWNRS09WNVNVVnVHNzVCT1RhVDdEOWZXZ2J0Y0tfU1ljTTllQVNCMk9BSXhSYS1OX1Y4V091OTJtbWduUHA?oc=5"
    },
    {
-    "title": "조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회 개최",
-    "source": "경기뉴스광장",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yM0IzODdxbXBub2NseWlZQUowLW9sUmpEbUllbEdlbEx3bGRWZDBQNEpJUkFtUUtsdHRMVVlScXkxQkhEY3N2cklOcWxkOFM5N0x5LW9BeHBLLTM1VE5rZXBn?oc=5"
-   },
-   {
-    "title": "기아차노조, 오산시와 지역상생…장학금 2000만원 약속",
-    "source": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XRGh6R0dZbzV1V0ZYeEt6bzIyRUo0eDVTU2hUQmlNcEpRNk1tWmF6dVVYTDRETU80TGo3Nkp4TUhtbWRkb3FVWTJwY1Bnb04zbnlDYjdSVkxiWExGamxCS9IBeEFVX3lxTE5zTWg1cHRWYjVRMGo5bkp4UjFiTWhIXzNLMnRheHlCNEc2azdfbTBjR2dhQ19SZWhrTWNwVHp4VnN0ZzlGRzRqcXcxS196d29LN1pSZi14ajNJaUY2WHBxWi1tcG9Ub3ZXZzZkRDljaGIyeFFyRVdieQ?oc=5"
-   },
-   {
-    "title": "조용호 오산시장, 기아자동차지부와 지역 상생 협력...취약계층 복지 지원 나선다",
-    "source": "경인매일",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxRzA4ZHBhMXlxTGtULWRjS3BONUxDak9zOW00bDBnVlV6RWVnMTVTRUFWSzhKMVYxSWVaa1Nwb1E5MkFBSjFXalFGQzdMcDJsSjAyMk14UzBOWXRIQWE1OThsYkFobTRU?oc=5"
+    "title": "NHN커머스 기아샵 유출, 이름·CI·차대번호·차량번호 노출",
+    "source": "내외경제TV",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdkVJcy1JYUJSUHd2WkNXMFlyczh2c3VjaGFrOUVBN3F3anFJd0psWUtkeG9mX1FON3FuRDZCbUtKYVZocXh2Q0wzQi0tVVc1SUUxSlZwckdHbFdRTFNaZTZYZnFDeTNNaGpF?oc=5"
    }
   ]
  }
