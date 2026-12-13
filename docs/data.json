@@ -1,107 +1,107 @@
 {
- "updated": "2026-12-12T20:51+09:00",
- "weather": "안산 현재 1.8°C · 오늘 구름 조금\n최저 -2° / 최고 5°\n강수확률 0%",
+ "updated": "2026-12-13T18:40+09:00",
+ "weather": "안산 현재 4.1°C · 오늘 약한 이슬비\n최저 -1° / 최고 6°\n강수확률 57%",
  "events": null,
  "market": "• 환율: 1,323.7원\n• VOO: $648.43 (약 858,327원)\n• QQQ: $640.57 (약 847,922원)\n• TQQQ: $45.92 (약 60,784원)\n• SOXL: $33.73 (약 44,648원)\n• SCHD: $34.02 (약 45,032원)",
- "hotdeals": "핫딜을 가져오지 못했어요.",
- "trends": "1. 하루\n2. 도경완\n3. 메이플 자유전직",
- "summary": "[자동차 부품]\n• 이름은 화성, 시선은 '우주'로…시, 지역 자동차 부품에 항공산업 날개도 모색 - 전자신문\n[현대차]\n• 중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 추진 - 머니투데이\n[기아]\n• 2026년 12월 기준 기아 자동차 가격표 업데이트. - Vietnam.vn",
+ "hotdeals": "• [롯데온] 네파키즈 27년 신학기 롤리팝 책가방 550g (43,220원/무료)\n• [톡딜] 추억의 옛날통닭 550gx3마리 (15,900원/무료)\n• [네이버] 니어우드 월넛 원목 슬라이딩 수납함 (395,200원/무배)",
+ "trends": "1. 디스코드 피닉스\n2. hd현대중공업\n3. 밴쿠버 화이트캡스 fc 대 세인트루이스 시티 sc 순위",
+ "summary": "[자동차 부품]\n• 미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑ - 연합뉴스\n[현대차]\n• 현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행 - 매일일보\n[기아]\n• 조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회 - 서울일보",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "이름은 화성, 시선은 '우주'로…시, 지역 자동차 부품에 항공산업 날개도 모색",
-    "source": "전자신문",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zcDRxU3F3dThmLXB3bEl6T1RIOF9YN190dEJMYXBVVmNsX2l6REpscDRGaEppcUxyZnY4U2JPMWNST3dvMUhHYVJCVVBpQQ?oc=5"
+    "title": "미국 '중국 부품 세탁' 지적에 차 업계 긴장…통상 불확실성↑",
+    "source": "연합뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pellHSk1JWm1maGZSc2hLLVVWMERobEl0YjlBQzlScGwtWTVHLVVFd25YME5LMEtTcHBtWUtsRXRnVWR2YV9XanBWSlR0MEJMWUI0ak90UFU0WknSAWBBVV95cUxQc1ZWMDZRUVlLdTBWVDFLM0pHZG14NVNfUkN6bTRWSXFUdUszOGNoYmt3NjNZWEFPQnJJbDRFZ2hlUHhnUE1qU05XTFF6N1hwZHg1YzlaNXdmWWxVaU1aRFM?oc=5"
    },
    {
-    "title": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
-    "source": "매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlTVVSZ0NVSjFENzhhRmJILUVZelZJX0tUc2xQc1dpZ3RxdTgzZUFhanE1d3lUZGQ4cXRUVFJDWlBJRW9fWjVndWFWUTlRVmpreXQyUg?oc=5"
+    "title": "美 ‘중국 부품 세탁’에 한국차 콕 집어 지적…통상 불확실성 높아져",
+    "source": "자유일보",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5el8wbjA4Q29PaXRiVTFxbVNsNE9weEk4M0hCa1hyQmZ4M193STlOeVlKc2FYb09CbDM4cGtOX2VtdFVZLVJ2MW9wR01WakZCNmYxVEMtSUdJeTBRLVZENWk4dUxwUUpfNFpR0gFvQVVfeXFMTUhKZGFsbnhtWmRXSHU0YVF4SThMSGpSWGNuZU9VSnRWRFZjM2VnM3YyUklWMTZndUk3Tk0tNHh0dFV0dTZ6WF90YnRmY3ZGakhpZFkyMHlvaXFRQzhqZjlabmtLYlE5NFE2bmlGMWdn?oc=5"
    },
    {
-    "title": "[글로벌 인사이트] 美무역대표, 한국 자동차까지 정조준…\"中부품 원산지 세탁, 美에 피해“",
-    "source": "https://www.moneystorm.kr/",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MYi1ZVkhNeEtyWk16Tk05dElEYTN5b0lzb013dWkyYUkya1VacTRnakZNQTVTRmliRXBBWFV5cUhWa0s1TUU1TzNEVUVWVmVIelJoWWRrS3VtNHhTS1c4MmZDcWNwUXFPbXc?oc=5"
+    "title": "美, 한국 자동차 중국산 부품 사용에 제동 거나…현대차·기아 긴장",
+    "source": "이슈밸리",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WNS1OZmYzUWE0bDE3a2puU0w1VWZndl9fMjJhU1JCOFZJcXlqd0FFcEdiYzhhcGVMM3F5Skh5NUN1NFVKanZxTzJiTGxKUnV0Q0NqN0lYc1NYaWxvNlk4VEhIaWcxV3FPQmtmOQ?oc=5"
    },
    {
-    "title": "경남TP, ‘미래자동차 부품실증 및 사업화지원사업 수혜기업 최종평가 및 성과교류회’개최",
-    "source": "경남포스트",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oVWhYdGszLWwzcE5Na2F4emNFaUlJUDQ4QkU3NHItT1FpSDFhSHR4VzdCeWl3OE1ZUVJBT3ZxMHF3V1g0c0tobXNPY2ZsdzRQ?oc=5"
+    "title": "[흔들리는 자동차 강국] 車 생산 감소의 나비효과…부품·철강·고용 위협",
+    "source": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pX2RKdXVqZ1c2T0dwX1BYZHRLNXJiVVBVZHZMMWdwSW9NaEs2LXVBRjMwbnpBbkNSUUkxVjV0eEJ3cF93SldGNUY5LWxtUWY5bUhsQkJqMUM3d9IBWEFVX3lxTFBfUE9MZHhBZHJCTzhKSkgxSW10dHhTQ2lfeXplU1dsOVVMbWl0NGN1TFFKQ214SmUwQ215NmNHdkpLWEJHR0NRcjFJX2QtdXNkaVQtcVhHRFQ?oc=5"
    },
    {
-    "title": "미국 무역대표, ‘한국 자동차기업 중국산 부품 세탁’ 강력 비판",
-    "source": "씬짜오베트남",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VWm5jcXdoOG00YXRlX09QSjdfdThHRUk5M2VoRVlGOExxSnFUNUl5em43OVNRR2o0UTNZaWNIaUZKSzYxWDFRWg?oc=5"
+    "title": "美, 한국차 중국산 부품 겨냥",
+    "source": "데일리굿뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoRFpoWkdTMmdsOHJaLU04LTlNWlc1UFpzY1YxajFmalZJb1dyTmNEUmlJSkpYWUJTbWNtM3A2YmNSTzZ4ejBvSFUtUjhobU1DbUJUcXlGYkRRaFVGZFJBa3ExdzlBUmk4aHFnbdIBcEFVX3lxTE1ic2ZGd0ZHZEd6NmFTWm5QWXlRUC1pa05TYmlGWEJVclY0QnhmLUNVWWpZQVJMNkNTcUYyMDIxd3F3YmpHRlRBOFNES2JJUktmMHZib09NNUNoWjZrckZVcEUxX1p4d042UV94VjcxdzY?oc=5"
    },
    {
-    "title": "현대차 아이오닉5, 배터리 결함에 외장 부품 오조립 의혹까지…품질관리 도마",
-    "source": "뉴스필드",
-    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQWFEZE5fVnZiQ2NldE9fSklWWnVnR0twZUhKNDlwT2psZjQySlBWeFREQXF0azNMYkRtWHB5NUxGSmc5UnE5eFFIRlZibDNrQmNzc0FQdm9oQXhBRlFqd2JqSGFpTlJ0R2gwd21mcmZzSERrVzNFdVBLUkQwZHdQNjc0RlI3Z0FrdzZXajFRRUFJcGhEb092YVh0VWlvc0pXQjFhVUJ1Yzc5ZHplYXk0VWZUcnN5VVhuTlRYaDdDaDhMUmkyZ0t1N3p4YnFrMlRWcFR1eGRITDNEZXBkQjFtQ2dxRE4zWnhIVFYxQUVWWC1lX3VuSFBMNnc0UEJzMUhWWm5saEc5U1pfWWVVM2NlRGdpbGdQOGotU2VaZUY0ZVVqSFNOUzRMQURUWU9lYVlMbUJaVUZIZTNBVndWWGlpZmln?oc=5"
+    "title": "한국 자동차 공급망 부담 커지나..미국, 중국산 부품 사용 지적",
+    "source": "한국정경신문",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82aUhRUnZRMTEyYlFxYlR6TGxLM29waVotczJfejBOeUh2X25RNmczUF9zRml6OUZtaUVLRkxwNVpKYWwxVWtqQ2FKLWMtQl90VVE?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 추진",
+    "title": "현대차·기아, 인도서 90만대 벽 넘었다…크레타·셀토스 흥행",
+    "source": "매일일보",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcGNieThHTGVnWDFlMnRHekpDX0NVSExKaUlfb25xTnZaY1pjZWpSRHVIWEtwdFdfVE1DYXR1MmU5WFJscmN2UjdRT0x4T01CUkhxWGVPaVhGTnJpcVFtbDVIcWo?oc=5"
+   },
+   {
+    "title": "현대차·기아, 인도 진출 30년만에 연간 판매 90만대 돌파",
+    "source": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2SXEzdVRKb1RDa1Q2amZXdVVpSmVKcmoyZGZaN3c0TTBOUU10RUNoUEQxT21FSVBqdi1wTmQtdU5LYTByd0J3N1k3SjJBdw?oc=5"
+   },
+   {
+    "title": "현대차 넥쏘, 기네스 세계기록 뒷이야기 들어보니",
+    "source": "ER 이코노믹리뷰",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMYWRzTUIxM0MySEhJVmQzWDcxejlfWklNbzJWT1VzSlc0TzNFSDVhZi1FVng5TnBtVnF4T3RkVUM3R1lKQVdOX3JSTWkyWGpPREw4UVNTajh0NFFqRnlRUG9TdF91dWJuSDR1Sw?oc=5"
+   },
+   {
+    "title": "현대차 넥쏘, 수소 한 번 충전에 1469㎞…기네스 신기록",
+    "source": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiOElKbVlZSGJGNWFJdzhzWFFwa0haS1ktdGYxbkpBVGN2bkNNdWNRbjhDTEhDa2ZVTGZyYnZHX2lLaFJqUFI3cHV1eHk2ZV9vcm9oczln?oc=5"
+   },
+   {
+    "title": "현대차·기아 '셔클', 상암 레벨4 자율주행택시 호출·관제 맡는다",
+    "source": "뉴스핌",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PeEVUcmkxaURicy1ZMmlubUZETUJQbG90OVo4RDlLWGhLbmZpZkxQS1J4ajdMTHlvNVZ6YlhycUw3RnJFZC1sWGhUWENOSUhyMTJ0LVNvVHN1b3hV?oc=5"
+   },
+   {
+    "title": "현대차·기아 '셔클', 서울 무인 자율주행택시로 영역 넓힌다",
     "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RRDJiaVJ0WjJOOUhDaFpiUExZTlJIYXE0ZC1xRy1HNHhzNXV3TUdnVkpPd2g5MzNOMFhTQkwyMll1TXBNaV82UFVkajBPN01YbUF5eVhldnNWMVpaZEROV3NfTndkazI4b3lN0gFwQVVfeXFMUDRMcjlpX1VtdW83eDdpN2wxd2ozYTZQaDgwbUhuNVFxSzNoQzYtcUxzaGx0LThVczhsaVp4LVRHSkNCT3M4UXJvUC1QcjE1ZFoyM3dpc0MwMzE2MlFrdF93OURTTTB2bHcycEVqNGNYTA?oc=5"
-   },
-   {
-    "title": "정의선 현대차그룹, 전기차 생산 확대했지만…수출 18만대 세액공제 사각지대",
-    "source": "뉴스필드",
-    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWlFEekxkcXFfelFPTlFUVTYyNW1xR3RxSjVpSllhRTdKeEplcmZlYU1LempmOEJqUTBOcEpsRzloNjlvVjFmUURNR0VMYWI3UlhyYW9VeU5HZ2xxbElDQnF0NFUyNTFqVXV4TjRJWEtfX0VUU0hqQ2dmaTB3Sk5ac3lZM2lreFdFVXdXRzA5QXBheWdFX3hfMTB1ODhUcFcydnhCLUhQZGNrZzk5YllSaXFBWW9UZkdnVmM4eTRzdlRDTE00dWk5NWJab0ppNWVhMnRZZlNpYXFqTnZkNzRyaEZhdF9Ba3ZLc3gxaThZU1lPUXdXaEVZekliU0tMVWxQbEJqTWFNVWxVUF9kN2ZvLWF1X3I4VWpMRl9vVjh3aURtX2cyTmNYV1R3VjFHTlZtUG5wcw?oc=5"
-   },
-   {
-    "title": "현대차그룹, 자동차 산업 강화 8.5조 상생 지원 : 네이버 블로그",
-    "source": "Naver Blog",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUy1GNVZELXhrZ0Q0blpENzhwREprbVpQYU80T2hobDJ3bHpIT1pEV01TWHdLaXNJT0hGZjRqTmdHeHFoaVNyRnltN3YwSFQ1OFY2aDR6a2dRTUF3b0FCQnRQYU4weENnWF9vcHQwcXNkOVRiYmlRV2VIVEFiaHl5UGVjU1dubHFaaUowVG96WQ?oc=5"
-   },
-   {
-    "title": "현대차 울산공장서 50대 관리자 기계에 끼여 이틀째 의식불명",
-    "source": "뉴스토마토",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jd0pfOVRidWhGRlhRV2h0cnBkbkNqWmhsQmRfNUlRYllzYlQ4N3ljaGhzRk5tZEdlbFlHWFJ5Szh2TWRnVlpNekdscU1kVGE5WndQeUQycmM1UFFJVTZHeQ?oc=5"
-   },
-   {
-    "title": "산업부·중기부, 현대차그룹과 8.5조 원 규모 미래차 전환·상생협력 추진",
-    "source": "elec4",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WTm5IdWVHZ3VmUG5tZEFhbk5JN3N3T1hHZDRoS0dZVHVSa2xKTXNTUHRfWS13SDM0ZTZpdGNMRDB6ZnVaeWRJZmktUVhZanBIb3N0TnF0RWRHU2Q4SE1tX0dvcU1tekI2VkxuSDFR?oc=5"
-   },
-   {
-    "title": "현대차, 미래차 전환 위해 협력사에 8조 쏜다",
-    "source": "조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1BaR3RROTBLSzllOUZlQWRoQTg3UnNtT2djN0FKLXFzVjhKMDBmQkVXV2k0M19VTlliemtHU3ltYVVXWm10QkJYMVFOWnFDbVlXazZLTDQzSUpHNTFjaFBab2xoWGNPVi1aNjJvclBEV2NzQVp5TXptaXJ6dHRNNEdqd2lHU291dGNXMVEzWQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBVYmFyRGlsMlVrU1J4NDViOGI5aW1oNDJMXzlPMzc2RW41c3d1T1JCYzBwYnl0MjR1UDhJZkJtbldCRkNFTlB2YmxnZlE5bS1OZHF0THR2dnQyZURLdTdMUmtUS3dYNW5NVNIBckFVX3lxTE1oZmZRcVBGMVQ3a2JVSlFjZExrUmVMNUYzbFlIVENZV2JIN3hSWTlMT2I1UExUQnhFd0lWbjV0X3VaMVNLOC11TE5YaldSOGFfV1ZaR1NwemJFYWR6NGRfWlJ3aFFQczg4UmluX1VNRG9XQQ?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "2026년 12월 기준 기아 자동차 가격표 업데이트.",
-    "source": "Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTljRUlOV0gzOGlwVF9kRE1RQlplczNxY3B2d3ItaDViVnRDcnJSRXRlRG9lT0Jhb1FUSjZWZ1oxV05aelYtTzdyVzNfMFVTQXI2SzJxZEJDQkdWdWVKSXFwTWRtb0RfQTIySHNneXBMRTNoVGFERGZ4V09NOXVNVGxhV0w?oc=5"
+    "title": "조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회",
+    "source": "서울일보",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yeUlrd2lMWGpPVHVHcHAwOE05X2d3WFhBcEJRTUpaYlNFYTU0QW1VN3JHRE5xaWYxMVhFenQ0Rk5yLVozcUVrMHllZlRZamRpazZzeTc0eE9DV2gwdXdEZkd0UVBGTDk1QU1HUNIBb0FVX3lxTE4zc0JzMVg0X2JXTnN4X3lqSmNNZnFTRE1Nc21TdjZYejdFMHlQNGptamVUSl9saUJYYkFRNzRuT21WR1pWREUwaGJNa0VRak9ScmtwWERqbW1YZThwc25QR2VLY0lyZkNyNFFFQng5QQ?oc=5"
    },
    {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtMkF1ci1GN0RxSVRZSXFHcnhlbFFmQVVXMVh5SkZJeVNoQWZEdDJWQTJVd2lBS0dtSlFWWmJUN2Q2clRmX1Ayb2E5Q2k?oc=5"
+    "title": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
+    "source": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWGZsX3NJZVVyb0h3YnNlVFJJYy1nNnhrVGVobUFXRHJiSWVvNjRVV0o3T0NBZk9nQ1FidFlKSTRlVTNER1VKX2VxT3hFTGs1bzJ6WDZB?oc=5"
    },
    {
-    "title": "기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다",
-    "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nMUYyY0JhdVNEZy1tVUFiSkUwZFc4ZlZvQlZZNy02akQ0YWVoOUpLb2NrRUFfYnNXdUVSRTJwaGkxWXZjZVZnN0FscUdjUXRHdUlick9yRXRMOTNLMWlIVk9EbmozUzBGRFFKVtIBckFVX3lxTE5EOS05VjhER016eHROZkcydmkzRHh5Wm10bm9qSmEtR1pDeFgwb2xXWkwxY3JYOXBaSWUzRFNnY0J2d0NTY1BKNHpGWDdNbXpQQVF0ZXRWbFJWdlU2WmtmUjB5b0ViTjhQdHN5M0J6UGFBQQ?oc=5"
+    "title": "글로벌 픽업 시장 첫 도전에서 정상에 오르다, 세계가 인정한 기아 타스만의 경쟁력 | 저널 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNXJoeGhtVHNFNXk5aTRGZndjcEktM3V0Z3JHSWttdzdEems4SEIxbGE0NUpvc2syVkE4RExvTXRXY0k3clF2X1hWbVl4QzdqOWhqWjBmdTQxR2RHRzFLbGNjVWl6b0xxd190endqY29sQU04NFBraFB6ZkhzV25zaTdGOWxpaE5TWmhpVFNTZGlhMzR2?oc=5"
    },
    {
-    "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGFRMlA1YVhUeHI4OW1mZlNBTGl3ZkdNVm5PQ1NtNmlDUURFQ2pfRmhlOEdudUF1M2o3Q2F0eExoOEw0RmE0dTBBU1BISjNOXzRrMXdHV09rNnJpR3RwNUt1cGpTWWlTWnE0cHdGQ2pXTG1FNDg4VnVqZXZra1F3SkJ3?oc=5"
+    "title": "인도 진출 30년만에…현대차·기아 첫 연간판매 90만대 돌파",
+    "source": "서울경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZzBPWkhaU1IzbVVjOFVHMGxsaXB5NXJtMFhIOXBIa0lEbDJwelJPczhVUF9TaFc2Y0FnVWJCOTNVR2ktSEUxVDcyVU1fcThGN0HSAVNBVV95cUxQX0ZwYWdKRndKdmhxajk2N2RKSUNPUldsZUxLX0VuRVFGNm4yVTU3NFhCM1hVTWtrOWE3bVAwLUhOQ1RIN2RjRXlwUmkxcEYxaTROSQ?oc=5"
    },
    {
-    "title": "조용호 오산시장, 강성호 금속노조 기아자동차지부장과 간담회…지역 인재 육성·복지·체육 협력 손잡아",
-    "source": "정도일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5peTJpLXYzN0NZQ2lfVFVLa0dyd2puUlM0WWRwSmdRRWNRS09WNVNVVnVHNzVCT1RhVDdEOWZXZ2J0Y0tfU1ljTTllQVNCMk9BSXhSYS1OX1Y4V091OTJtbWduUHA?oc=5"
+    "title": "현대차·기아, 인도 진출 30년 만에 연간 판매 90만대 돌파",
+    "source": "천지일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3eTE0bHpjaWVZRVF2S1ZjMmo3TVpXMFpxZUkxU3J1Q2pRUHNkUmVlVWdsbVpTNjlfdi1odnBYQm1DSlhrdUNQVVF1dmFPZWU1ZktEd1JFZ3FncFBkanQwNHcxMWJnUzhKZHc?oc=5"
    },
    {
-    "title": "NHN커머스 기아샵 유출, 이름·CI·차대번호·차량번호 노출",
-    "source": "내외경제TV",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdkVJcy1JYUJSUHd2WkNXMFlyczh2c3VjaGFrOUVBN3F3anFJd0psWUtkeG9mX1FON3FuRDZCbUtKYVZocXh2Q0wzQi0tVVc1SUUxSlZwckdHbFdRTFNaZTZYZnFDeTNNaGpF?oc=5"
+    "title": "상암 자율주행택시, 현대차·기아 ‘셔클’로 호출",
+    "source": "대한경제",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLd0w1MUZjeVlHTmE0bVA0SVNoakh5LU1YcDRkdjVoSkJyRmFoOVJ2aEpJSGN1TVBQSjBLUlcxYl9UZk5OaXlwYThhaVJwMlg1ZEtOcjF4TTNTRHB4SkhsWkV6aHVyd09DVXFtVlFiSUZhZU91?oc=5"
    }
   ]
  }
