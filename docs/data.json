@@ -1,107 +1,118 @@
 {
- "updated": "2026-12-16T01:02+09:00",
- "weather": "안산 현재 5.0°C · 오늘 약한 비\n최저 4° / 최고 6°\n강수확률 100%",
+ "updated": "2026-12-16T18:50+09:00",
+ "weather": "안산 현재 4.9°C · 오늘 강한 이슬비\n최저 4° / 최고 6°\n강수확률 100%",
  "events": null,
- "market": "• 환율: 1,340.0원\n• VOO: $637.95 (약 854,834원)\n• QQQ: $631.99 (약 846,848원)\n• TQQQ: $44.07 (약 59,052원)\n• SOXL: $31.27 (약 41,908원)\n• SCHD: $33.29 (약 44,605원)",
- "hotdeals": "• [카카오] 매콤한 석박지 2kg (9,900원/무료)\n• [11번가] 국내산 세척 부사 사과 가정용 4kg (10,970원/무료)\n• [롯데온] 아망떼 물티슈 아띠 70평량 70장 20팩 (14,980원/무료)",
- "trends": "1. 위대한\n2. 생계\n3. 김구라",
- "summary": "[자동차 부품]\n• 유럽산 저탄소 제품 우대안 잠정 통과…한국 자동차 부품 일부 포함 - 전남일보|진일보\n[현대차]\n• 전기차 구매부담 덜고 생태계 키운다…현대차·기아 8.5조 풀어 '상생' - 머니투데이\n[기아]\n• 기아, 2026 Kia Inspiring 학술대회 성료 | HMG TV | 현대자동차그룹 - Hyundai Motor Group",
+ "market": "• 환율: 1,357.1원\n• VOO: $633.02 (약 859,046원)\n• QQQ: $626.53 (약 850,239원)\n• TQQQ: $42.94 (약 58,272원)\n• SOXL: $30.14 (약 40,902원)\n• SCHD: $33.04 (약 44,837원)",
+ "hotdeals": "• [자사몰] 커버낫 패밀리세일 C로고 맨투맨 외 최대 ~83% (35,887원~/무료)\n• [G마켓] 쌍화 순살족발 300g X 4개 앞다리살100%(17,790원/무료)\n• [GS샵] 국내산 수제 두부과자 110g x 5팩 (8,900원/무배)",
+ "trends": "1. 한준호 행정안전부 장관 임명 강행과 여야 대치 상황에 대한 최신 소식을 알려줘\n2. 밍크고래\n3. 노종면",
+ "summary": "[남양넥스모]\n• 유럽 최대 무인이동체전 'XPONENTIAL Europe 2027' 내년 3월 개막 - 드론매거진 뉴스\n[자동차 부품]\n• [하성용의 스마트카‘톡’] 해외 생산이 늘수록 국내 자동차부품 생태계 기반을 지켜야 한다 - 메트로신문\n[현대차]\n• [단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단' - 한국경제\n[기아]\n• BMW iX3·기아 셀토스·아우디 A6, 자동차안전도평가서 '종합 1등급' - 머니투데이",
  "news": {
-  "남양넥스모": [],
+  "남양넥스모": [
+   {
+    "title": "유럽 최대 무인이동체전 'XPONENTIAL Europe 2027' 내년 3월 개막",
+    "source": "드론매거진 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVg4bXQ4cC1oRk9wdFZTSFRzSndNLUUyMVZIdjFDbWhWWnZyNm1XaFQ3cEZ6aENsN1luUnRyNVVNT2U3NGUwMkFDZGxlU0dad2lKTy04ZzRjQ2VmLWFVX0tJZkU?oc=5"
+   },
+   {
+    "title": "유럽 최대 무인이동체 전시회 ‘XPONENTIAL Europe 2027’, 독일 뒤셀도르프서 열린다",
+    "source": "아이씨엔매거진",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOMXd0WDAzcU5fSFY1T2ZzQ3A4SlhYZk5FX1l2c1EwMFBCWkhjN01YZ2djajhWLXhMbTdoXy1ORXA3LVVHZjFPRUItY3p0MjB5cXg4VVlJclE2U29lVW1adEw3VzcwSi1Yb2YxNVl5am4zM1FSQXNvaG9uRkpYbTJ1X2x4Zmt2REN4QTRYX21VRllzTGxWNU9NUWpfVTlpTkt6RTViQkpEMm1SUzlLdUwzTFZ3NHdSR3diZ2JqeC0wYUhKUktqN0NkSTljVTNpUW0wRzlCTTJ0Y1dBQ0YxYnRJOU1BOUo3VXZ0MDc3V185OXYyLWFBZFpjbUVNSTBaWHBsaVQ1Vk15Vm1MR3ItVFV0aXRUbVc1bGg4UzdaUkZpVC1WNW1jRGJlY182NVJmWnJMdFdV?oc=5"
+   }
+  ],
   "자동차 부품": [
    {
-    "title": "유럽산 저탄소 제품 우대안 잠정 통과…한국 자동차 부품 일부 포함",
-    "source": "전남일보|진일보",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aWm1BaUtkQjc1RUp5Q0FwaHVPTWZGN1RGd0dDMkRwa2JSeVlIVnJiek5EMkdvN1lrU2lIbnBqLXIyT3pQRUF5LW85OEZLMk5vLThNQWV1MGRQMExEWFlLV3hwZndlR3h1Q0tYWWQ1TQ?oc=5"
+    "title": "[하성용의 스마트카‘톡’] 해외 생산이 늘수록 국내 자동차부품 생태계 기반을 지켜야 한다",
+    "source": "메트로신문",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5abjZiY0NjYTMwSk1FdmdMeUV2WmtSdEZ5aUJoMkR6LUExTmQyMldfOUpHcmlHbXVLV21oMEhBbVZiRzVkS29hZm5mZ04yTEVQOEhyOUJHb2JwMjBHWHZKYg?oc=5"
    },
    {
-    "title": "韓 자동차 부품도 ‘유럽산’ 인정…EU 산업가속화법 상임위 통과",
-    "source": "서울경제",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5U3BsQWd2ZTlmVHBsbHd1dXRrUlZiQ1lwcS1LZlhpMXd2b2liU1RwdXF3NVRIUFdXd2xSV1JnMzRsbDFpcG5mSW0wWDk2blFtdXfSAVNBVV95cUxPSVRtQjIxNE5Td25GUEdUOWFGSVRObVZqV0NGdFF6UEgwTGc0VDZGcmJ0dlZ4LW9oRnNEM0F1Z21MTkdWcHAxU3M2c3I4LXZzMlhzRQ?oc=5"
+    "title": "[기획-메르코스코프] ① 美·멕시코 관세협상 불발…한국 자동차 부품업계 부담 커지나",
+    "source": "국제통상신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQkd0X2dkSzlMRVA4bUxWbWZrZEZOS19kczJyTkd4VWo3cW9nOXpaLWFhUm9Uc1AwNGp0ZnlkeVQxZDQ0dGpQdmppT1VEWnJlbUMzbHlnN251UkZaQ0JnWmtjWklIc3Fn?oc=5"
    },
    {
-    "title": "美·印 무역협정에 인도 수출업계 '방긋'…섬유·보석·자동차부품 등 수혜 기대",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zSkFGbzBReXY2aVJRelRhNm9HbW1iVW9vRGlMYWFqS1BpUmM5NzhxRFJQczYzNE1aZkw5cllaQnREU3RPMFhtSl8zMVAyYXRBQmU0N2ZNcTAxU3lJ?oc=5"
+    "title": "[숏폼] 자동차에도 성분표가 있다?",
+    "source": "IT동아",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kZjdNQk8wb1JyeGx1VktDOWl5ek5OOHhWeHM0YlRIWlRYbnAtcEk5YVRHc09oYmFRMUdTZmtRU2NiUQ?oc=5"
    },
    {
-    "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목",
-    "source": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmZEeU03SUdaSTFHd0hnX2UyTk9IcnlDWVJmMHRVMTRYSWl2cW5XSXpKVG91ZXFtdUhpeFd5U3drSnpjV2xDcGZfMUdpb0tkZ2RBclhVVENFa2F5amVZWWhFVVBxeV93WUUwQmhXZ3Zva3Brcl9HS3JYZElCa0Y5a05wNUdCdW9n0gGcAUFVX3lxTE9uRWd2SENpZWo5bWVpaTAza3NfcmttNlJFZGJXRXRlZk0xMWkzb1dteUJwWDB5Wm5PdVRLcWZZb3V4VE9MNjFzc282YTRmYUNaZFo3QllOQmZyZjY2d2E4LW8wRDBkcXpiVzJ1ZjdpWUdqd0pjdGtXQnNDUEJsdmhqS1hkWlB5VG53UllVX0xrVjZuVWhzRHdSTW42Xw?oc=5"
+    "title": "EU가 중국산 자동차를 막으려다 한국·일본 부품에 예외를 열어준 이유",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWHFzS3UwRWNoMER6c282d3c3bXhpbTA3TEtOX2QyNHg4QnVqRXRIZ0p3MkwxNUZLS3NON2Jfam9xRzR1NE1vUTBBTEQyajFKRElhbDVMUmdtVTlDQVFBMEZIUGh2QnJvNXJ3ZnA4b2NuOVZUcF84Mi1vQ1MzSWo5Vi1R?oc=5"
    },
    {
-    "title": "EU ‘유럽산’ 빗장에 韓 부품 예외…현대차·기아 한숨 돌리나",
-    "source": "서울경제TV",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdFFvdHRTWi1yVkRUektJS24tZk5CSlhPZm9BX3NQMFRiVVplaXVOejg2N09VNkxrREVta3dmNHBybUQyS0FlYWExWV8xZFFiZEZ5b2F4Sl9DQ1JBRjVJZWxXVWU?oc=5"
+    "title": "[심층] 車값은 깎고 부품값은 나중에…中 전기차의 숨은 장부",
+    "source": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kLWUwekswMk1TNDFaWlZEUnU5TTU3NHd1YndZM0hEUTh1djA0aXNIUk5GOVhMOHN0RzlZU2NJZTNsV1JKRlJyWHpaSDNtd0ZfTzJMN1FCQlFLdmc?oc=5"
    },
    {
-    "title": "베트남 자동차부품 시장, 중국 의존 심화 속 한국산 ‘기어박스·에어백’ 선전",
-    "source": "기계신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4teUphRkVZMU1TajdiTmJhZXE0R1RpU2tMbzRlQ2tqUHNyVVJ4ZGlaQWpLWDY5MmNxamc1eDYwMVlXUXlIZmRmTGhYaDMwNmt3UjVfX3J2cFBvQWVtajdlS0NTMjlralk?oc=5"
+    "title": "글로벌 자동차 램프와 전동화 부품의 강자 - 에스엘",
+    "source": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeHAyTTg4TkZNbUo3WnktUjNYaU9jV0p5YUZnWTI5c1Vya19UcVd1SHlCOTVVODhncGprSUpIeWI0eUlXZ3NfWjlNZ0hweUM5Vm56V01ZaWY5Mm9VT1QzOEVqY25XaWJUMXlSanN0T1dyZ09ZNUZUMFloTW1UblBrOTdqN2xFdw?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "전기차 구매부담 덜고 생태계 키운다…현대차·기아 8.5조 풀어 '상생'",
-    "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJEbVRFSnFRZFZ0TjFNY0JOQklFcXhZc19BMDA5NlZwTTdzMmx1eWlxTnloWjlFbkVQS21KR0NXS3BnbHlvbDRuZ0dFeXJpc25JN2VOSnpFRFJ4M211VjZWRmMyYXZ3ZHBXTtIBckFVX3lxTE1sNTBNMHRjVFFZaFVXQ3Y1SHU3dW5JRHhBcEp6RVptQlRFMFEzNVU2WllKUldZeXdJLWUtd0N1cDRDcm01YXVHQzlxbjh5ZXFXZWVqbVN5QnBfTnZzVjdTcXRzSkdvZ1FZMFpoSEhyWXZ2dw?oc=5"
-   },
-   {
-    "title": "전남광주시, GGM 2기 비전 수립 착수…현대차 추가 투자 유도",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DdWRray02cGdpd2RFYWRzdnM2Y3N1MjFfZFk2ZEUyU25GZW5mWVNaVEFPYkJkcTN1ckFtcHlwUHI4ekpGNU9wRVhETVU0bUdqWlRRV3FRTE5BZzDSAWBBVV95cUxOZHg5amE0ZDY3ZlhTYldVWlBTdENBeHNjdDhkVThiR3dtYUVOTDFCTzVkNDNCLXhGSGZSOC1RZEVhOTdRaE1sU283QnFscGdEMlZXTk1sZDlCNUJPbUVtT2U?oc=5"
-   },
-   {
-    "title": "1년 만에 뒤집혔다…中, 美·인도 빼곤 '현대차 텃밭' 잠식",
+    "title": "[단독] '차값 비싼데 중국차 살까?'…현대차 결국 '중대 결단'",
     "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DN0tOZllNV3UzN1JLenZEM2NHMWRCOWlhXzE3Tmk5Q2w4MnRucDB3eThxNFZIZUc2akRXUXZWRVZFRXZoY3JJeUVRVjI4SmVSTlRTUlBhY2dqQQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzcE8wM2F4UEFkQWYycTR6Z0lIbGhtTFItY3dYOUdvX1dGelFUM1FnaTVvbUhKLTNwREpkYnh0S2h0c1lZcXd6dXF4Ym9Kd3d3d0g1ZGljdmd1dw?oc=5"
    },
    {
-    "title": "한국 기업, 체코 신규 투자서 독일 3배 넘어…현대차·한수원 동시 부상",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVkYzbGF5ZDlMVDR5VUUwQ1JMZndxdzNuWWsweG9EcjZsc2V0b2h4bXRlZlZ3NmZuZHA4c3lPeWdiVjFfdVZ3NC1NVnhrQ1hZbEZGYk1DZWtibEFxS1VMbGFLVFNadS1Sb0Vpa3FjOEFIWHNtR2djbmkwX1NhcEo5c2JR?oc=5"
+    "title": "[단독] 현대차, 자율주행차량 주행평가 재도전에선 성공…적합 판정 받아",
+    "source": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcF9PamFGSElJTVg5ckhpZG1EQXlGdU5pZVNXaEMyVTAwQ2tVT1pSNExvQnZzclppT3BLOUUtOUtKdkZ6dnRiS2VIR3BlZGdfbkVJX3ZPZ01Mbkk?oc=5"
    },
    {
-    "title": "기아만 40만원 선물 지급에 반발… 현대차 노조, 사내 방송국 장비 훼손",
-    "source": "Chosunbiz",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVi1SZWVxT0xIbVNoV19aMHRhWW1pWjYxcElVdFhFM2lYeHM2VDU1aXFRckNmdVlCdUVzUVNlZHNzNV93ZnZkT01veFNYcXp5ekd1WEFBMGVVd1hZU3gtbERzUnRjbGtzNFR6c3lxcTdwNFAxZEZUOGFOWVUxM2Y2LVZyNS0yWHFQdVHSAZ4BQVVfeXFMTW5HZVVzdlpqVnJhVEI3WVNOcTdoejFrVmF2VmRGVmY2VE1zLXRQWmtVZ3FTWmE0THhvMzYyTFdZS0dXRWRGNkVGQk1nNWVWYUdhcF82cGJyb3RQWElGejdFVFZRRmNueVNBNlhFMlJnQTZ4QnJhVUUtYmxIRHZUaEt1OFh0RmUxcXdkYnlCX0NPUmNBX2tIRWJCZzZOT3c?oc=5"
+    "title": "현대차그룹, 충전사업 통합… 2035년 충전기 25만기 구축",
+    "source": "IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1USUx1Y1h2VkhDLVRWbFkzNzhGWUNvYnkwZmdwZS1Bbi12a2hmeVkyUlJiVmgyclB2Qzdlb2VNWXJyaUVKcWttWUlKd1J2S0RpN2Rhemw2d3pQWXE0cDQtWG0ydjNLNk84TWVjb1JlcE3SAXRBVV95cUxOSmcwUTBocTdQT1EtYWszNTUyUE5ZaUNIYTBtb05KLUVOd01jb0tDUmlDT1JhMUFrOV9ZSG1hblRrNlQ0d0tXdWp1bFcxRWc3ODdxWEpfX08wdU5LSk5DNm5sc0xyRFQxcndyaHZYcEtzSWNMRw?oc=5"
    },
    {
-    "title": "현대차·美 GM, 전기 상용 밴 공동 개발 1년 만에 백지화",
-    "source": "한국신용신문",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoWnlQa1VpWkFsa1VpR3dxMmpaVDU0MmthSUh1aDd3SU9MekNTNHpnVXNXZm1leVdsMUFjc3FHbGVTUkdzaE40anpzeFRfa290R2N6bG5iQ0ttT2VoU0ZIM2xWWmdPUnJnNl9F?oc=5"
+    "title": "현대자동차, 더 뉴 싼타페 최초 공개 | 뉴스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2hjYmRYVFYycnltLVNiaHdFU3Q2QjRpNnNDbVQ3NzFuejlLVHF1QlRJQ1FVbEJnYzJLZmlqbmM0VXpNUHYza20tSUNhQU5GVElRQjZodV9pbFdSWlpjZGQwbHF0QjlFR1JWc3JkcTJ4cVFFTGh3QUNwbEcxYXViRm12ZExydGF4eXRvWFNB?oc=5"
+   },
+   {
+    "title": "현대차, 신차급 변화 담은 ‘더 뉴 싼타페’ 최초 공개",
+    "source": "BBS 불교방송",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yOWZtTE9mT2xKNmpKSy1GSzhnZ0VVZmpUQy1RRFd4NFdwSHFwa1E1RzBCemhfZUJMQ2xqeHdyMENUTFlwMHVtekRxbkpsUWdoRGFLNlJpX1ZQWVotZnVZN0lBZmYzUEhlRlVv?oc=5"
+   },
+   {
+    "title": "韓부품은 되고 완성차는 안된다…현대차 유럽 전기차 70% '역외산'",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpcFhPWkMyaWlYZzJMVUhMamJWYlJmSi10bmtZaWpiSlNPczBLZjlQM3p1WHBoemgzNG1WdE8xNnU3Z2hIUW1ENGRRRnpQcFhBZzlnUm5UNV9FSG1uc29SeHhNNEd4R2txb3pjUNIBckFVX3lxTE55Q21KcGpva05JWUc5WXVNLWFaZFRVV1R1MUxXT08xMENjNkhFMThPNi11QUMyZ0NGcDk1VlhkcEJ6YnhDakRZS3hMYXkwSzBPTzJrWE45YkRHelpPbnc0ZFZ5dEh0ZmNGUzZ1R2ZTMzlUdw?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "기아, 2026 Kia Inspiring 학술대회 성료 | HMG TV | 현대자동차그룹",
+    "title": "BMW iX3·기아 셀토스·아우디 A6, 자동차안전도평가서 '종합 1등급'",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteUpWMF9oLUJ2bzg4eWRVTkIxN3JhWHBYOWZVaWhaUnRNMFM1ZjlNZXoyWHZ1RDdQWERubE5rWGxCTUpXY3NSYjF2VlpRWGhGNEFycmR5Vmp1QkZSZ19ZZUdvbkpQaVluM3fSAW9BVV95cUxOVVI1OXlWak1NTE9VdkROdnlwTnhGTFpMRF9HMDNoREUwXzFNeUpvbFlzY0tqaFZpOU9VUnBGNTNGRlUwU2tjZEN4Z3p2UmdHbzJSQjJFZFhGYWNqN29YZFZzMnBiTDdtRTJKQi1QVk0?oc=5"
+   },
+   {
+    "title": "기아 미국 조지아 공장에서 활약하는 스팟 | 영상미디어 | 현대자동차그룹",
     "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcU9VQjhaVkcwZ1VnY0hvdG5LLXJFWi1LcHZZQTZtQmpCel9ZYWFoUDRXNHFFazRLRjlNcmNkcVZ3dzNsV0JhU2FUbHU5UGFMMXpjeVliY085angxeWlta0hxb1o1dzdid2RIYmZZLU5aRHdzMUZqd0E0MlQ1QzdTZ3ZMS20?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1dFRlVnVEl5SzFtZng0a0d3SXZJcHNFZVRWb0U5REtFTlFyTDZES05BbnAwUEI0NFhhbF9IcmRtcGRLM3VfRDJ3cVVuSXhuVjN0cHZ6NDlsMWxablQ3dXpKNHhWcFFKVGpURENfU1o3Y0gzR3pNSl9leGljYXg5Ng?oc=5"
    },
    {
-    "title": "2026년 자동차안전도평가… BMW iX3· 기아 셀토스·아우디 A6 1등급",
-    "source": "2we.co.kr",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIOWloakhneHdKMnFBc3FwRGQyNnAyZ1lfcWQyMVU3eTNBcjRFUkJfQV9SWmhkaXJZNndsOVRpQkFmd0ljX1VsQVhwWkJYUDBJamhPOWs2NDZyeXliT3lLZV9zVUtEMDAzNUE?oc=5"
+    "title": "현대자동차, \"기아 미국 조지아주 공장에서 활약하는 스팟\" 영상 공개",
+    "source": "로봇신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QVUs3dDhEb1RkMmRHZ3RBLUxkeXFZREpMUi1sUFN5ZGQ5WVRjNDJSeW01bExJUjZkV29EZUJIZHY5cGh4N0F2UlNPc2dYRGx4amZ6ajNkVU1vYllMQkNCVXJITnpISFpPMFNyNQ?oc=5"
    },
    {
-    "title": "자동차안전도평가 BMW iX3·기아 셀토스·아우디 A6 1등급",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53X0pVUnc5ZVpqUHRnZVZocHhiRDVScDFiWWNoV2h6UEZrOXViZG9uTVptWjRKYzNJeXcwMlI4b1M1ZFo1cnBmcFBPSlZ2ci1BUjdtRmhlMmgtNGvSAWBBVV95cUxQNG1pb3dsTEs2ckZsRzZmZF8yQ0tLOWdxbEpBY1lqS055UXZWTjhaWmlCYl94eW1xSjRRMlV0UTUzVDVPUjE2QnJ1bEt3bFpERGlyTjJVNWRCOUVEN3JzWmk?oc=5"
+    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "source": "다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wVFRXRVVER3pfa0hkVUdweVkwQ3piRWk2S1B4alFJVi1wQnBlay04Ti0tSGJ5c19TR3dka2YyWDVqYnJXOWQzNkJnUTE?oc=5"
    },
    {
-    "title": "BMW iX3·기아 셀토스·아우디 A6, 자동차안전도 평가 1등급 획득",
-    "source": "뉴스1",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLSVN6Y0FtcU9RM2FTbDRNTzNWaGM2enZTcGlKSVpqYmFweE15QzRIaHh3RERCVWxldkpxNUNwcDRZajdRMUV3eVdrbUFYdmhtMkYwc1A4NHY0dms?oc=5"
+    "title": "기아에 밀린 현대차 SUV···반격의 열쇠 쥔 ‘싼타페’",
+    "source": "시사저널e",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHN3B0QVZ0NURmMG53VWhnWmRsUDBEeWpQcEJxeXNuZ3ZzTkRmVzhzd1BBYjRBUDBDeFFuSGJiSFR6ejVhRWdQcDBQc3VNUXN4OWU4alQ1SEk0VjhKbTAtRlpkZTYzRXBRVUx6cG9iTzA4UdIBdkFVX3lxTE1LVl8zNkQ0bkgtcS13RzFLcVd3Mm13MUZnOUtCNHJtV3NLSnVVbjRNSkNiUF9PN1pwQjdzVWV5emZQX0FSdXppX1dzUnFFZ19oQ3lsYm5KV1ZvNExtWFBMT0lGaGFLLUFNRm4xSHk3S0xMV0Y2bmc?oc=5"
    },
    {
-    "title": "BMW iX3·기아 셀토스·아우디 A6, 올해 자동차 안전도 1등급",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYR2xqdmdBLXVDeHBySkkxalBBYzVTazlKLWRndk9IU3AzWFVPOUc4SnBLM1pxSTFPbFJYbXA1WUdjUTNfd1pWUF8tNXBDVXBmdWdQcmtUMUJPazYw?oc=5"
-   },
-   {
-    "title": "현대차·기아, 산업통상부·KAMA와 전기차 산업 경쟁력 강화 협력",
-    "source": "https://www.autoelectronics.co.kr/",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wMEIwc0o5UE5ZLW4tZkc5QUZ2aU5SWFRPVGtUWmlrVmtnd2xsR0Z2YUczZ2RDQVpsckhTTXdXeFdYaVJpT1NhOVpJZUtKbUpUZlQ0a0JXMHl3VzdlcGZaRm9KYzdFSVllak1Tclp3WUF5Y0U0?oc=5"
+    "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
+    "source": "지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZalNLRmxYUnBnOFdqWTdzX0E4QUxOSlY4MXBqYmJXVm5ZLXJVdGZIM01sVWhzOE9zVURLaWFuRWIxX3hPaWVBai1CMXN4VWoySlFLb3p3?oc=5"
    }
   ]
  }
