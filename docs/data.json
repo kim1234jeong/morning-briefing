@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-17T11:24+09:00",
- "weather": "안산 현재 5.4°C · 오늘 이슬비\n최저 4° / 최고 6°\n강수확률 100%",
+ "updated": "2026-12-18T10:29+09:00",
+ "weather": "안산 현재 0.7°C · 오늘 구름 조금\n최저 -3° / 최고 7°\n강수확률 0%",
  "events": null,
- "market": "• 환율: 1,348.9원\n• VOO: $639.83 (약 863,054원)\n• QQQ: $638.94 (약 861,853원)\n• TQQQ: $45.45 (약 61,307원)\n• SOXL: $35.96 (약 48,506원)\n• SCHD: $33.17 (약 44,742원)",
- "hotdeals": "• [지마켓] 잔치집 식혜 240ml 30캔+340ml 24캔(17,200원/무배)\n• [G마켓]활낙지 국내산 500g 5미(17,790원/무배)\n• [네이버] 쿡테크 10 mini GaN 충전기 100W 멀티 3포트+240W 케이블 1M (49,900원 / 무료)",
- "trends": "1. 손새은\n2. 택시\n3. 최저임금",
- "summary": "[자동차 부품]\n• 휴머노이드 로봇 아틀라스, 자동차 부품 인출부터 운반·배치 시연 - 오토뷰\n[현대차]\n• 현대차그룹 2026년 주요 임원인사 명단 - 지디넷코리아\n[기아]\n• 기아자동차 노조 소하지회, 하안종합사회복지관과 취약계층 142가구에 나눔 실천 - 복지타임즈",
+ "market": "• 환율: 1,341.9원\n• VOO: $660.95 (약 886,916원)\n• QQQ: $667.39 (약 895,557원)\n• TQQQ: $51.51 (약 69,120원)\n• SOXL: $45.10 (약 60,519원)\n• SCHD: $33.69 (약 45,208원)",
+ "hotdeals": "• [G마켓] 70평량 슈퍼대디 아기 물티슈 70개입 20팩 (19,980원/무배)\n• [11번가] 알담 국내산 닭갈비 600g 2팩 간장/고추장 (12,700원~/무료)\n• [네이버] ipTIME Extender-A6T 와이파이 증폭기 (22,300원/네멤무배)",
+ "trends": "1. 항공대\n2. 해약환급금\n3. 분리수거",
+ "summary": "[자동차 부품]\n• [EU자유무역] EU ‚메이드 인 유럽‘ 분류 기준서 한국 자동차 부품은? - 녹색경제신문\n[현대차]\n• 현대자동차, 더 뉴 싼타페 계약 개시 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group\n[기아]\n• 인도 자동차 수출 13.7% 역성장 속 현대차 13.3% 증가와 기아 16.7% 감소의 명암 - 글로벌이코노믹",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "휴머노이드 로봇 아틀라스, 자동차 부품 인출부터 운반·배치 시연",
-    "source": "오토뷰",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZcnBtNXQ1TFo4Z2Vra2dLSWJSSXd2YU1POUMxVjVLV1J5Nk0wMkU3cHNnX3ZPQjF3aTlBNDJYbkpqbEJLRjN0RTdHRFpMWXplMnFNaFpCMC15eW54?oc=5"
+    "title": "[EU자유무역] EU ‚메이드 인 유럽‘ 분류 기준서 한국 자동차 부품은?",
+    "source": "녹색경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TRWNSRTllMlBjeU1GVFJVZ2JnX1RTVzBiZmg1aFplcXYtdmN6LTRxMFJRVnlsdkZzRHJFMHVKNlBEckJFRERyODhrTDNja2ZUOHNobFJha2FUR1Q4ZkdtU2J3QlktaEJh?oc=5"
    },
    {
-    "title": "보스턴다이나믹스, 진화한 아틀라스 공개…자동차 부품 물류 작업 스스로 수행",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbS05VXFzTDN2YXNwc0hER3VzSWV1M0NEMUh3RlpiVDlFUmhNV0ZWX3ZQVVBFZmxseHU3bkJfQzhzYWZQZE9GeVpwUUF6eXF2MmstNVFHMmFsR24wM3VzMDdZTmZoMm1uUzNpTlFFbmZ6NnU0YnJFSEhSdW54NjhvTGhuWDE?oc=5"
+    "title": "HS효성, 멕시코 자동차 부품공장 신설…6000만 달러 투자",
+    "source": "국제통상신문",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hZzBoZmRfVlhfbEl4RWhvbDJXWmFqR05tNW12Nl9kVFI3V2k4all4MEpoeE1kQUkwVVQ2UGZneU5GTUJGZXVxVHpIb0RxMVpsU21mTmo5LUM5WXFIUWpMTHJiSldvOXRW?oc=5"
    },
    {
-    "title": "한국산 자동차 부품, EU산 인정 '빨간불'",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wOEc4ME1DcEt6RVVmT0kxdjFnMUpNOHhHVW43Q1QyUHlBbEt4NFYxWklEX0JvbkYybDVmOWt4NFQ3WG1jLTZieE1nUUF1a21ETHpCM3ItaXRYbEXSAWBBVV95cUxPeTlQS1Nrd19FdEQ4dm80QWxsdjR5MnpnV3U3OW01THZMYlVLaXR5T09QMmNRY2lCZTh6cTVLN2lHTGtvLXRjTDVTd0ZvbHMtZlBpaDdET0lyNkptOEhidWs?oc=5"
+    "title": "완성차는 미래차로 달리는데…부품업계 연구개발 양극화 심화",
+    "source": "월요신문",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UVprNy1RUFBadkxpU193Zk5CeEhpcFNZSE40VnpWZko1aDN0YU9Tak0xNzVFSDI4cTV2cThJdFlObWxjUDZyN0t5czJSc0VfanpTdDlnRVY1Zk5LcGItMnItMi1DNXRXSHc?oc=5"
    },
    {
-    "title": "EU, 韓 자동차 부품마저 유럽산서 제외 추진 … 車 부품업계 '빨간불'",
-    "source": "뉴데일리 경제",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56LXBuYU9Od21WNHJmLUJnSWdJS2pUM3l5dkNYTWxCWnVxZ3d3UjFDVE1pUE1PV2o1NWhyaWctbUI2YjZuLUtVM3ZMbkY1a2tYNnJPa2g4aEV0OU5MQ0VVVFBGRDgxNzhtZGE3SFRWYVdKZnJuN0MzRmVfMNIBgAFBVV95cUxQWUlqQkRiTFE4cEdLMl8tRWNJMjBrMWh3M1JvU1JrNy1RU0RYcnBON3FLbkNPTUhoZWk2S3o1U0llQ1pudHdnZy1NcDllM3o3eWJlOTh1dGZRcmgtVzF0SHphZGZIcGNoakdEY0JHem5idDdpTG1leEdCTkw0dXk1MQ?oc=5"
+    "title": "EU, 한국산 자동차 부품 보조금 제외로 급선회...업계 비상",
+    "source": "YTN",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ekk0UElVc2lUUjJ1dEcwREFDSVRwSVpRM3J4WHlSOExhM3ZPaVRXdHdOZEN6RUQ3Z0UtZ0t1b3h4TVExcnlVY01ZTlJfZXp3akpIRDlQN1M4N3pLSUdZSGlEdUxGTWVHTWxTTTZXTDZabVVXc2c?oc=5"
    },
    {
-    "title": "한국산 자동차 부품, EU산 인정 ‘빨간불’…한국차 업계 타격 우려",
-    "source": "KBS 뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1Qzd2U21PQ3NDSjZIajM2RlZ2RGhOaGZwZXhQZW9VZVZFNTh1NzhELXZQRVJ6MGIwTUNwVkptTV9BeDZnLUZnY2RrcTI5MkkxejBMX2ZuYXJPakk?oc=5"
+    "title": "아이엘, 자동차부품 공장서 휴머노이드 작업 영상 공개…피지컬AI 사업 확대",
+    "source": "아시아경제",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90V1dkd2dNMVE1NUlNb3lrWnE4UEduVzlCVkU2SFlXenZzM09tY1ZFOWZRa3ZwckZRd0hEd1hRbm1YcDdMd0tQWkI2TEVqTWQ3Ti14elF4cUdydzVrbmMtRQ?oc=5"
    },
    {
-    "title": "휴머노이드 '아틀라스', 자동차 부품 물류 센터 로봇 직원 변신",
-    "source": "지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfV1d2bnJiWkc1WmdUNHc5V1Bjbk5ZeWloYUVGejlvc0kyMnBuOUx3Um5nNHczSXVSckpwekRVWFEtMXhrMDFYYWNZQnoxNUtTeTFCSFVR?oc=5"
+    "title": "중국의 한국산 완성차·부품 수입···\"10년새 후진기어\"",
+    "source": "서울파이낸스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WZUFucGU4U2ZQb2NwWTk5U2o2TEhuYVA2Yk9CLWRMVU5qVEpiT2g0NkFaU0d4Y3d4SUJ1VUhHWnpOSy1lWExjVXNySVBLOVFtZFh5eDFkQnhmdkljMXdBR19IMUNxR09yb1E?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "현대차그룹 2026년 주요 임원인사 명단",
-    "source": "지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZllzRzVia3lZZmNwUUZrNHo1MHRyVzVEeDI4OEJXS2hqVk9hTXAxQXdNSjJLMVFLeEpuWTBTYzJlNEpCcXRpQUNsT3ZVSVlfeVJxY1ln?oc=5"
-   },
-   {
-    "title": "현대차 아이오닉 3, 유럽 안전성 평가서 최고 안전 등급★★★★★ 획득 | 뉴스 | 현대자동차그룹",
+    "title": "현대자동차, 더 뉴 싼타페 계약 개시 | 뉴스 | 현대자동차그룹",
     "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUVFdXQ4d1lpNlYzS2tTektxODg0UUNqa1lHQXQ4Wm1CbmM2bk1KX2ViSlpadklBNjVsWEE5azhtVzdxeXpqaHpUbGR2SzVFMVBUaTFKX05GS0kyNWJ2dEVFRFdqOUE5eEkyWEVEUC01elJhU2RLenBYR0xUWHZXY0VRUDluVEMyNHY0Y3dscmcwWTZ1ek1EbnV4Nm9aM0M1d081WHVKaHQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFRZUUVmbXF2d2dzTWFIaUZ3Y3pZbWh4VG1QT2Y4eTRzT2xMSGJCN252YVVCWWc4MDY1Vk92bjc4THdBUE9KeFJzcUM3azNaNTRQREswV3pfYmVTSTJzRkJFMDRfZnVWeHpmeUZSQmYxNFVSQzU5STdydDJ2MVRmTUpjQTFQTVNxQ3FkUXFVSE8ycUo3YUNTZA?oc=5"
    },
    {
-    "title": "[인사] 현대차그룹",
+    "title": "DYP, 현대차 차세대 수소연료전지 ‘인클로저’ 등 7종 공급업체로 선정",
+    "source": "매일경제 마켓",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xQzhnekFCVlVobkt2R0hnaHU2NUQ1UDAzSXZKNlZmcl9hRi1seUNTVHJBekpIanJJYXVCRzQ1Q0RSSHhFY0dwejB1SHFiTmFUTkE?oc=5"
+   },
+   {
+    "title": "현대차, 커스터머 GT 레이싱 진출…전용차량 프로젝트N GT 개발",
     "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43SDNjLUxrVEQyYVRNd1RaUUZ5T2dBN2t6OGQzMWJFTF9zRVVNYWpJTXJZVDhETXFEVzBJak1DU1I1eEp0SnVhamVlTzJMYzRXOUdFWHZ5OVlyUjTSAWBBVV95cUxNQnJFcXEtOW1DMTh1QzdhbGp6OTZFZXBaZ1U4ZFZVM0V6ejhHRDNOeFZrTXdjNlp5bmVCN3RKazdkakk2bWJCU1NGV3JheGRlS3E3OHFSTjV5VEgyZ1VMa0I?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IS0RSMlNvbFFtRjFkMFBGaXVHcUxFanRmSnhnc3RUMzFDaVBTczRMY0htSXNuZm4wUkh2UVRDdXNCTWZOQ0x0U2cxcWRaUldjV2NSVHFGTWhJM0XSAWBBVV95cUxNSmcwb2dpVDZCbDhZckhoY1NTdkluU0dzMl9qdkVMR0NxTV9iM3p1NkVadlVEZ3g1enpMRGdIZ0s3cDczSnZFRWlzWjRKTEdlUHNJYXRvRFcyQ29fWUVENUs?oc=5"
    },
    {
-    "title": "현대차그룹, 임원 인사…글로벌 시장 대응 강화, 삼성 출신 전문가 영입도",
-    "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLU1yQzlnM2VGeGhJTnp4YW15cmhyX2daMGl0Y2NtZnpYMEtiel9RZ24yUDJCZXNKQWhjdjF4ZnQ4TlphY0xuRDEyY3RNOWpweDhyVHhpazhtdw?oc=5"
+    "title": "현대차 ‘더 뉴 싼타페’ 계약 개시… 3856만원부터 시작",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15cjRMdjFYX0M4czljTXRPbThPbnFuZkVtZWY3RHhIUi1uX3AzQ0tkTkxLYXFfbGxWelNhYnp1OTJZTjg1U014VHExdEpjbDB2cHdkUm51Rndld1lSTUJXeVQ2dTVWMlJnYzFGNWxjRjl5bDNERm5FM2wtOEc4M2PSAZMBQVVfeXFMT1FQNnE2SDNyd1hpSjF4bHZUX1ZqdzJEcEQ0UXFOd1Vpc2ZxX1RmQzNWR2x4Y1hXcHl2ZzBsNGR2WHB1NVZhenNJeDFQTzFkZnRoQ3VHVUttR0ZnUXotWEl2ZUF6SzNBQVBPZ2hmUjJ5WWE3Yk53M3I2dy1CS1lGSlJIRFhtN3htc00yNWp5TjJIOUhN?oc=5"
    },
    {
     "title": "현대차그룹 임원인사…R&D·품질 인재 전진배치, 미래사업 외부 수혈",
@@ -67,31 +67,21 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCNDhWd2lVNGtTVWl1NGR3eVA1UUFpVVROMGlpV3BQZHVjWWdxV0tmZW1pbEUwME84eExyRFl0Nk1GN1duQnNzTEdPY1hZN0kwUWN5eUZjWjRQSW5fWks0Nm11RUlHRF9vQWZlZNIBckFVX3lxTE5IQXBwUUdsWHh4MEE5bkJEeEdic1BnTl9YaGNkMmdrOWVWLUU5ZDJlQ2FPa0FGNWZpbjAzSV9aNS11ajBYOU5KdVZPRVVCeF9Eel9QQ3FZOE90NXg0TzJTY05GUlBWRVVMckZ2T0NHUU9Ldw?oc=5"
    },
    {
-    "title": "[프로필] 정진환 현대자동차 전동화개발담당 부사장",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Vc0V4UG5QM042MEJlOEhkYW8ybi1RblRZbDA5akQ2Y0dicmRsQUZ4STlyVlBua0xIa1dLNWRvR1h2ekllSkZ5OThkdEZVVGZtNndzZEhBQXU4VS1K?oc=5"
+    "title": "현대차, ‘더 뉴 싼타페’ 계약 시작…3천856만 원부터",
+    "source": "BBS불교방송",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zOXJQdkViWlRxbWFUQ1R4UEdaR0czN2tERnNlVlBYZld5eXZzTHdnUmpjZmpsR0NDZUhrVkxfZG16azNBVVhSM0pudjExell2YTV4LVo1dDh1TlBhc01fS3RJZGFMX2xMcThN?oc=5"
    }
   ],
   "기아": [
    {
-    "title": "기아자동차 노조 소하지회, 하안종합사회복지관과 취약계층 142가구에 나눔 실천",
-    "source": "복지타임즈",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HU2JFUFlUU2d6ZFplR3cwZ29jdWYwZHV2R2loLUhSSTh2cWRsdDVsVDlfSWlQNUlhemVPOXlhX3hYLW0yRGo5NWM0aGpUbnRaUFdRX0p1bWRxMHVYV0NvOVBOcHdMVzNweWJ3?oc=5"
+    "title": "인도 자동차 수출 13.7% 역성장 속 현대차 13.3% 증가와 기아 16.7% 감소의 명암",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTklRQUhIUHI2YU1xdGN2MVJkSFJQVG90Z1pBanAyZG9tSXlvR1JVamY5RzE5RnJrd3VnTDJCNlJaWWUxcVhQY1ljZGRZVHlxMVBBU1lWem9yckJGdUE0aGMtbzBzaWdGQkdEWXR5dmpRNUlRc0hSS0k3dDZaQTVBWFpn?oc=5"
    },
    {
-    "title": "기아 디 올 뉴 셀토스, ‘2027 인도 올해의 차’ 수상 | 뉴스 | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVG81VWZUNGdJbml2NTE3WVI5c0traTh2MWVGVnFGU2RxTnZCcVFkaGU1ejJBM1ZiVk45WWlCanlWRUR1UEhydnpoMVNzVmpWOXR6cXd0MXdJZnRZMk5mWHlfSnVwWFFDaGtiZmlXeE42bEFfb0V4RGJ0Q1VjWWpVUFNkTmlQR3BHZ3NwdzlHbWM?oc=5"
-   },
-   {
-    "title": "인도 올해의 차에 기아 디 올 뉴 셀토스",
-    "source": "뉴스락",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBab1FFMjJ5a2p2bnhITFNZLUlwcUFaaUlEN1J3WjJJekkwZVJQelZaWDVocG1BN2FTcVFYMnM5SmtMTmFNekRqUEl6QndKSENIdzRBTkwyeEljN3FwZ2FfcmZzSktYdldBbmtZZg?oc=5"
-   },
-   {
-    "title": "기아 디 올 뉴 셀토스, ‘2027 인도 올해의 차’ 선정",
-    "source": "오토뷰",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UOW5JNHczTGhENkE4SVl5YVItLVgyTjNFd3lsbjN5bTd1VGpVNFZVOVVUY1BTVS1YU2daNjJZLW4taUdTb2NiaVl5SXNIUnlHUFFCczBjT2tScnVt?oc=5"
+    "title": "하나은행, 현대차·기아 협력사 해외 현지법인 금융지원 확대",
+    "source": "BBS불교방송",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNjNsb1E2T3RzX2hTbVpPR2t6VXEtUkNoUzJnS2xEekpEZnZZc1c2LUtzZHFBTm1lWXZ1RUo1dFdVWWpZdnZfMDNUSTRLLXlCNTEzN1dzd3U0WmVxbDJhWkpXcGUxMHMtYThv?oc=5"
    },
    {
     "title": "기아 셀토스, '인도 올해의 차' 수상…출시 후 12만대 넘게 팔려",
@@ -99,9 +89,19 @@
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NNTdVN2hrcHE5NDd3WHJLR2JydWZQLTJ1LTJVc1hRWHhuYU5vTThZMmkxbVVyeXhqSUpJd1lpRkt2VTJmYU96MjR6MFhBLUVmRkNYc1Q4NU1TQVNuaEYwSlB5MVQ2MThQQ0FwaNIBckFVX3lxTE92UEJ5UnJNOXdEUGY2YlpHWEpzV3RDVzk0T3dXUGIybzFoTU1HMGFPQ0x5SzRMek9yNVpaM05mT2hBSWVETk5UNU9hVjNKdEhHWG5uU0FiNTZFbDloV3dNd1lzY0s4Ni1vdnRxZDlWcXlBQQ?oc=5"
    },
    {
-    "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차' 수상",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSElMUHpqUWRpMTEzNFI2QXRKMlRwZG9MQW5LQmxXUjZNbEJacVRsejZ0WDV2NlpucXBkX2hib29DNDVpU0FXQksxTDNEMlZvRkxlOFNXWm5YNHY2eFhjMG1HVFpYSUQwX2dvMEVRRXdOTzd1VndtSDFvNVlzcGpHM25uSjg?oc=5"
+    "title": "하나은행·현대차·기아, 해외 협력사에 4000억원 금융지원",
+    "source": "조세일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94akJzdVhtRXJjYWxaa1loRV90NkhxVmlSMktldGQyRGFvTlpXMFU4czlBMmNDTzZLU0pjUDRoUG1WeWNncjQ3M05PRkNKZWZzODZPd1BhT1dCTlowXy1GVl8tNFNMcmNwUm9zVzV2Yw?oc=5"
+   },
+   {
+    "title": "하나은행, 현대차·기아 해외 협력사에 4000억 지원",
+    "source": "디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Dc3g3aTlJREZiWjZuLWhPQzZLNUsxeXFnRjN0WEpuMjR3Z1ZvZ3lETHJ3SmFtLVMzWkkwMjVlUEpPdWRSaElGRVJJcWVKc3M2MHE5VFdlZWRaQ1FoZzJkQXA0bk8?oc=5"
+   },
+   {
+    "title": "도봉구, (주)기아자동차 쌍문대리점으로부터 백미 5,200kg 전달받아",
+    "source": "뉴스파이어",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHMkZLMDltYU1FYmdYblY2MDc0TkRFMVhMRTh5VXZlR0ZtOE5xMjdIUzZqSm1xTzRadVZyOV96ZFFZd3VETk1NNFEyNlBIUmJ2SlVUekt5MjJNb2tocXh1NEdxWmoyTVJnYVRxcWJTNA?oc=5"
    }
   ]
  }
