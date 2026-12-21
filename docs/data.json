@@ -1,107 +1,107 @@
 {
- "updated": "2026-12-20T09:58+09:00",
- "weather": "안산 현재 -5.4°C · 오늘 흐림\n최저 -7° / 최고 2°\n강수확률 0%",
+ "updated": "2026-12-21T10:16+09:00",
+ "weather": "안산 현재 -2.6°C · 오늘 흐림\n최저 -6° / 최고 3°\n강수확률 25%",
  "events": null,
- "market": "• 환율: 1,347.0원\n• VOO: $670.70 (약 903,433원)\n• QQQ: $677.90 (약 913,131원)\n• TQQQ: $53.88 (약 72,576원)\n• SOXL: $45.27 (약 60,979원)\n• SCHD: $34.19 (약 46,054원)",
- "hotdeals": "핫딜을 가져오지 못했어요.",
- "trends": "1. 키움 히어로즈\n2. 경마\n3. 도경완",
- "summary": "[자동차 부품]\n• 충북 자동차 부품기업, 日 나고야서 1억 9천만 달러 수출상담 쾌거… 전년 대비 45%↑ - 중도일보\n[현대차]\n• 현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식 - 연합뉴스\n[기아]\n• 자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+ "market": "• 환율: 1,341.2원\n• VOO: $670.70 (약 899,550원)\n• QQQ: $677.90 (약 909,206원)\n• TQQQ: $53.88 (약 72,264원)\n• SOXL: $45.27 (약 60,717원)\n• SCHD: $34.19 (약 45,856원)",
+ "hotdeals": "• [네이버] 갤럭시 폴드8 256gb 체감193 (2,125,040원/무료)\n• [롯데온] 국내산 동해안 반건조오징어 피데기 파품 1kg (카드22,900원/무료)\n• [옥션] 경기 안성 고시히카리 5kg 특등급 (21,660원/무료)",
+ "trends": "1. 한국산업인력공단\n2. 인벤\n3. 인터엑스",
+ "summary": "[자동차 부품]\n• 정비소 방문 전 진단부터 부품 확보까지... 현대자동차, 첨단 기술로 정비 편의성 높인다 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group\n[현대차]\n• 현대자동차 공식 브랜드 팬덤 ‘현대모터클럽’, 지역사회 위한 나눔 활동 나서 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group\n[기아]\n• 기아, CES 2027서 새 물류 로봇 공개한다 - 연합인포맥스",
  "news": {
   "남양넥스모": [],
   "자동차 부품": [
    {
-    "title": "충북 자동차 부품기업, 日 나고야서 1억 9천만 달러 수출상담 쾌거… 전년 대비 45%↑",
-    "source": "중도일보",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94NTFNc1FtcGd6VmU5cWVhRGZrY2l5LTdqS3N4ZjRsUldMVHBsZ1d3SGhWdGNRZUdhcE1qTG5DZXVxdEdjaWQzR241cTY4SnJMM3plVG5iQVQ1cm1lcUhXdXV4dXM?oc=5"
+    "title": "정비소 방문 전 진단부터 부품 확보까지... 현대자동차, 첨단 기술로 정비 편의성 높인다 | 뉴스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMDE1aGNqckZXR1VRWkdmbS1LVEg0d3ZFaXJadkZaWG9pQmtzR1NQcTBrVzJzdnZnSmdyVWl0eXp5U0o5NkN4cmlCNENHbVdFdWxRMnFZQUwyZ1VWQW1OeF9lTmNJTUtMZFBkbmdNck9yMWZmNWNmbzZpVm9wM1BLODRNYk9sM0dGWU16eA?oc=5"
    },
    {
-    "title": "[로봇온사이트] 로봇 업계 '자동차 엔지니어 대거 고용' 이유는?",
+    "title": "유럽서 밀려나는 K자동차…부품 우대 막히고 판매도 줄었다",
+    "source": "중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lZ1VyZjVyUGdWbXd4SWNudF9LMlhNb2FJVnZVRXppeTcxR3FnT1RieE9yMzRHOFhZYlM3eExMMkh0WEF6TzBfd1dRVTZGd2VjMlZ3OFdB?oc=5"
+   },
+   {
+    "title": "\"韓·日, 대중국 정책에 동참하면 車부품 역내 인정\" EU, IAA 타협안 제시",
     "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BQ2tQbl9aN0E1b2xnZV8zLUY5ZVhxc3VnNENkVGFXTW1EUndEbzBqQXZBVG5xRmJaVF9ITVdOZzd1cEo3V25tNWdxb1c1VkpDSUtsMk56YVBNQ2NsenMtY0tPTQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ec2NzdzVrbFBEZWhCMUdRMUYtbzM5VzdEWmc0RU1oeXRhRlRCZ0hRdnVUcGR2NnRwV2dldmtvczlBV2VJX3MzZlBFbzBNRUd4bDJEdXBVX1FzbU5XVEdUUldKSQ?oc=5"
    },
    {
-    "title": "EU 전기차 보조금 ‘韓·日 부품 배제’ 충돌… 보호무역과 공급망 사이 교착",
-    "source": "글로벌이코노믹",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUjFNMGMxRDFCSUpieWZtWmc4dWU0V1E3ekNRX2lNSTkxcjRnQ1d0WmxoMlVSVEEtajVFOUZrVE5JeTZLbHdvckxRRXlpNUd6N1RuaTVSS1htYlZOU2s3QVI4VFh0NW5peS1ZQU1CM09TdTNuZ0NnRlhrUDlpVUlKUkVn?oc=5"
+    "title": "유진로봇, 48억 규모 차량 부품 생산라인 수주",
+    "source": "FA저널",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQR21nYWJVbmNRYlNFQW5ZOUtoa2VyOWp2dnRMN0lqakFVaDdCTElqQ1VsSkpJV1ROanB3SW44WmRBTEx4eklhWlA1UDlHMUFicDI2d0Ftb1h5U0pvS3RGX2NuZ2dUeFB0VnlJ?oc=5"
    },
    {
-    "title": "현대차, 내년 전 승용 차종에 원격 진단 적용…정비소 방문 전 부품까지 준비",
-    "source": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVGxZbGJ5VERGdzhiMXJQVUpvejFLdk9EUWVuZUlocFg4Sm9ETEVlamJ4cWlQWTJ6REZ4ekd4ZG03YjY3b3ZaNzJyS1hqeElvdVBFNQ?oc=5"
+    "title": "[2026 결산-자동차] 신차 샀는데 부품 없어 기약없이 수리 대기…전기차·타이어 민원 급증",
+    "source": "소비자가 만드는 신문",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfLTRYUGUxNjhwbGdBQjFnNnRSLW95bFZFZWVmZURCeVE4WVhUTUZaN2lMNi1yWktyWkZTMXlodEhoVGpBNGpPcFdiWUtBNGNJMDV3ZE92VjFETXp3MW04ekc3UmFQWTlERFNVRWxua19uZWs?oc=5"
    },
    {
-    "title": "현대차, 정비소 방문 전 고장 진단부터 부품 확보까지…정비 대기시간 줄인다",
-    "source": "이코노뉴스",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIbXVNemFZV3pnV0dLeUw0dWlYUWlpSGMwZTZqcjJtZFpMdUFnYUlkNjdmcDRMMG9GTGJmbXlYSng1V0RPbjBqQ25wMkhSdFczRnh2bzk0OGxMSDhFSTFXc2RmVS1pNjFKRUlfUm5B?oc=5"
-   },
-   {
-    "title": "2027년 자동차 산업 10대 전망...수요 정체·생산 과잉·전기차 시장 양극화·AI발 비용 상승",
-    "source": "지티티코리아",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10enc1Y1RQUlJOa1RLOWV4eXZ2OWQ2MmlQQzNuRkhVTnYwdXV5dnlxeDY4bi03dHFoazl5RnZGTF9YMVo1VjJxbTMxdWtkNWNKN3FNaEI4Z1JjT1RpYkdPUW5xMW5fUHRIbGc?oc=5"
+    "title": "자동차 폐부품이 버스정류장으로…현대차 팬클럽의 특별한 연말 나눔",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpMzJwcjdZTFVrRDhZTGFBMmlVaUxkMlFKWXFZYlcwZzVMNUhPUzQ4QWJWX2NlYmU4VDVOaDFjU052Y2pIcnRmdVFNMDhFM2xRT1lGNy1n?oc=5"
    }
   ],
   "현대차": [
    {
-    "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+    "title": "현대자동차 공식 브랜드 팬덤 ‘현대모터클럽’, 지역사회 위한 나눔 활동 나서 | 뉴스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTzFSd05Ca1VaLXBwdnlaNjdOUGFDcEdGUXBFXzRYaF9FMjZLYUxmSVFQWEZ1cnBNRzl2QmhIakU5bm56ejlMWkxaVkYtRnpaLXl1aFRDUkJQamRpb0NCTmlMTjZfVlZfYXAwbFNIMzBlU0F6bVdDWmljRUNUUUpSazMxTHozdDlQX1ppN3hVYnRIUQ?oc=5"
+   },
+   {
+    "title": "울산시·현대차, 자율주행·피지컬 AI 등 4대 분야 협력 논의",
     "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XODNWNlpjQnplb2dJbHFISFJrQk9ITDcwM2JOSTZya2drck83bHNXeWRScGNrZllZc185NVNDM010YU1TemdYYnMzemdyeERJYzlONmVBdjFObUHSAWBBVV95cUxQbjRMc1NCMEFkZ2hnamlHQnZaZTRpM0dSSHE2Nkt0cDBGV0hpXzlSMVFCOE5idEIydGZZay1lU0o2XzQySld5Tzl1dVZBU0hTS3BMS3hncG5DX242Nl9XMWI?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12aDFqYXJQMjVfR05qbTN2bnlqV2NvWmlKaTdab1laeWhJeXBhOW1WVlZqbHVqU2praDdqcTAzSEZ4MndOQm81S2k4UFNwR2x6ZkVLd1RVcUJjR3PSAWBBVV95cUxOQ0FCT0Fwb0VQbDkza3ZNeTdQYm40LWZMbFRwMzl5bVM2MHZCeW5CckFfcEF1RVVZV0tHbm1UVm9BcWdLWVhjMm1yOVI1MF9od0FCSEJRamJhaHVsTzFqSW4?oc=5"
    },
    {
-    "title": "[2026 자동차시장 결산]결국 쏘렌토까지 밀어낸 모델Y…현대차 안방에 무슨 일이?",
-    "source": "경향신문",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZ9IBX0FVX3lxTE15bGlVb1o4bExwY0oyLVJaT2dCNVNiWlJCYy1XY0VqcVRkOV9xQmFoU0lSSDFDWUVzMEs2Q3pKemRndzY0RVI1VzNvSGhFZDhienNrVEtBX3pHbE1PRXFF?oc=5"
+    "title": "이재용 회장의 새 차 '제네시스 GV90'…현대차 주가도 '훨훨'",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUzc4cGFVbXBfMTV3NVU3bjFQRWVxWGZwd0RtaFVRNnhrSVNkNFZBeFc3d25wNHdqbDBTSUJIRktXSXJJSEYtRDFUNWRLN1JWX2g1LWQ0VkR6UQ?oc=5"
    },
    {
-    "title": "“AS 가기 전에 점검”⋯ 현대차, 내년 전 차종 원격 진단 확대 나서",
-    "source": "브릿지경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14N3ZBaGtibU4td2FMaHgzeTB4TFNMRUZEc21uSzctOE8xZTdrMmpPd21KQjhITDYxU0drUlNJaHZaUEF5eXFsOW1mZXJjVVBYSGZxOXR1MTdqUQ?oc=5"
+    "title": "[특징주] 아틀라스에 CES 기대감까지…현대차그룹株 장초반 강세",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQWFfMExNUUZoNlJKYlJwVDYwdTZrekR1MzhndnBvMEFxSW5mMEhleUg3Z3Vva3VTMGtQa2FCVkZjOGZhcDcxZHhmYXhzbERzUlNXdGpjU0ZKbURyODU4ZzVKSkl2a2J1MFRZbVQ2cVBONVFYazVyWkdVRGRMYUNNV0QzRFg2by1f0gGcAUFVX3lxTE4yOXF1S29ucTZSenZqSDE0VDczc2daYUZ2azZkTDdHNWFQaldzV2lSUUlPV3BXZHFCODFGelNiejM0bnBoT2tjcnRCbVN3NkNiU25JbEgzNHRYUUFDSk9aRzhWOWhVYUNfN1liNVNCbHdCZzhoS2k5YUdmT0VBTVdjUkVqMnhjcmx4aFNDdS0yVEF6WnlHRjBpYUdnYQ?oc=5"
    },
    {
-    "title": "현대차그룹, 완성차 계열 '중용 인사' 엇갈린 배경은",
-    "source": "FETV",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMGFBWTRjMThtQUxXbHJ6RlQzektMMnY1N205bnZIdDFaRVVkazhFempzdXVRVklvR1EyZnVhMVBBVVQxUzlFSzRlNlN3NVJ4VlhHU0xMb0VfZDd1QVVBUEJlVEtQNTJ3?oc=5"
+    "title": "현대차, 국내 첫 저상형 수소 광역버스 출시…1회 충전 최대 1130㎞",
+    "source": "전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XREZmNUlvcWp0MkFNVVZyVTVnSHF0WTdfRlVsVk1BSGtVZVJ4WmxIUzFSYllLZlJaRTRaaG5rSWFUeWEySGlRX3o4aEU1ZWxsY3lQdXNOUlRWemRraFUxM0lHQXpEVlE1RGRHckRTMA?oc=5"
    },
    {
-    "title": "생산 거점마저 흔들…현대차·기아, 中 자동차 공세에 고전",
-    "source": "서울경제TV",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTTRfT0U3eUtFdXdSTWlxbHVaSXdsYWhCUUJjVTYyd1U1TDlTeWJVVXVoN3RxNzlHMnNIZWR4NEpvZEdnY2ZvbzYtakRYUmo5UlhlVE01WU0ta2ZlNUtPT0dsU2Y?oc=5"
-   },
-   {
-    "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공 목표",
-    "source": "에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16clIyOVg4cmdvOTJ0dEloSmNiZW5PMnFXZURoeXV5QVRwbEszWUNKRVcxakRxd1dZS3g3enhjUXptRzR6ZmN6VUdtNG5FZlNtTkxNZER2X0JGNkE?oc=5"
+    "title": "현대차 팬덤 '현대모터클럽', 직접 농사지은 쌀 500㎏ 기탁",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pNWlDbElTNk52a19GMzFQejc0bEs3d1NianNVSnlNZVlVQ19qT2c0cGN6a2xoM1RZMk9FQVhQNjZUNzhDRGd1QTB3MGZhUHUweUlmX21uY0lTdmJTaGhQc2d2UW1GQVJ4RHc1atIBckFVX3lxTFBsZ2cxMGpZOVVBWjhJNndFdlpYQ21LOEFxdjA2UHNacnZjRjRYenRMbEVHRGxfY0d2TzJPMGtJOWtCaEhKSUlqbmFuQ3RjNkVab2lBNENPdWtPc1VLbV9HR0dDWFNpRW5DYXV3VzZwRlZrQQ?oc=5"
    }
   ],
   "기아": [
    {
+    "title": "기아, CES 2027서 새 물류 로봇 공개한다",
+    "source": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SS1lPYnd1V1AtSlhhcmE4OEtVdWJDSVM0TkxySzI1M2kzTlNYemF3WGRZZ1c2LUZyZ2thTUdCTUMyUk5GNEJMQVZNMVVWVUlmdkY5c1J1U1dDSS1sV0tNRVVVWm1CdzA4dG5aczFSY1g?oc=5"
+   },
+   {
     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
     "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wcDF6Ni1RT1FUT2hKaV9laFJEejA3RHY4cFBGZFl3VURLNW9MNHB5SDJMdzNCSmdaaEhaRHNRZFBiSUhyWGhRc2lJM0g?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DR3dsTDdPbnBRekM2aFdTYzVVdnQtaGR3NW8xdC1MWGMxN3FMTHJhRjhuaDdWNV9GX1lkNGdDaFJSTkVqTTRnREZSVVM?oc=5"
    },
    {
-    "title": "현대차·기아, 현지공장 둔 나라서도 판매 급감…중국차에 잠식",
-    "source": "공감신문",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vSEt0eTVWQjctVTZrb1lBY0tjMWxOYXJGbk1VeVB0NzVTcDFBdjl5c2ZjNmgwRnc1azhJQ2VWRFFQMlM5VDhrRFp2blg0bDU0bURRaksxVVVBU1pmYjlPOFVOWGI2WEpz?oc=5"
+    "title": "기아, 〈CES 2027〉 참가 PBV·로보틱스 아우르는 미래 모빌리티 비전 제시 | 뉴스 | 현대자동차그룹",
+    "source": "Hyundai Motor Group",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnBQZFhCNUtVYnlCMHlmTGdka0l0WXo3LVpJb3RCejBveFNvQ3NPMG82MVRBMkZ1UGc3OTF4bzgtVzMzcW12ZnJGVUVOX2c4emQ0b2lBSlN3VGpUajh4S1k0ZHRBZ250b3czNk9IVGlZNS1tT1lWeTNPM2gtc3pwTE5FSGhEcWxMaXM5STlfSmxYSkZt?oc=5"
    },
    {
-    "title": "기아 스포티지, 美서 연간 판매 20만대 눈앞…단일 차종 최초 기록 도전",
-    "source": "이투데이",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sbDZVV2Q0bW1XZzlDQnhkRzNuX25wcm5mWG02Mm1VdjJwSGQzYWJEWHp4c3ZVQ1dZNWc1WDlsaTIxQkFLZTlGNWtpbkJNYTA4cG9SOQ?oc=5"
+    "title": "기아, 자동차의 경계를 넘다…현대차그룹 로보틱스·피지컬 AI로 미래 시장 공략",
+    "source": "키즈맘",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95Nl9WMlpIWVc4c2FQT2NQZFlBeC1GdUhmeWVMcXpoZ3c2WFhkVXVERHc2VzBla1l6TDQzS2RkcnVfd0gzc2tialJmeENDMUxQVGpSOXU2Q3A4cWRTekRienJtaXNwUVpW?oc=5"
    },
    {
-    "title": "[속보] 현대차·기아, 해외 거점서도 中에 밀렸다",
-    "source": "SBS Biz",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Tc1BKUDlvZFgtWk9BNWRvc0dnSnUtdWFNY3lhdF9aT0ROblRxR0Y2YmlzbEM3a0t2eE8tVk1lV0wtY0J0QlZSY2ljNURacjNtc1Yw0gFYQVVfeXFMTTJvWVJvVkJXVGJYUVMxcVI2T0FIOURnRld5VTAyTWhDOVctUW03bDlMUHpQSFhUUTQzZ24xcmZ2aUYxc2hQRl81b2F6ekI1akQwLXpFNVpqSw?oc=5"
+    "title": "기아, CES 2027서 PBV·AI·로보틱스 연계 전략 발표",
+    "source": "서울파이낸스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpOW9JbVotMEJGS25uazJ3Nk1iMEg0TTRUV01TTEJzbU1veXV3aFg1V2ZRM2w0TTRzYjNlOGdhaTlqOTZGVmdGYjM1dnotT04zVFQ2cENYV1JfTEpCcTJWT01XUzNLT0MtNkE?oc=5"
    },
    {
-    "title": "‘형님의 굴욕’…현대차, 내수 시장서 기아에 추월 위기",
-    "source": "에너지경제신문",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuUWpwRjlKMThHUTRNUS1KMUFHLWJtcldqSzYxN0pVd3VobGJjalN2N19nZlNteUJUTml6Q2ZId25rcWdOLVRvdVc4dzU2bTNDTUVhX09DeURmWEk?oc=5"
-   },
-   {
-    "title": "현대차·기아, 광주에 자율주행 실증차량 200대 공급…레벨4 기술 검증 나선다",
-    "source": "더퍼블릭",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oV3pqVnA3enR2ajdzXzhrM0Nqd2xrZDNVd0NKMTlQMTJwVExIdGdaRDhSb0hkWHBUYmo0YXVrYVRWNGpPdzhZTVo1SzdkM1ZXUG1COHdUQjMxazhZQ0pZUDlaNFBSTDhUMmk00gFvQVVfeXFMTXQtcEloTzMwblYtX2dhT1oxODVkVEx1WEdxRG1KSTFRZ1R1UzkySmhDSG9kdFotYkNRTEUtUXZ3WHpXeG5pU0N5UWdyemRZVkUtZjhaR2FuZlhmZ1lXYVNpZk43UWFZWWVDVHZfZVNr?oc=5"
+    "title": "기아, 자동차 넘어 물류 생태계로...CES 2027서 PBV·AI 융합 전략 발표",
+    "source": "중앙이코노미뉴스",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3NnU0SjlpTGRvWVJTakVtdkZIcHV2WjRtRGpoNHl3eGU0YUMzVVREQUFQZEtpcGhYTkgzMW9DVm1jTThXczd1SDdiYXF5QjVYeEJYaXp0cUdOS0h2c0pHaU5qVkRIOVEwR1lVMms3N0sxQQ?oc=5"
    }
   ]
  }
