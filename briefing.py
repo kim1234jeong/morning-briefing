@@ -1,4 +1,4 @@
-"""매일 아침 브리핑: 날씨 + 일정 + 미국증시/환율 + 핫딜 + 구글트렌드 + 뉴스 요약 -> 텔레그램 및 웹 연동"""
+"""매일 아침 브리핑: 날씨 + 일정 + 미국증시/환율 + 구글트렌드 + 뉴스 요약 -> 텔레그램 및 웹 연동"""
 import json
 import os
 import re
@@ -117,29 +117,6 @@ def get_market_data() -> str:
         except Exception:
             pass
     return "\n".join(lines) if lines else "시장 데이터를 가져오지 못했어요."
-
-
-def get_hot_deals() -> tuple[str, list]:
-    """뽐뿌 핫딜 게시판 실시간 최신글 TOP 3 (차단 우회, 링크 포함)"""
-    url = "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
-    lines, items = [], []
-    try:
-        resp = requests.get(url, headers=HTTP_HEADERS, timeout=10)
-        feed = feedparser.parse(resp.content)
-
-        for entry in feed.entries[:3]:
-            title = entry.get("title", "").strip()
-            link = entry.get("link", "").strip()
-            if not title:
-                continue
-            items.append({"title": title, "link": link})
-            if link.startswith("http"):
-                lines.append(f"• {title}\n  {link}")
-            else:
-                lines.append(f"• {title}")
-    except Exception as e:
-        print(f"핫딜 에러: {e}")
-    return ("\n".join(lines) if lines else "핫딜을 가져오지 못했어요.", items)
 
 
 def get_google_trends() -> str:
@@ -295,7 +272,7 @@ def send_telegram(text: str) -> None:
     r.raise_for_status()
 
 
-def write_data(weather: str, events: str, market: str, hotdeals: str, hotdeals_items: list, trends: str, summary: str, news: dict) -> None:
+def write_data(weather: str, events: str, market: str, trends: str, summary: str, news: dict) -> None:
     """앱(docs/index.html)이 읽는 data.json 생성"""
     def split(title: str):
         t, _, src = title.rpartition(" - ")
@@ -306,8 +283,6 @@ def write_data(weather: str, events: str, market: str, hotdeals: str, hotdeals_i
         "weather": weather,
         "events": events if os.getenv("PUBLISH_EVENTS") == "1" else None,
         "market": market,
-        "hotdeals": hotdeals,
-        "hotdeals_list": hotdeals_items,
         "trends": trends,
         "summary": summary,
         "news": {
@@ -328,13 +303,12 @@ def main() -> None:
     weather = get_weather()
     events = get_events()
     market = get_market_data()
-    hotdeals, hotdeals_items = get_hot_deals()
     trends = get_google_trends()
     news = get_news()
     summary = summarize_news(news)
     
     # 2. 웹페이지용 JSON 데이터 쓰기
-    write_data(weather, events, market, hotdeals, hotdeals_items, trends, summary, news)
+    write_data(weather, events, market, trends, summary, news)
 
     # 3. 텔레그램 메시지 조립 및 전송
     message = (
@@ -342,7 +316,6 @@ def main() -> None:
         f"🌤 날씨\n{weather}\n\n"
         f"📅 오늘 일정\n{events}\n\n"
         f"📈 증시 & 환율\n{market}\n\n"
-        f"🔥 실시간 핫딜\n{hotdeals}\n\n"
         f"🔍 인기 검색어\n{trends}\n\n"
         f"📰 주요 뉴스 요약\n{summary}"
     )
