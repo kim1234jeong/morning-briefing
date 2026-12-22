@@ -38,7 +38,7 @@ html, body {
   min-height: 100vh;
 }
 .app {
-  max-width: 480px;
+  max-width: 520px;
   margin: 0 auto;
   padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 86px);
 }
@@ -53,11 +53,22 @@ html, body {
     url('hero-car.jpg') right center / cover no-repeat;
   border-bottom: 1px solid rgba(245, 166, 35, 0.16);
 }
-.topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-.brand-mark { display: inline-flex; align-items: baseline; gap: 6px; font-size: 1.02rem; letter-spacing: 0.04em; user-select: none; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.brand-mark { display: inline-flex; align-items: baseline; gap: 6px; font-size: 1.04rem; letter-spacing: 0.04em; user-select: none; }
 .brand-ny { font-weight: 900; color: #d8dce3; }
 .brand-ny .a { color: var(--brand); text-shadow: 0 0 12px rgba(245,166,35,0.45); }
 .brand-nx { font-weight: 500; color: #9aa1ae; letter-spacing: 0.06em; }
+
+/* PC Top Navigation (Hidden on mobile) */
+.pc-nav { display: none; align-items: center; gap: 6px; }
+.pc-nav-btn {
+  background: rgba(24, 28, 37, 0.72); border: 1px solid rgba(148,156,170,0.22);
+  color: #cbd5e1; border-radius: 999px; padding: 7px 14px;
+  font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: all 0.2s;
+}
+.pc-nav-btn:hover { border-color: rgba(245,166,35,0.5); color: #fff; }
+.pc-nav-btn.on { background: var(--brand); color: #101217; border-color: var(--brand); }
+
 .top-right { display: flex; align-items: center; gap: 7px; }
 .sync-pill {
   display: inline-flex; align-items: center; gap: 5px;
@@ -103,23 +114,25 @@ html, body {
 }
 .upd-caption { margin-top: 8px; font-size: 0.7rem; color: var(--sub); }
 
-/* ===== CONTENT ===== */
+/* ===== CONTENT & RESPONSIVE GRID ===== */
 .content { padding: 12px 14px 16px; }
+.dash-grid { display: flex; flex-direction: column; gap: 14px; }
+.dash-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .section { margin-bottom: 14px; }
+.dash-col .section { margin-bottom: 0; }
 .section[hidden] { display: none !important; }
 
-/* ===== 5-INDICATOR MARKET BUTTON STRIP + INTERACTIVE CHART ===== */
+/* ===== 4-INDICATOR MARKET GRID (NO CLIPPING ON MOBILE OR PC!) ===== */
 .mkt-strip {
-  display: flex; gap: 7px; overflow-x: auto; padding-bottom: 4px;
-  scrollbar-width: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
 }
-.mkt-strip::-webkit-scrollbar { display: none; }
 .mkt-btn {
-  flex: 0 0 auto; min-width: 92px;
   background: var(--card); border: 1px solid var(--card-bd-soft);
-  border-radius: 14px; padding: 10px 10px 9px;
+  border-radius: 14px; padding: 10px 8px 9px;
   text-align: left; color: var(--tx); cursor: pointer;
-  display: flex; flex-direction: column; gap: 2px;
+  display: flex; flex-direction: column; gap: 2px; min-width: 0;
   transition: border-color 0.2s, background 0.2s, transform 0.15s;
 }
 .mkt-btn:active { transform: scale(0.96); }
@@ -128,9 +141,16 @@ html, body {
   background: rgba(42, 34, 18, 0.94);
   box-shadow: 0 0 14px rgba(245, 166, 35, 0.24);
 }
-.mkt-btn-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.68rem; color: var(--sub); font-weight: 700; }
-.mkt-btn-val { font-size: 0.92rem; font-weight: 800; color: #fff; letter-spacing: -0.02em; margin-top: 2px; }
-.mkt-btn-chg { font-size: 0.7rem; font-weight: 700; }
+.mkt-btn-top {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.67rem; color: var(--sub); font-weight: 700; gap: 3px;
+}
+.mkt-btn-top span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mkt-btn-val {
+  font-size: 0.88rem; font-weight: 800; color: #fff; letter-spacing: -0.02em;
+  margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mkt-btn-chg { font-size: 0.68rem; font-weight: 700; white-space: nowrap; }
 .chg-up { color: var(--up); }
 .chg-down { color: var(--down); }
 .chg-flat { color: var(--sub); }
@@ -139,7 +159,7 @@ html, body {
   margin-top: 10px;
   background: rgba(20, 24, 33, 0.96);
   border: 1px solid rgba(245, 166, 35, 0.36);
-  border-radius: 18px; padding: 14px 14px 12px;
+  border-radius: 18px; padding: 14px 16px 12px;
   animation: fadeSlide 0.2s ease;
 }
 .chart-panel[hidden] { display: none; }
@@ -148,35 +168,35 @@ html, body {
 .chart-name { font-size: 0.95rem; font-weight: 800; color: #fff; }
 .chart-price-row { display: flex; align-items: baseline; gap: 8px; margin-top: 2px; }
 .chart-price { font-size: 1.35rem; font-weight: 900; letter-spacing: -0.02em; color: var(--brand-bright); }
-.chart-chg { font-size: 0.8rem; font-weight: 700; }
+.chart-chg { font-size: 0.82rem; font-weight: 700; }
 .collapse-btn {
   background: var(--brand-dim); border: 1px solid rgba(245,166,35,0.42);
   color: var(--brand-bright); border-radius: 999px;
-  padding: 4px 10px; font-size: 0.72rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+  padding: 4px 11px; font-size: 0.72rem; font-weight: 700; cursor: pointer; white-space: nowrap;
 }
-.chart-svg-wrap { width: 100%; height: 150px; }
+.chart-svg-wrap { width: 100%; height: 165px; }
 .chart-svg { width: 100%; height: 100%; display: block; }
 .chart-stats {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
   margin-top: 10px; padding-top: 10px;
   border-top: 1px solid rgba(148,156,170,0.14);
-  font-size: 0.72rem; text-align: center;
+  font-size: 0.74rem; text-align: center;
 }
 .stat-k { color: var(--sub); display: block; margin-bottom: 2px; }
 .stat-v { color: #f8fafc; font-weight: 800; }
 
-.mkt-table { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 0.82rem; }
+.mkt-table { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 0.86rem; }
 .mkt-table tr { border-bottom: 1px solid rgba(148,156,170,0.12); cursor: pointer; }
 .mkt-table tr:last-child { border-bottom: none; }
 .mkt-table tr.selected-row { background: rgba(245,166,35,0.1); }
-.mkt-table td { padding: 10px 6px; }
+.mkt-table td { padding: 11px 8px; }
 .mkt-table td:nth-child(2) { text-align: right; font-weight: 800; color: #fff; }
-.mkt-table td:nth-child(3) { text-align: right; font-weight: 700; width: 92px; }
+.mkt-table td:nth-child(3) { text-align: right; font-weight: 700; width: 100px; }
 
 /* ===== GLASS CARDS ===== */
 .card {
   background: var(--card); border: 1px solid var(--card-bd-soft);
-  border-radius: 18px; padding: 15px;
+  border-radius: 18px; padding: 16px;
   backdrop-filter: blur(14px); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
 }
 .card-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
@@ -190,12 +210,11 @@ html, body {
   color: var(--brand-bright); border-radius: 999px;
   padding: 4px 11px; font-size: 0.74rem; font-weight: 700; cursor: pointer;
 }
-.pill-btn:active { transform: scale(0.95); }
 
 /* ===== FEATURED NEWS ===== */
-.feat-grid { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 12px; align-items: stretch; }
+.feat-grid { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: stretch; }
 .feat-thumb {
-  width: 94px; height: 100%; min-height: 92px; max-height: 120px;
+  width: 96px; height: 100%; min-height: 92px; max-height: 124px;
   border-radius: 12px; object-fit: cover;
   border: 1px solid rgba(245,166,35,0.22); background: #202531;
 }
@@ -209,24 +228,24 @@ html, body {
   flex-shrink: 0; margin-top: 2px;
 }
 .top-news-link {
-  color: #f1f5f9; text-decoration: none; font-size: 0.82rem; font-weight: 600; line-height: 1.35;
+  color: #f1f5f9; text-decoration: none; font-size: 0.84rem; font-weight: 600; line-height: 1.38;
   flex: 1; min-width: 0;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .cat-pill {
-  font-size: 0.63rem; font-weight: 700; padding: 2px 6px; border-radius: 999px;
+  font-size: 0.64rem; font-weight: 700; padding: 2px 7px; border-radius: 999px;
   background: rgba(110,115,123,0.28); border: 1px solid rgba(148,156,170,0.34);
   color: #e2e6ee; white-space: nowrap; flex-shrink: 0; margin-top: 1px;
 }
 
 /* ===== TREND CARD ===== */
-.trend-grid { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 12px; align-items: center; }
+.trend-grid { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: center; }
 .trend-thumb {
-  width: 100px; height: 76px; border-radius: 12px; object-fit: cover;
+  width: 104px; height: 78px; border-radius: 12px; object-fit: cover;
   border: 1px solid rgba(245,166,35,0.25); background: #202531;
 }
 .check-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
-.check-list li { display: flex; align-items: flex-start; gap: 7px; font-size: 0.8rem; font-weight: 600; color: #e2e8f0; line-height: 1.35; }
+.check-list li { display: flex; align-items: flex-start; gap: 7px; font-size: 0.82rem; font-weight: 600; color: #e2e8f0; line-height: 1.38; }
 .check-dot {
   width: 16px; height: 16px; border-radius: 50%;
   background: rgba(96,165,250,0.22); color: #93c5fd;
@@ -248,29 +267,25 @@ html, body {
 .insight-card {
   background: linear-gradient(135deg, rgba(56, 40, 12, 0.78) 0%, rgba(24, 28, 37, 0.94) 62%, rgba(30, 34, 44, 0.92) 100%);
   border: 1px solid rgba(245, 166, 35, 0.42);
-  border-radius: 18px; padding: 15px 16px;
+  border-radius: 18px; padding: 16px;
   box-shadow: 0 10px 28px rgba(0,0,0,0.34);
 }
 .insight-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-.insight-title { display: flex; align-items: center; gap: 6px; color: var(--brand-bright); font-size: 0.92rem; font-weight: 800; }
+.insight-title { display: flex; align-items: center; gap: 6px; color: var(--brand-bright); font-size: 0.94rem; font-weight: 800; }
 .cv-strip { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 10px; }
 .cv-tag {
-  font-size: 0.67rem; font-weight: 800; padding: 2px 8px; border-radius: 999px;
+  font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 999px;
   background: rgba(245, 166, 35, 0.16); border: 1px solid rgba(245, 166, 35, 0.35); color: #fde68a;
 }
 .insight-article-link {
-  display: block; font-size: 0.94rem; font-weight: 800; color: #ffffff;
-  text-decoration: none; line-height: 1.4; margin-bottom: 4px;
+  display: block; font-size: 0.96rem; font-weight: 800; color: #ffffff;
+  text-decoration: none; line-height: 1.42; margin-bottom: 4px;
 }
-.insight-article-meta { font-size: 0.72rem; color: var(--brand-bright); margin-bottom: 10px; font-weight: 600; }
-.insight-bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-.insight-bullets li {
-  font-size: 0.81rem; color: #e2e6ee; line-height: 1.5;
-  padding-left: 12px; position: relative;
-}
-.insight-bullets li::before {
-  content: "•"; color: var(--brand); font-weight: 900; position: absolute; left: 0;
-}
+.insight-article-link:hover { color: var(--brand-bright); }
+.insight-article-meta { font-size: 0.73rem; color: var(--brand-bright); margin-bottom: 10px; font-weight: 600; }
+.insight-bullets { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.insight-bullets li { font-size: 0.83rem; color: #e2e6ee; line-height: 1.55; padding-left: 12px; position: relative; }
+.insight-bullets li::before { content: "•"; color: var(--brand); font-weight: 900; position: absolute; left: 0; }
 
 /* ===== SHARED TEAM ACTION & CALENDAR ===== */
 .progress-wrap { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
@@ -365,17 +380,17 @@ html, body {
 .news-row:first-child { padding-top: 2px; }
 .news-row:last-child { border-bottom: none; padding-bottom: 0; }
 .news-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
-.news-a { color: #f8fafc; text-decoration: none; font-size: 0.87rem; font-weight: 600; line-height: 1.4; }
+.news-a { color: #f8fafc; text-decoration: none; font-size: 0.88rem; font-weight: 600; line-height: 1.4; }
 .news-meta { display: flex; align-items: center; gap: 8px; }
 .news-src { font-size: 0.72rem; color: var(--sub); }
 .star-btn { background: none; border: none; padding: 2px 4px; font-size: 0.92rem; cursor: pointer; color: var(--sub); }
 .star-btn.on { color: var(--brand-bright); }
-.news-thumb { width: 78px; height: 58px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #202531; border: 1px solid rgba(148,156,170,0.2); }
+.news-thumb { width: 82px; height: 60px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: #202531; border: 1px solid rgba(148,156,170,0.2); }
 
-/* ===== BOTTOM NAV ===== */
+/* ===== MOBILE BOTTOM NAV ===== */
 .bottom-nav {
   position: fixed; left: 50%; transform: translateX(-50%);
-  bottom: 0; width: 100%; max-width: 480px;
+  bottom: 0; width: 100%; max-width: 520px;
   background: var(--nav-bg); backdrop-filter: blur(18px);
   border-top: 1px solid rgba(245, 166, 35, 0.22);
   padding: 8px 6px calc(env(safe-area-inset-bottom, 0px) + 8px);
@@ -390,7 +405,46 @@ html, body {
 .nav-btn.on { color: var(--brand-bright); }
 .nav-btn.on .nav-ico { background: rgba(245, 166, 35, 0.18); box-shadow: 0 0 12px rgba(245, 166, 35, 0.26); }
 
-@media (max-width: 360px) { .greeting { font-size: 1.7rem; } }
+/* ===== EXTRA-SMALL PHONES ===== */
+@media (max-width: 375px) {
+  .mkt-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .greeting { font-size: 1.7rem; }
+}
+
+/* ===== PC WIDESCREEN DASHBOARD OPTIMIZATION (>= 900px) ===== */
+@media (min-width: 900px) {
+  .app {
+    max-width: 1180px;
+    padding: 18px 24px 48px;
+  }
+  .hero {
+    border-radius: 24px;
+    padding: 24px 32px 26px;
+    border: 1px solid rgba(245, 166, 35, 0.22);
+    margin-bottom: 18px;
+  }
+  .pc-nav { display: flex; }
+  .bottom-nav { display: none; }
+  .greeting { font-size: 2.35rem; }
+  .content { padding: 0; }
+  .mkt-strip { gap: 14px; }
+  .mkt-btn { padding: 14px 16px; border-radius: 16px; }
+  .mkt-btn-top { font-size: 0.78rem; }
+  .mkt-btn-val { font-size: 1.25rem; margin-top: 4px; }
+  .mkt-btn-chg { font-size: 0.82rem; }
+  .chart-svg-wrap { height: 210px; }
+
+  .dash-grid.home-split {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  .feat-grid { grid-template-columns: 130px minmax(0, 1fr); gap: 16px; }
+  .feat-thumb { width: 130px; max-height: 138px; }
+  .trend-grid { grid-template-columns: 130px minmax(0, 1fr); gap: 16px; }
+  .trend-thumb { width: 130px; height: 96px; }
+}
 </style>
 </head>
 <body>
@@ -402,6 +456,16 @@ html, body {
         <span class="brand-ny">N<span class="a">Λ</span>MY<span class="a">Λ</span>NG</span>
         <span class="brand-nx">NEXMO</span>
       </div>
+
+      <!-- PC TOP NAV -->
+      <nav class="pc-nav" aria-label="PC 상단 메뉴">
+        <button class="pc-nav-btn on" data-view="home">🏠 홈</button>
+        <button class="pc-nav-btn" data-view="market">📊 증시</button>
+        <button class="pc-nav-btn" data-view="news">📰 뉴스</button>
+        <button class="pc-nav-btn" data-view="calendar">📅 캘린더</button>
+        <button class="pc-nav-btn" data-view="scrap">⭐ 스크랩</button>
+      </nav>
+
       <div class="top-right">
         <span class="sync-pill" id="syncPill"><span class="sync-dot"></span><span id="syncText">동기화 중</span></span>
         <button class="icon-btn" id="rf" title="새로고침" aria-label="새로고침">
@@ -412,7 +476,7 @@ html, body {
 
     <div class="tagline-badge">We make Next Mobility</div>
     <h1 class="greeting">Good <span>Morning!</span></h1>
-    <p class="subtitle">오늘도 생산기술2팀의<br>성공을 응원합니다. 😊</p>
+    <p class="subtitle">오늘도 생산기술2팀의 성공을 응원합니다. 😊</p>
 
     <div class="meta-pill">
       <span id="datePill">📅 날짜 확인 중</span>
@@ -424,7 +488,7 @@ html, body {
   </header>
 
   <main class="content">
-    <!-- MARKET STRIP + INDIVIDUAL CHART PANEL (Home & Market) -->
+    <!-- 4-INDICATOR MARKET STRIP + INDIVIDUAL CHART PANEL (Home & Market) -->
     <section class="section" data-views="home market">
       <div class="mkt-strip" id="mktStrip"></div>
       <div class="chart-panel" id="chartPanel" hidden>
@@ -453,106 +517,110 @@ html, body {
       </div>
     </section>
 
-    <!-- CARD 1: 오늘의 핵심 뉴스 (남양넥스모 · 자동차 · 자동차 부품사 전용) -->
-    <section class="section" data-views="home">
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title"><span class="bar"></span>오늘의 핵심 뉴스</h2>
-          <button class="more-btn" data-go="news">더보기 &gt;</button>
-        </div>
-        <div class="feat-grid">
-          <img class="feat-thumb" id="featThumb" src="hero-car.jpg" alt="핵심 뉴스 썸네일" loading="lazy" referrerpolicy="no-referrer">
-          <ul class="top-news-list" id="topNewsList"></ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- CARD 2: 생산기술 & AI·부품 트렌드 (자동차 생산기술 · AI 제조 전용, Home ONLY) -->
-    <section class="section" data-views="home">
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title"><span class="bar blue"></span>생산기술 &amp; AI·부품 트렌드</h2>
-          <button class="more-btn" data-go="news">더보기 &gt;</button>
-        </div>
-        <div class="trend-grid">
-          <img class="trend-thumb" id="trendThumb" src="factory-thumb.jpg" alt="생산기술 트렌드" loading="lazy" referrerpolicy="no-referrer">
-          <ul class="check-list" id="trendNewsList"></ul>
-        </div>
-        <div class="trend-chips" id="trendChips"></div>
-      </div>
-    </section>
-
-    <!-- CARD 3: 핵심 기사 1건 본문 요약 인사이트 (중복 제거!) -->
-    <section class="section" data-views="home">
-      <div class="insight-card">
-        <div class="insight-head">
-          <span class="insight-title">💡 오늘의 핵심 기사 딥다이브</span>
-        </div>
-        <div class="cv-strip">
-          <span class="cv-tag">Better Way</span>
-          <span class="cv-tag">Better Speed</span>
-          <span class="cv-tag">Better Value</span>
-        </div>
-        <a class="insight-article-link" id="insightLink" href="#" target="_blank" rel="noopener">핵심 기사 요약을 불러오는 중...</a>
-        <div class="insight-article-meta" id="insightMeta"></div>
-        <ul class="insight-bullets" id="insightBullets"></ul>
-      </div>
-    </section>
-
-    <!-- CARD 4: 팀 공용 오늘의 ACTION -->
-    <section class="section" data-views="home calendar">
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title"><span class="bar teal"></span>팀 공용 오늘의 ACTION</h2>
-          <button class="pill-btn" id="toggleActionForm">+ 액션 등록</button>
-        </div>
-        <div class="progress-wrap">
-          <div class="progress-track"><div class="progress-fill" id="actionProgress" style="width:0%"></div></div>
-          <span class="progress-label" id="actionRatio">0/0</span>
-        </div>
-        <form class="action-form" id="actionForm" hidden>
-          <input class="inp inp-author" id="actionAuthor" type="text" placeholder="이름" maxlength="12">
-          <input class="inp" id="actionInput" type="text" placeholder="팀원 모두에게 공유될 액션 입력..." maxlength="100" required>
-          <button class="btn-primary" type="submit">등록</button>
-        </form>
-        <ul class="action-list" id="actionList"></ul>
-      </div>
-    </section>
-
-    <!-- CARD 5: 팀 공용 일정 캘린더 -->
-    <section class="section" data-views="home calendar">
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title"><span class="bar"></span>팀 공용 일정 캘린더</h2>
-          <button class="pill-btn" id="jumpToday">오늘</button>
-        </div>
-        <div class="cal-header">
-          <span class="cal-month" id="calMonth"></span>
-          <div class="cal-nav">
-            <button type="button" id="calPrev" aria-label="이전 달">&lt;</button>
-            <button type="button" id="calNext" aria-label="다음 달">&gt;</button>
+    <!-- RESPONSIVE 2-COLUMN DASHBOARD ON PC / 1-COLUMN ON MOBILE -->
+    <div class="dash-grid home-split" id="dashGrid">
+      <!-- LEFT COLUMN: NEWS + TRENDS + INSIGHT -->
+      <div class="dash-col">
+        <section class="section" data-views="home">
+          <div class="card">
+            <div class="card-head">
+              <h2 class="card-title"><span class="bar"></span>오늘의 핵심 뉴스</h2>
+              <button class="more-btn" data-go="news">더보기 &gt;</button>
+            </div>
+            <div class="feat-grid">
+              <img class="feat-thumb" id="featThumb" src="hero-car.jpg" alt="핵심 뉴스 썸네일" loading="lazy" referrerpolicy="no-referrer">
+              <ul class="top-news-list" id="topNewsList"></ul>
+            </div>
           </div>
-        </div>
-        <div class="cal-weekdays">
-          <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
-        </div>
-        <div class="cal-days" id="calDays"></div>
+        </section>
 
-        <div class="day-panel">
-          <div class="day-panel-head">
-            <span class="day-label" id="selectedDateLabel"></span>
-            <button class="pill-btn" id="toggleSchedForm">+ 일정 등록</button>
+        <section class="section" data-views="home">
+          <div class="card">
+            <div class="card-head">
+              <h2 class="card-title"><span class="bar blue"></span>생산기술 &amp; AI·부품 트렌드</h2>
+              <button class="more-btn" data-go="news">더보기 &gt;</button>
+            </div>
+            <div class="trend-grid">
+              <img class="trend-thumb" id="trendThumb" src="factory-thumb.jpg" alt="생산기술 트렌드" loading="lazy" referrerpolicy="no-referrer">
+              <ul class="check-list" id="trendNewsList"></ul>
+            </div>
+            <div class="trend-chips" id="trendChips"></div>
           </div>
-          <form class="sched-form" id="schedForm" hidden>
-            <input class="inp inp-time" id="schedTime" type="time" value="09:00">
-            <input class="inp inp-author" id="schedAuthor" type="text" placeholder="이름" maxlength="12">
-            <input class="inp" id="schedInput" type="text" placeholder="팀 공용 일정 내용 입력..." maxlength="100" required>
-            <button class="btn-primary" type="submit">저장</button>
-          </form>
-          <ul class="sched-list" id="schedList"></ul>
-        </div>
+        </section>
+
+        <section class="section" data-views="home">
+          <div class="insight-card">
+            <div class="insight-head">
+              <span class="insight-title">💡 오늘의 핵심 기사 딥다이브</span>
+            </div>
+            <div class="cv-strip">
+              <span class="cv-tag">Better Way</span>
+              <span class="cv-tag">Better Speed</span>
+              <span class="cv-tag">Better Value</span>
+            </div>
+            <a class="insight-article-link" id="insightLink" href="#" target="_blank" rel="noopener">핵심 기사 요약을 불러오는 중...</a>
+            <div class="insight-article-meta" id="insightMeta"></div>
+            <ul class="insight-bullets" id="insightBullets"></ul>
+          </div>
+        </section>
       </div>
-    </section>
+
+      <!-- RIGHT COLUMN: SHARED ACTION + SHARED CALENDAR -->
+      <div class="dash-col">
+        <section class="section" data-views="home calendar">
+          <div class="card">
+            <div class="card-head">
+              <h2 class="card-title"><span class="bar teal"></span>팀 공용 오늘의 ACTION</h2>
+              <button class="pill-btn" id="toggleActionForm">+ 액션 등록</button>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-track"><div class="progress-fill" id="actionProgress" style="width:0%"></div></div>
+              <span class="progress-label" id="actionRatio">0/0</span>
+            </div>
+            <form class="action-form" id="actionForm" hidden>
+              <input class="inp inp-author" id="actionAuthor" type="text" placeholder="이름" maxlength="12">
+              <input class="inp" id="actionInput" type="text" placeholder="팀원 모두에게 공유될 액션 입력..." maxlength="100" required>
+              <button class="btn-primary" type="submit">등록</button>
+            </form>
+            <ul class="action-list" id="actionList"></ul>
+          </div>
+        </section>
+
+        <section class="section" data-views="home calendar">
+          <div class="card">
+            <div class="card-head">
+              <h2 class="card-title"><span class="bar"></span>팀 공용 일정 캘린더</h2>
+              <button class="pill-btn" id="jumpToday">오늘</button>
+            </div>
+            <div class="cal-header">
+              <span class="cal-month" id="calMonth"></span>
+              <div class="cal-nav">
+                <button type="button" id="calPrev" aria-label="이전 달">&lt;</button>
+                <button type="button" id="calNext" aria-label="다음 달">&gt;</button>
+              </div>
+            </div>
+            <div class="cal-weekdays">
+              <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+            </div>
+            <div class="cal-days" id="calDays"></div>
+
+            <div class="day-panel">
+              <div class="day-panel-head">
+                <span class="day-label" id="selectedDateLabel"></span>
+                <button class="pill-btn" id="toggleSchedForm">+ 일정 등록</button>
+              </div>
+              <form class="sched-form" id="schedForm" hidden>
+                <input class="inp inp-time" id="schedTime" type="time" value="09:00">
+                <input class="inp inp-author" id="schedAuthor" type="text" placeholder="이름" maxlength="12">
+                <input class="inp" id="schedInput" type="text" placeholder="팀 공용 일정 내용 입력..." maxlength="100" required>
+                <button class="btn-primary" type="submit">저장</button>
+              </form>
+              <ul class="sched-list" id="schedList"></ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
 
     <!-- FULL TABBED NEWS LIST -->
     <section class="section" data-views="news" hidden>
@@ -576,8 +644,8 @@ html, body {
     </section>
   </main>
 
-  <!-- BOTTOM 5-TAB NAV -->
-  <nav class="bottom-nav" aria-label="하단 메뉴">
+  <!-- MOBILE BOTTOM 5-TAB NAV -->
+  <nav class="bottom-nav" aria-label="모바일 하단 메뉴">
     <button class="nav-btn on" data-view="home"><span class="nav-ico">🏠</span>홈</button>
     <button class="nav-btn" data-view="market"><span class="nav-ico">📊</span>증시</button>
     <button class="nav-btn" data-view="news"><span class="nav-ico">📰</span>뉴스</button>
@@ -643,23 +711,26 @@ function rememberAuthor(name) {
   return clean;
 }
 
-/* ===== VIEW SWITCHING ===== */
+/* ===== VIEW SWITCHING (SYNCED FOR BOTH MOBILE & PC NAV) ===== */
 function setView(view) {
   activeView = view;
   document.querySelectorAll(".section[data-views]").forEach(sec => {
     sec.hidden = !sec.dataset.views.split(" ").includes(view);
   });
-  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("on", b.dataset.view === view));
+  $("dashGrid").classList.toggle("home-split", view === "home");
+  document.querySelectorAll(".nav-btn, .pc-nav-btn").forEach(b => {
+    b.classList.toggle("on", b.dataset.view === view);
+  });
   if (view === "market" && !activeMarketKey && marketSeries.length) {
     selectMarket(marketSeries[0].key, true);
   }
   if (view === "scrap") renderScraps();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
-document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+document.querySelectorAll(".nav-btn, .pc-nav-btn").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
 document.querySelectorAll(".more-btn[data-go]").forEach(b => b.addEventListener("click", () => setView(b.dataset.go)));
 
-/* ===== 5-INDICATOR MARKET BUTTONS & DEDICATED INTERACTIVE CHART ===== */
+/* ===== 4-INDICATOR MARKET BUTTONS & DEDICATED INTERACTIVE CHART ===== */
 function fmtPrice(item) {
   if (item.unit === "원") return Number(item.price).toLocaleString("ko-KR", { maximumFractionDigits: 1 }) + "원";
   return Number(item.price).toLocaleString("ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -676,28 +747,20 @@ function fmtChg(item) {
 function buildLineChartSvg(item) {
   const vals = item.closes || [];
   const dates = item.dates || [];
-  if (vals.length < 2) {
-    return '<div class="empty-msg">차트 시계열 데이터가 아직 충분하지 않습니다.</div>';
-  }
-  const W = 400, H = 148, padL = 8, padR = 8, padT = 16, padB = 24;
+  if (vals.length < 2) return '<div class="empty-msg">차트 시계열 데이터가 아직 충분하지 않습니다.</div>';
+  const W = 500, H = 170, padL = 10, padR = 10, padT = 18, padB = 26;
   const minV = Math.min(...vals);
   const maxV = Math.max(...vals);
   const span = (maxV - minV) || 1;
-  const isUp = (item.change || 0) >= 0;
-  const stroke = isUp ? "#f5a623" : "#60a5fa";
+  const stroke = (item.change || 0) >= 0 ? "#f5a623" : "#60a5fa";
 
-  const pts = vals.map((v, i) => {
-    const x = padL + (i / (vals.length - 1)) * (W - padL - padR);
-    const y = padT + (1 - (v - minV) / span) * (H - padT - padB);
-    return [x, y];
-  });
+  const pts = vals.map((v, i) => [
+    padL + (i / (vals.length - 1)) * (W - padL - padR),
+    padT + (1 - (v - minV) / span) * (H - padT - padB)
+  ]);
   const lineD = pts.map((p, i) => `${i === 0 ? "M" : "L"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
   const areaD = `${lineD} L${pts[pts.length - 1][0].toFixed(1)} ${(H - padB).toFixed(1)} L${pts[0][0].toFixed(1)} ${(H - padB).toFixed(1)} Z`;
-
   const last = pts[pts.length - 1];
-  const dStart = dates[0] || "";
-  const dMid = dates[Math.floor(dates.length / 2)] || "";
-  const dEnd = dates[dates.length - 1] || "";
 
   return `
     <svg class="chart-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
@@ -713,9 +776,9 @@ function buildLineChartSvg(item) {
       <path d="${areaD}" fill="url(#mktAreaGrad)"/>
       <path d="${lineD}" fill="none" stroke="${stroke}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4.5" fill="${stroke}" stroke="#101217" stroke-width="2"/>
-      <text x="${padL}" y="${H - 6}" fill="#9aa1ae" font-size="11">${dStart}</text>
-      <text x="${W / 2}" y="${H - 6}" fill="#9aa1ae" font-size="11" text-anchor="middle">${dMid}</text>
-      <text x="${W - padR}" y="${H - 6}" fill="#9aa1ae" font-size="11" text-anchor="end">${dEnd}</text>
+      <text x="${padL}" y="${H - 6}" fill="#9aa1ae" font-size="11">${dates[0] || ""}</text>
+      <text x="${W / 2}" y="${H - 6}" fill="#9aa1ae" font-size="11" text-anchor="middle">${dates[Math.floor(dates.length / 2)] || ""}</text>
+      <text x="${W - padR}" y="${H - 6}" fill="#9aa1ae" font-size="11" text-anchor="end">${dates[dates.length - 1] || ""}</text>
     </svg>
   `;
 }
@@ -729,10 +792,7 @@ function selectMarket(key, forceOpen = false) {
   }
   activeMarketKey = key;
   const item = marketSeries.find(x => x.key === key);
-  if (!item) {
-    $("chartPanel").hidden = true;
-    return;
-  }
+  if (!item) { $("chartPanel").hidden = true; return; }
   const chg = fmtChg(item);
   $("chartName").textContent = `${item.label} (최근 1개월 추이)`;
   $("chartPrice").textContent = fmtPrice(item);
@@ -750,32 +810,27 @@ function selectMarket(key, forceOpen = false) {
   $("chartPanel").hidden = false;
   renderMarketUI();
 }
-
-$("closeChart").addEventListener("click", () => {
-  activeMarketKey = null;
-  $("chartPanel").hidden = true;
-  renderMarketUI();
-});
+$("closeChart").addEventListener("click", () => { activeMarketKey = null; $("chartPanel").hidden = true; renderMarketUI(); });
 
 function renderMarketUI() {
   const strip = $("mktStrip");
   const tbody = $("mktTableBody");
-  strip.textContent = "";
-  tbody.textContent = "";
-
-  if (!marketSeries.length) {
+  strip.textContent = ""; tbody.textContent = "";
+  const visibleSeries = marketSeries.filter(x => x.key !== "KOSDAQ");
+  if (!visibleSeries.length) {
     strip.innerHTML = '<div class="empty-msg">증시 데이터를 불러오는 중입니다...</div>';
     return;
   }
-  for (const item of marketSeries) {
+  for (const item of visibleSeries) {
     const chg = fmtChg(item);
     const isAct = activeMarketKey === item.key;
+    const shortLabel = item.label === "원/달러 환율" ? "환율" : item.label;
 
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "mkt-btn" + (isAct ? " active" : "");
     btn.innerHTML = `
-      <div class="mkt-btn-top"><span>${item.label}</span><span>${isAct ? "▲" : "▼"}</span></div>
+      <div class="mkt-btn-top"><span>${shortLabel}</span><span>${isAct ? "▲" : "▼"}</span></div>
       <div class="mkt-btn-val">${fmtPrice(item)}</div>
       <div class="mkt-btn-chg ${chg.cls}">${chg.text}</div>
     `;
@@ -793,8 +848,7 @@ function renderMarketUI() {
 /* ===== READINESS CHIPS ===== */
 function renderReadiness(weatherText) {
   latestWeatherText = weatherText || latestWeatherText;
-  const bar = $("readinessBar");
-  bar.textContent = "";
+  const bar = $("readinessBar"); bar.textContent = "";
   const chips = [];
   const curMatch = latestWeatherText.match(/현재\s*(-?\d+(?:\.\d+)?)/);
   if (curMatch) {
@@ -812,8 +866,7 @@ function renderReadiness(weatherText) {
   const doneCnt = sharedActions.filter(a => a.done).length;
   chips.push(`✅ 팀 액션 ${doneCnt}/${sharedActions.length}`);
   for (const text of chips) {
-    const sp = document.createElement("span"); sp.className = "ready-chip"; sp.textContent = text;
-    bar.append(sp);
+    const sp = document.createElement("span"); sp.className = "ready-chip"; sp.textContent = text; bar.append(sp);
   }
 }
 
@@ -830,22 +883,15 @@ function renderActions() {
     ul.innerHTML = '<li class="empty-msg">등록된 팀 공용 액션이 없습니다. "+ 액션 등록"으로 추가하면 모든 팀원 화면에 실시간 공유됩니다.</li>';
   } else {
     for (const item of list) {
-      const li = document.createElement("li");
-      li.className = "action-item" + (item.done ? " done" : "");
+      const li = document.createElement("li"); li.className = "action-item" + (item.done ? " done" : "");
       const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = !!item.done;
       const sp = document.createElement("span"); sp.className = "action-text"; sp.textContent = item.text;
-      const toggle = async () => {
-        if (!db || !item.id) return;
-        try { await updateDoc(doc(db, "morning_briefing_actions", item.id), { done: !item.done }); } catch (e) { console.error(e); }
-      };
+      const toggle = async () => { if (!db || !item.id) return; try { await updateDoc(doc(db, "morning_briefing_actions", item.id), { done: !item.done }); } catch (e) { console.error(e); } };
       cb.addEventListener("change", toggle); sp.addEventListener("click", toggle);
       li.append(cb, sp);
       if (item.author) { const ab = document.createElement("span"); ab.className = "author-badge"; ab.textContent = item.author; li.append(ab); }
       const del = document.createElement("button"); del.type = "button"; del.className = "del-btn"; del.textContent = "×"; del.ariaLabel = "삭제";
-      del.addEventListener("click", async () => {
-        if (!db || !item.id) return;
-        try { await deleteDoc(doc(db, "morning_briefing_actions", item.id)); } catch (e) { console.error(e); }
-      });
+      del.addEventListener("click", async () => { if (!db || !item.id) return; try { await deleteDoc(doc(db, "morning_briefing_actions", item.id)); } catch (e) { console.error(e); } });
       li.append(del); ul.append(li);
     }
   }
@@ -948,16 +994,12 @@ function startRealtimeSync() {
 
 /* ===== SEPARATED NEWS CARDS & SINGLE-ARTICLE INSIGHT ===== */
 function renderFeaturedNews(newsObj) {
-  // 그룹 A 전용: 남양넥스모, 자동차, 자동차 부품사 (구 키 호환 포함)
   const coreCats = ["남양넥스모", "자동차", "자동차 부품사", "현대차", "기아", "자동차 부품"];
   const picked = [];
   for (const cat of coreCats) {
     for (const it of (newsObj[cat] || [])) {
       if (picked.length >= 3) break;
-      if (!picked.some(p => p.title === it.title)) {
-        picked.push({ ...it, cat });
-        break;
-      }
+      if (!picked.some(p => p.title === it.title)) { picked.push({ ...it, cat }); break; }
     }
   }
   if (picked.length < 3) {
@@ -986,12 +1028,7 @@ function renderFeaturedNews(newsObj) {
 }
 
 function renderTrendCard(newsObj, trendsText) {
-  // 그룹 B 전용: 자동차 생산기술, AI·제조 트렌드
-  const pool = [
-    ...(newsObj["자동차 생산기술"] || []),
-    ...(newsObj["AI·제조 트렌드"] || []),
-    ...(newsObj["AI·빅테크"] || [])
-  ];
+  const pool = [...(newsObj["자동차 생산기술"] || []), ...(newsObj["AI·제조 트렌드"] || []), ...(newsObj["AI·빅테크"] || [])];
   const imgItem = pool.find(it => it.image && /^https?:\/\//.test(it.image));
   const tImg = $("trendThumb");
   tImg.src = imgItem ? imgItem.image : "factory-thumb.jpg";
@@ -1020,27 +1057,27 @@ function renderTrendCard(newsObj, trendsText) {
 function renderFeaturedInsight(insight, fallbackSummary) {
   const linkEl = $("insightLink");
   const metaEl = $("insightMeta");
-  const ul = $("insightBullets");
-  ul.textContent = "";
-
+  const ul = $("insightBullets"); ul.textContent = "";
   if (insight && insight.title) {
     linkEl.textContent = insight.title;
-    if (/^https?:\/\//.test(insight.link || "")) { linkEl.href = insight.link; } else { linkEl.removeAttribute("href"); }
+    if (/^https?:\/\//.test(insight.link || "")) linkEl.href = insight.link; else linkEl.removeAttribute("href");
     metaEl.textContent = [insight.category, insight.source].filter(Boolean).join(" · ");
     for (const b of (insight.bullets || [])) {
-      const li = document.createElement("li"); li.textContent = b; ul.append(li);
+      const li = document.createElement("li");
+      li.textContent = String(b).replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+      ul.append(li);
     }
   } else {
     linkEl.textContent = "오늘의 핵심 기사 본문 요약";
     linkEl.removeAttribute("href");
-    metaEl.textContent = "다음 정기 브리핑부터 핵심 기사 1건 본문 요약이 자동 반영됩니다.";
+    metaEl.textContent = "";
     for (const line of (fallbackSummary || "").split("\n").map(s => s.trim()).filter(Boolean).slice(0, 3)) {
       const li = document.createElement("li"); li.textContent = line.replace(/^[•\-]\s*/, ""); ul.append(li);
     }
   }
 }
 
-/* ===== NEWS BOOKMARKS ===== */
+/* ===== BOOKMARKS ===== */
 function loadScraps() { try { return JSON.parse(localStorage.getItem("nexmo_scraps_v1") || "[]"); } catch { return []; } }
 function saveScraps(arr) { try { localStorage.setItem("nexmo_scraps_v1", JSON.stringify(arr.slice(0, 50))); } catch {} }
 function isScrapped(link) { return loadScraps().some(s => s.link === link); }
