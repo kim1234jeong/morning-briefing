@@ -86,6 +86,9 @@ li:first-child { padding-top: 0; }
 a { color: var(--tx); text-decoration: none; font-weight: 600; font-size: 1rem; line-height: 1.4; transition: opacity 0.2s; }
 a:hover, a:active { opacity: 0.6; }
 li .sub { display: inline-block; font-size: 0.8rem; margin-top: 2px; }
+.news-item { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; }
+.news-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.news-thumb { width: 80px; height: 60px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: var(--btn-bg); border: 1px solid var(--bd); }
 </style>
 </head>
 <body>
@@ -115,7 +118,8 @@ li .sub { display: inline-block; font-size: 0.8rem; margin-top: 2px; }
 
   <section class="card">
     <h2>🔥 실시간 핫딜</h2>
-    <div class="pre" id="hotdeals">-</div>
+    <div class="pre" id="hotdeals" hidden>-</div>
+    <ul id="hotdealsList"></ul>
   </section>
 
   <section class="card">
@@ -149,11 +153,26 @@ function renderList() {
     return; 
   }
   for (const it of items) {
-    const li = document.createElement("li"), a = document.createElement("a");
+    const li = document.createElement("li");
+    li.className = "news-item";
+    const body = document.createElement("div");
+    body.className = "news-body";
+    const a = document.createElement("a");
     a.textContent = it.title;
     if (/^https?:\/\//.test(it.link)) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
-    li.append(a);
-    if (it.source) { const s = document.createElement("span"); s.className = "sub"; s.textContent = it.source; li.append(s); }
+    body.append(a);
+    if (it.source) { const s = document.createElement("span"); s.className = "sub"; s.textContent = it.source; body.append(s); }
+    li.append(body);
+    if (it.image && /^https?:\/\//.test(it.image)) {
+      const img = document.createElement("img");
+      img.className = "news-thumb";
+      img.src = it.image;
+      img.alt = "";
+      img.loading = "lazy";
+      img.referrerPolicy = "no-referrer";
+      img.onerror = () => img.remove();
+      li.append(img);
+    }
     ul.append(li);
   }
 }
@@ -178,7 +197,21 @@ async function load() {
     
     $("weather").textContent = d.weather || "-";
     $("market").textContent = d.market || "데이터 없음";
-    $("hotdeals").textContent = d.hotdeals || "데이터 없음";
+    const hdEl = $("hotdeals"), hdList = $("hotdealsList");
+    hdList.textContent = "";
+    if (Array.isArray(d.hotdeals_list) && d.hotdeals_list.length) {
+      hdEl.hidden = true;
+      for (const it of d.hotdeals_list) {
+        const li = document.createElement("li"), a = document.createElement("a");
+        a.textContent = it.title || "";
+        if (/^https?:\/\//.test(it.link)) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
+        li.append(a);
+        hdList.append(li);
+      }
+    } else {
+      hdEl.hidden = false;
+      hdEl.textContent = d.hotdeals || "데이터 없음";
+    }
     $("trends").textContent = d.trends || "데이터 없음";
     $("summary").textContent = d.summary || "-";
     
