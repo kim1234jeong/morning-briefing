@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T22:07+09:00",
+ "updated": "2026-12-22T22:16+09:00",
  "weather": "안산 현재 3.1°C · 오늘 구름 조금\n최저 -2° / 최고 7°\n강수확률 0%",
  "events": null,
- "market": "• 코스피: 5,173.41 (▼ -2.21%)\n• 코스닥: 744.27 (▼ -1.97%)\n• 나스닥: 25,017.28 (▲ +0.52%)\n• S&P 500: 7,349.16 (▲ +0.66%)\n• 원/달러 환율: 1,339.1원 (▼ -0.25%)",
+ "market": "• 코스피: 5,173.41 (▼ -2.21%)\n• 나스닥: 25,017.28 (▲ +0.52%)\n• S&P 500: 7,349.16 (▲ +0.66%)\n• 원/달러 환율: 1,338.3원 (▼ -0.30%)",
  "market_series": [
   {
    "key": "KOSPI",
@@ -61,65 +61,6 @@
     5150.48,
     5290.34,
     5173.41
-   ]
-  },
-  {
-   "key": "KOSDAQ",
-   "label": "코스닥",
-   "group": "KR",
-   "unit": "pt",
-   "price": 744.27,
-   "change": -14.92,
-   "change_pct": -1.97,
-   "high_1m": 759.19,
-   "low_1m": 635.45,
-   "dates": [
-    "11/23",
-    "11/24",
-    "11/25",
-    "11/26",
-    "11/27",
-    "11/30",
-    "12/01",
-    "12/02",
-    "12/03",
-    "12/04",
-    "12/07",
-    "12/08",
-    "12/09",
-    "12/10",
-    "12/11",
-    "12/14",
-    "12/15",
-    "12/16",
-    "12/17",
-    "12/18",
-    "12/21",
-    "12/22"
-   ],
-   "closes": [
-    635.45,
-    665.88,
-    650.64,
-    655.71,
-    708.99,
-    736.55,
-    731.72,
-    732.2,
-    756.13,
-    711.39,
-    707.27,
-    729.53,
-    724.63,
-    733.78,
-    707.88,
-    734.17,
-    740.52,
-    732.52,
-    743.46,
-    746.92,
-    759.19,
-    744.27
    ]
   },
   {
@@ -237,9 +178,9 @@
    "label": "원/달러 환율",
    "group": "FX",
    "unit": "원",
-   "price": 1339.06,
-   "change": -3.34,
-   "change_pct": -0.25,
+   "price": 1338.35,
+   "change": -4.05,
+   "change_pct": -0.3,
    "high_1m": 1353.2,
    "low_1m": 1311.71,
    "dates": [
@@ -288,20 +229,22 @@
     1353.2,
     1338.8,
     1342.4,
-    1339.06
+    1338.35
    ]
   }
  ],
- "trends": "1. 복지 (1000+)\n2. 민지 (2000+)\n3. 김무성 (500+)\n4. 연비 (2000+)\n5. xbox (200+)",
- "summary": "[자동차 부품사] 자동차부품 제조·공공 분야 특화, 경북 3개 대학 AX대학원 선정\n• 자동차부품 제조·공공 분야 특화, 경북 3개 대학 AX대학원 선정 &nbsp;&nbsp; 데일리대구경북뉴스",
+ "trends": "1. 부천 하나은행 (100+)\n2. 복지 (1000+)\n3. 민지 (2000+)\n4. 김무성 (500+)\n5. 연비 (2000+)",
+ "summary": "[자동차 부품사] 자동차부품 제조·공공 분야 특화, 경북 3개 대학 AX대학원 선정\n• 경상북도가 국립경국대학교 AX대학원을 거점으로 자동차부품 제조와 행정·복지·보건의료 등 공공 분야의 인공지능 전환(AX) 전문인재 양성에 나선다.\n• 국립경국대는 과학기술정보통신부의 ‘2026년 인공지능 혁신인재 양성사업(AX대학원)’에 선정돼 6년간 총 197억 원을 투입한다.사업 기간은 2026년 7월부터 2031년 12월까지다.\n• 사업비는 국비 165억 원과 도비 4억 5,000만 원, 안동시비 10억 5,000만 원, 기타 17억 원으로 구성된다.",
  "featured_insight": {
   "category": "자동차 부품사",
   "title": "자동차부품 제조·공공 분야 특화, 경북 3개 대학 AX대학원 선정",
   "source": "데일리대구경북뉴스",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OQlB1VFNVUmhfLXpCRjlZNEtUeUJuRG0xVkhBUi0zcFlXLWRKeTBNdkpscTE1Y2hnYmJ4TTFZSXVyaTJHb1BybkNMX1dkR2w5RklZSzdNTkc3aXlnSnFwc19weVFuZw?oc=5",
+  "link": "https://www.chilgoklife.com/news/articleView.html?idxno=50751",
   "image": "http://www.bing.com/th?id=ONUT.nu3K9Wy2pROKZtQ4JO519g&pid=News",
   "bullets": [
-   "자동차부품 제조·공공 분야 특화, 경북 3개 대학 AX대학원 선정 &nbsp;&nbsp; 데일리대구경북뉴스"
+   "경상북도가 국립경국대학교 AX대학원을 거점으로 자동차부품 제조와 행정·복지·보건의료 등 공공 분야의 인공지능 전환(AX) 전문인재 양성에 나선다.",
+   "국립경국대는 과학기술정보통신부의 ‘2026년 인공지능 혁신인재 양성사업(AX대학원)’에 선정돼 6년간 총 197억 원을 투입한다.사업 기간은 2026년 7월부터 2031년 12월까지다.",
+   "사업비는 국비 165억 원과 도비 4억 5,000만 원, 안동시비 10억 5,000만 원, 기타 17억 원으로 구성된다."
   ]
  },
  "news": {
@@ -317,7 +260,7 @@
     "title": "기아, ‘더 기아 PV5 카고 하이루프’ 계약 개시 | 뉴스 | 현대자동차그룹",
     "source": "Hyundai Motor Group",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUZCaVVzaWVGUGNXcVN6QUdBTVI0WWdEVzAwZERFZS1HcTU4V20zYi1zUk1DTXhhek56MWttNkhiMXp2Vzc3ZWFxc2ZKa1UwYTAxbnlRcS1VTjJPcVNtNE5FZ2JsTjVmY0tBMmpVSEVsSTJza2FDZ1ltZTBRYlBTb1dCeFNJMEsy?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.vbr-iiu9y3-CMAwtnI5slQ&pid=News"
+    "image": "http://www.bing.com/th?id=ONUT.4yvBRhPGPbskPdyWXlCWxw&pid=News"
    },
    {
     "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
@@ -382,44 +325,7 @@
     "image": "http://www.bing.com/th?id=ONUT.IBlTFTSzqIq56qwFj_FrLw&pid=News"
    }
   ],
-  "자동차 생산기술": [
-   {
-    "title": "현대차그룹주 연일 강세…현대차 0.6% 오르고 기아 3.7% 급등(종합)",
-    "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nZ0J0OGZ5eFoxRkw3Rzc0Z0NYWmFJdnNnRDNvdGNtQ0xvMU1FTXF1SnVVMnNrZVI1cXNONS16bEpzY1VkTnRlWkhoeXpfSGIzMktzb0dETndTRXPSAWBBVV95cUxOdkNTRHFZczdkMmx4V0ZmQmdvbE55TURPTHE4TU5QNnN5YmViMGRSN0ViNFdFZGlWdXFfaWRxZGRFaHRFUzNHTGk1RkVXRHFqS0x2QWhoVWliZ2FlYW0wNFg?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT._ejcEhKXLqoFvy3WlTL-XA&pid=News"
-   },
-   {
-    "title": "\"두 발로 걷는 로봇개\"…현대차 보스턴다이내믹스 '스팟', 깜짝 이족보행 시연",
-    "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00bWJFc0JCUWt4djd4RFNUSmZMcnBHeG1VbXpBUzdBbWE1bVVSNWJFUTVBQmZFaHIxTjlTNWpoMDlVaGs4N0ZlRkp3Wmt0Q3pwUG5jNnR4ZGNvMFhGS3gtbmlRQQ?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.mGsQEve6zN9RRv9PWJlxNQ&pid=News"
-   },
-   {
-    "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQkdoSmFFWWRnQ0VzTmhyWmgyQmVYSnNCUHRiSkNpWnpCMmhhREgwa2ZqdDlRMFlxTzZNM3BDWFB2QWw1RFFGdXlYbTV0RTFJeDBYdGNERGcxTW1TeWlsbmNoNDNSQnlDVWpfZ1NFZV9ERll2RkV4QW1KWk5SOUNIZUtOeGxUSU9HTWhydHRkbXJhaVo2M0FlYm5xeElhSDdTSGpsOGRNeC1ZQS1Ka3Jwc3J3aVNHVzAtdnZNT0tENGlXbjRHaF9lWWRRNV9qb3VJZFdoMzFLWHZxVURIc3NTbUs2YmZDQm04bnpCdTlNT1cyTnIy?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.g7dJKG2TXveMaNASGWC6gQ&pid=News"
-   },
-   {
-    "title": "40년 자동차 부품 기술, 로봇 기술로 진화하다...티엘리유의 새로운 도전",
-    "source": "모터매거진",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNjRzUHBrTlQ1NTlWc0M4OVVGWTdGaUtEbzFhd01UcmZKMGRabFJaU2hRQmxSS1JNZXUxRy1JQ0hTOUV0a3A3emV4Y015aHNSSXp2RWdKNlVTV3g4aUVFMllOOUpGNlBZM3J4QQ?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.i0xB7IdJl8sSwnY6PJkP1A&pid=News"
-   },
-   {
-    "title": "기아, PBV에 AI·로봇 결합해 물류시장 진출···차량 제조 넘어 운영 솔루션 확대",
-    "source": "폴리뉴스 Polinews",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqMmdnTHhreDVzOE5wMEotR0hWQjN4WnNlaXc0X2REYUdOUzJ5NXp4WUtRcDFIcWdRaHI2b1hMOW1zZ0V0cmgwV0lYWVFIdFNlZVBQcGl6R25TelM0NVl2M1kyMlJGMFBjVXBkRVhB?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.9uVH-670ddn8MfPmar4SRw&pid=News"
-   },
-   {
-    "title": "현대차, 로봇 기대에 재평가..부품·보안 계열사 호평",
-    "source": "한국정경신문",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOQVluQXd3LWdaYmd2Skp5UG5ybzZoWWhKRjl1MDQxX3dBN3dnYmJLRGNuWVJmSDQ4MU1IX3pvMEdfUWpoQTJUM1hTczhiMUhmdWc?oc=5",
-    "image": ""
-   }
-  ],
+  "자동차 생산기술": [],
   "AI·제조 트렌드": [
    {
     "title": "류재철 LG전자 대표 “제조 현장 데이터로 피지컬 AI 상용화 가속”",
@@ -431,7 +337,7 @@
     "title": "류재철 \"제조 경험, 피지컬 AI 상용화 앞당길 것\"",
     "source": "디일렉",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xRG5yWm9FTE9OdUJTaGZEMWRmQnBmVW55bklMU1dkWTBaQkZuaTc4bFNoOUlKeUlwOFYySFRCR2ZCWEdhLW5JTUZuQlkzLVFrUDNteU1zLTZkcE9wYUZOSFNNS1ZfZw?oc=5",
-    "image": ""
+    "image": "http://www.bing.com/th?id=ONUT.-NPStipc24iq_LKckfdb2A&pid=News"
    },
    {
     "title": "대구 모빌리티 부품산업에 AI 접목…제조 AI 확산센터 건립",
