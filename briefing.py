@@ -1,6 +1,8 @@
 """매일 아침 브리핑: 날씨 + 일정 + 미국증시/환율 + 핫딜 + 구글트렌드 + 뉴스 요약 -> 텔레그램 및 웹 연동"""
 import json
 import os
+import re
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -12,6 +14,8 @@ from urllib.parse import quote
 
 KST = ZoneInfo("Asia/Seoul")
 NOW = datetime.now(KST)
+
+HTTP_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
 
 # ---------- 설정 ----------
 LAT = float(os.getenv("LAT", "37.32"))    # 기본값: 안산
@@ -115,24 +119,27 @@ def get_market_data() -> str:
     return "\n".join(lines) if lines else "시장 데이터를 가져오지 못했어요."
 
 
-def get_hot_deals() -> str:
-    """뽐뿌 핫딜 게시판 실시간 최신글 TOP 3 (차단 우회)"""
+def get_hot_deals() -> tuple[str, list]:
+    """뽐뿌 핫딜 게시판 실시간 최신글 TOP 3 (차단 우회, 링크 포함)"""
     url = "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
-    lines = []
+    lines, items = [], []
     try:
-        headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-        }
-        resp = requests.get(url, headers=headers, timeout=10)
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=10)
         feed = feedparser.parse(resp.content)
-        
+
         for entry in feed.entries[:3]:
-            title = entry.title.strip()
-            lines.append(f"• {title}")
+            title = entry.get("title", "").strip()
+            link = entry.get("link", "").strip()
+            if not title:
+                continue
+            items.append({"title": title, "link": link})
+            if link.startswith("http"):
+                lines.append(f"• {title}\n  {link}")
+            else:
+                lines.append(f"• {title}")
     except Exception as e:
-        print(f"핫딜 에러: {e}") 
-        pass
-    return "\n".join(lines) if lines else "핫딜을 가져오지 못했어요."
+        print(f"핫딜 에러: {e}")
+    return ("\n".join(lines) if lines else "핫딜을 가져오지 못했어요.", items)
 
 
 def get_google_trends() -> str:
@@ -155,8 +162,57 @@ def get_google_trends() -> str:
     return "\n".join(lines) if lines else "트렌드를 가져오지 못했어요."
 
 
+def extract_article_image(entry, clean_title: str) -> str:
+    """기사 엔트리에서 썸네일 이미지 URL 추출 (RSS 미디어 -> 본문 img -> og/twitter 메타 -> Bing 뉴스 RSS)"""
+    for key in ("media_content", "media_thumbnail"):
+        for m in entry.get(key) or []:
+            u = (m.get("url") or "").strip() if isinstance(m, dict) else ""
+            if u.startswith(("http://", "https://")):
+                return u
+
+    summary_html = entry.get("summary", "") or ""
+    m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', summary_html, re.IGNORECASE)
+    if m:
+        return m.group(1).replace("&amp;", "&").strip()
+
+    skip_tokens = (
+        "news.google.com",
+        "googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc",
+    )
+    link = (entry.get("link") or "").strip()
+    if link.startswith(("http://", "https://")):
+        try:
+            r = requests.get(link, headers=HTTP_HEADERS, timeout=4, allow_redirects=True)
+            if r.ok:
+                html = r.text[:100000]
+                for pat in (
+                    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']',
+                    r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+                ):
+                    mm = re.search(pat, html, re.IGNORECASE)
+                    if mm:
+                        img_url = mm.group(1).replace("&amp;", "&").strip()
+                        if not any(tok in img_url for tok in skip_tokens):
+                            return img_url
+        except Exception:
+            pass
+
+    if clean_title:
+        try:
+            bing_url = f"https://www.bing.com/news/search?q={quote(clean_title[:45])}&format=rss&mkt=ko-KR"
+            br = requests.get(bing_url, headers=HTTP_HEADERS, timeout=4)
+            if br.ok:
+                bm = re.search(r'<News:Image[^>]*>(https?://[^<]+)</News:Image>', br.text, re.IGNORECASE)
+                if bm:
+                    return bm.group(1).replace("&amp;", "&").strip()
+        except Exception:
+            pass
+
+    return ""
+
+
 def get_news() -> dict:
-    news, seen = {}, set()
+    news, seen, targets = {}, set(), []
     for name, (query, limit) in NEWS_QUERIES.items():
         url = ("https://news.google.com/rss/search?q="
                + quote(f"{query} {NEWS_WINDOW}")
@@ -169,12 +225,22 @@ def get_news() -> dict:
                 if not title or key in seen:
                     continue
                 seen.add(key)
-                items.append({"title": title, "summary": "", "link": e.get("link", "")})
+                it = {"title": title, "summary": "", "link": e.get("link", ""), "image": ""}
+                items.append(it)
+                targets.append((it, e, key))
                 if len(items) >= limit:
                     break
         except Exception:
             pass
         news[name] = items
+
+    def _fill_image(pair):
+        it, entry, clean_title = pair
+        it["image"] = extract_article_image(entry, clean_title)
+
+    if targets:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(_fill_image, targets[:30]))
     return news
 
 
@@ -229,7 +295,7 @@ def send_telegram(text: str) -> None:
     r.raise_for_status()
 
 
-def write_data(weather: str, events: str, market: str, hotdeals: str, trends: str, summary: str, news: dict) -> None:
+def write_data(weather: str, events: str, market: str, hotdeals: str, hotdeals_items: list, trends: str, summary: str, news: dict) -> None:
     """앱(docs/index.html)이 읽는 data.json 생성"""
     def split(title: str):
         t, _, src = title.rpartition(" - ")
@@ -241,10 +307,11 @@ def write_data(weather: str, events: str, market: str, hotdeals: str, trends: st
         "events": events if os.getenv("PUBLISH_EVENTS") == "1" else None,
         "market": market,
         "hotdeals": hotdeals,
+        "hotdeals_list": hotdeals_items,
         "trends": trends,
         "summary": summary,
         "news": {
-            k: [dict(zip(("title", "source"), split(it["title"])), link=it["link"])
+            k: [dict(zip(("title", "source"), split(it["title"])), link=it["link"], image=it.get("image", ""))
                 for it in v]
             for k, v in news.items()
         },
@@ -261,13 +328,13 @@ def main() -> None:
     weather = get_weather()
     events = get_events()
     market = get_market_data()
-    hotdeals = get_hot_deals()
+    hotdeals, hotdeals_items = get_hot_deals()
     trends = get_google_trends()
     news = get_news()
     summary = summarize_news(news)
     
     # 2. 웹페이지용 JSON 데이터 쓰기
-    write_data(weather, events, market, hotdeals, trends, summary, news)
+    write_data(weather, events, market, hotdeals, hotdeals_items, trends, summary, news)
 
     # 3. 텔레그램 메시지 조립 및 전송
     message = (
