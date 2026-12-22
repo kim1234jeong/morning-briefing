@@ -3,165 +3,847 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#060d1c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
-<title>아침 브리핑</title>
+<title>Namyang Nexmo · 모닝 브리핑</title>
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 <style>
 :root {
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --tx: #0f172a;
-  --sub: #64748b;
-  --ac: #0f172a;
-  --ac-tx: #ffffff;
-  --bd: #e2e8f0;
-  --shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
-  --btn-bg: #f1f5f9;
-  --btn-tx: #0f172a;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #09090b;
-    --card: #18181b;
-    --tx: #fafafa;
-    --sub: #a1a1aa;
-    --ac: #fafafa;
-    --ac-tx: #09090b;
-    --bd: #27272a;
-    --shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
-    --btn-bg: #27272a;
-    --btn-tx: #fafafa;
-  }
+  --bg: #060d1c;
+  --bg2: #0a162c;
+  --card: rgba(15, 29, 54, 0.78);
+  --card-solid: #0f1d36;
+  --card-bd: rgba(96, 165, 250, 0.18);
+  --tx: #f8fafc;
+  --sub: #94a3b8;
+  --cyan: #38bdf8;
+  --blue: #3b82f6;
+  --purple: #818cf8;
+  --teal: #2dd4bf;
+  --gold: #fbbf24;
+  --orange: #fb923c;
+  --nav-bg: rgba(8, 17, 34, 0.92);
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-body { 
-  margin: 0; 
-  background: var(--bg); 
-  color: var(--tx); 
+html, body {
+  margin: 0; padding: 0;
+  background: radial-gradient(circle at 80% 0%, #11264c 0%, var(--bg) 52%, #040914 100%);
+  background-attachment: fixed;
+  color: var(--tx);
   font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  line-height: 1.6;
-  padding: calc(env(safe-area-inset-top, 0px) + 20px) 16px calc(env(safe-area-inset-bottom, 0px) + 32px);
-  transition: background-color 0.3s, color 0.3s;
+  line-height: 1.5;
+  min-height: 100vh;
 }
-main { max-width: 600px; margin: 0 auto; }
-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; padding: 0 4px; }
-h1 { font-size: 1.6rem; font-weight: 800; margin: 0 0 4px; letter-spacing: -0.02em; }
-.sub { color: var(--sub); font-size: 0.85rem; font-weight: 500; }
-button { 
-  background: var(--btn-bg); color: var(--btn-tx); 
-  border: none; border-radius: 99px; 
-  padding: 8px 16px; font-weight: 600; font-size: 0.85rem; 
-  cursor: pointer; transition: all 0.2s ease;
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 84px);
 }
-button:active { transform: scale(0.95); }
-.card { 
-  background: var(--card); border: 1px solid var(--bd); 
-  border-radius: 24px; padding: 20px; margin-bottom: 16px; 
-  box-shadow: var(--shadow);
+
+/* ===== HERO BANNER ===== */
+.hero {
+  position: relative;
+  padding: calc(env(safe-area-inset-top, 0px) + 14px) 16px 18px;
+  background:
+    linear-gradient(95deg, rgba(6,13,28,0.96) 0%, rgba(6,13,28,0.82) 48%, rgba(6,13,28,0.22) 100%),
+    linear-gradient(180deg, rgba(6,13,28,0.25) 0%, rgba(6,13,28,0.98) 100%),
+    url('hero-car.jpg') right center / cover no-repeat;
+  overflow: hidden;
 }
-h2 { 
-  font-size: 0.8rem; color: var(--sub); margin: 0 0 12px; 
-  letter-spacing: 0.05em; font-weight: 700; text-transform: uppercase;
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
 }
-.pre { white-space: pre-wrap; font-weight: 500; font-size: 0.95rem; color: var(--tx); line-height: 1.65; }
-.tabs { 
-  display: flex; gap: 8px; overflow-x: auto; margin-bottom: 16px; 
-  padding-bottom: 4px; scrollbar-width: none; 
+.brand {
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.brand-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 10px var(--cyan);
+}
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid rgba(148,163,184,0.22);
+  background: rgba(15, 29, 54, 0.65);
+  color: #e2e8f0;
+  display: inline-flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 0.95rem;
+  backdrop-filter: blur(8px);
+  transition: transform 0.15s ease, background 0.2s;
+}
+.icon-btn:active { transform: scale(0.92); }
+.icon-btn.spin svg { animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.greeting {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+.greeting span {
+  color: var(--cyan);
+  text-shadow: 0 0 22px rgba(56, 189, 248, 0.45);
+}
+.subtitle {
+  font-size: 0.96rem;
+  color: #e2e8f0;
+  margin: 0 0 16px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: rgba(13, 27, 52, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  backdrop-filter: blur(12px);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+.meta-sep { color: rgba(148,163,184,0.45); }
+.upd-caption {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: var(--sub);
+}
+
+/* ===== MAIN CONTENT ===== */
+.content { padding: 4px 14px 16px; }
+.section { margin-bottom: 14px; }
+.section[hidden] { display: none !important; }
+
+/* ===== 4-COL KPI STRIP ===== */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.kpi-card {
+  background: var(--card);
+  border: 1px solid var(--card-bd);
+  border-radius: 16px;
+  padding: 10px 8px 8px;
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 98px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.15s;
+}
+.kpi-card:active { transform: scale(0.97); }
+.kpi-icon { font-size: 0.95rem; margin-bottom: 2px; }
+.kpi-label { font-size: 0.68rem; color: var(--sub); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kpi-val { font-size: 0.92rem; font-weight: 800; letter-spacing: -0.02em; margin-top: 2px; color: #fff; white-space: nowrap; }
+.kpi-sub { font-size: 0.64rem; color: var(--cyan); font-weight: 600; }
+.kpi-wave { width: 100%; height: 20px; margin-top: 4px; display: block; }
+
+/* ===== GLASS CARDS ===== */
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-bd);
+  border-radius: 18px;
+  padding: 15px 15px 16px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: #ffffff;
+}
+.bar {
+  width: 3.5px; height: 15px; border-radius: 4px;
+  background: var(--cyan);
+  box-shadow: 0 0 8px var(--cyan);
+  flex-shrink: 0;
+}
+.bar.purple { background: var(--purple); box-shadow: 0 0 8px var(--purple); }
+.bar.orange { background: var(--orange); box-shadow: 0 0 8px var(--orange); }
+.bar.teal { background: var(--teal); box-shadow: 0 0 8px var(--teal); }
+.more-btn {
+  background: none; border: none; padding: 4px 2px;
+  color: var(--sub); font-size: 0.78rem; font-weight: 600;
+  cursor: pointer;
+}
+.more-btn:active { color: var(--cyan); }
+
+/* ===== FEATURED NEWS CARD ===== */
+.feat-grid {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+.feat-thumb {
+  width: 96px; height: 100%; min-height: 92px; max-height: 122px;
+  border-radius: 12px; object-fit: cover;
+  border: 1px solid rgba(148,163,184,0.2);
+  background: #132342;
+}
+.top-news-list {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: 9px;
+}
+.top-news-item {
+  display: flex; align-items: flex-start; gap: 7px;
+}
+.num-badge {
+  width: 18px; height: 18px; border-radius: 50%;
+  background: rgba(56, 189, 248, 0.22);
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  color: #7dd3fc;
+  font-size: 0.68rem; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.top-news-link {
+  color: #f1f5f9; text-decoration: none;
+  font-size: 0.82rem; font-weight: 600; line-height: 1.35;
+  flex: 1; min-width: 0;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.top-news-link:active { color: var(--cyan); }
+.cat-pill {
+  font-size: 0.64rem; font-weight: 700;
+  padding: 2px 7px; border-radius: 999px;
+  background: rgba(59, 130, 246, 0.24);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93c5fd;
+  white-space: nowrap; flex-shrink: 0; margin-top: 1px;
+}
+
+/* ===== TREND CARD ===== */
+.trend-grid {
+  display: grid;
+  grid-template-columns: 102px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.trend-thumb {
+  width: 102px; height: 78px;
+  border-radius: 12px; object-fit: cover;
+  border: 1px solid rgba(129,140,248,0.28);
+  background: #132342;
+}
+.check-list {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: 7px;
+}
+.check-list li {
+  display: flex; align-items: flex-start; gap: 7px;
+  font-size: 0.81rem; font-weight: 600; color: #e2e8f0; line-height: 1.35;
+}
+.check-dot {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: rgba(129, 140, 248, 0.25);
+  color: #a5b4fc;
+  font-size: 0.65rem; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.check-list a {
+  color: #e2e8f0; text-decoration: none;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.trend-chips {
+  display: flex; flex-wrap: wrap; gap: 6px;
+  margin-top: 12px; padding-top: 10px;
+  border-top: 1px solid rgba(148,163,184,0.14);
+}
+.chip {
+  font-size: 0.72rem; font-weight: 600;
+  padding: 4px 9px; border-radius: 999px;
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(129, 140, 248, 0.28);
+  color: #cbd5e1;
+}
+
+/* ===== GOLD INSIGHT CARD ===== */
+.insight-card {
+  background: linear-gradient(135deg, rgba(46, 36, 16, 0.72) 0%, rgba(15, 29, 54, 0.88) 60%, rgba(14, 39, 76, 0.86) 100%);
+  border: 1px solid rgba(251, 191, 36, 0.36);
+  border-radius: 18px;
+  padding: 15px 16px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+}
+.insight-head {
+  display: flex; align-items: center; gap: 6px;
+  color: var(--gold); font-size: 0.92rem; font-weight: 800;
+  margin-bottom: 8px;
+}
+.insight-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 76px;
+  gap: 10px;
+  align-items: center;
+}
+.insight-text {
+  font-size: 0.83rem; color: #f1f5f9; line-height: 1.55;
+  white-space: pre-wrap; font-weight: 500;
+}
+.insight-chart { width: 76px; height: 68px; opacity: 0.92; }
+
+/* ===== 2-COL SCHEDULE & ACTION ===== */
+.split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.mini-card {
+  background: var(--card);
+  border: 1px solid var(--card-bd);
+  border-radius: 18px;
+  padding: 13px 12px;
+  backdrop-filter: blur(14px);
+}
+.mini-head {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 0.86rem; font-weight: 800; color: #fff;
+  margin-bottom: 10px;
+}
+.sched-text {
+  font-size: 0.77rem; color: #cbd5e1; line-height: 1.55;
+  white-space: pre-wrap;
+}
+.action-list {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.action-item {
+  display: flex; align-items: flex-start; gap: 7px;
+  font-size: 0.76rem; color: #e2e8f0; line-height: 1.35;
+  cursor: pointer; user-select: none;
+}
+.action-item input {
+  appearance: none; -webkit-appearance: none;
+  width: 16px; height: 16px; border-radius: 4px;
+  border: 1.5px solid rgba(148,163,184,0.55);
+  background: rgba(15, 23, 42, 0.7);
+  flex-shrink: 0; margin: 1px 0 0; position: relative;
+}
+.action-item input:checked {
+  background: var(--cyan); border-color: var(--cyan);
+}
+.action-item input:checked::after {
+  content: "✓"; position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  color: #060d1c; font-size: 11px; font-weight: 900;
+}
+.action-item.done span {
+  text-decoration: line-through; color: var(--sub);
+}
+
+/* ===== HOT DEALS & FULL LISTS ===== */
+.deal-list, .full-news-list {
+  list-style: none; margin: 0; padding: 0;
+}
+.deal-item {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(148,163,184,0.14);
+  display: flex; align-items: flex-start; gap: 8px;
+}
+.deal-item:first-child { padding-top: 2px; }
+.deal-item:last-child { border-bottom: none; padding-bottom: 0; }
+.deal-badge {
+  font-size: 0.65rem; font-weight: 800;
+  padding: 2px 6px; border-radius: 6px;
+  background: rgba(251, 146, 60, 0.2);
+  border: 1px solid rgba(251, 146, 60, 0.45);
+  color: #fdba74; flex-shrink: 0; margin-top: 2px;
+}
+.deal-link {
+  color: #f1f5f9; text-decoration: none;
+  font-size: 0.84rem; font-weight: 600; line-height: 1.4;
+}
+.deal-link:active { color: var(--orange); }
+
+/* ===== CATEGORY TABS & NEWS ITEMS WITH THUMBS ===== */
+.tabs {
+  display: flex; gap: 6px; overflow-x: auto;
+  margin-bottom: 12px; padding-bottom: 2px;
+  scrollbar-width: none;
 }
 .tabs::-webkit-scrollbar { display: none; }
-.tabs button { 
-  background: transparent; color: var(--sub); 
-  border: 1px solid var(--bd); white-space: nowrap; 
+.tabs button {
+  background: rgba(15, 29, 54, 0.8);
+  color: var(--sub);
+  border: 1px solid rgba(148,163,184,0.22);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.76rem; font-weight: 700;
+  white-space: nowrap; cursor: pointer;
 }
-.tabs button.on { 
-  background: var(--ac); color: var(--ac-tx); border-color: var(--ac); 
+.tabs button.on {
+  background: var(--cyan); color: #060d1c; border-color: var(--cyan);
 }
-ul { list-style: none; margin: 0; padding: 0; }
-li { padding: 14px 0; border-bottom: 1px solid var(--bd); display: flex; flex-direction: column; gap: 4px; }
-li:last-child { border-bottom: none; padding-bottom: 0; }
-li:first-child { padding-top: 0; }
-a { color: var(--tx); text-decoration: none; font-weight: 600; font-size: 1rem; line-height: 1.4; transition: opacity 0.2s; }
-a:hover, a:active { opacity: 0.6; }
-li .sub { display: inline-block; font-size: 0.8rem; margin-top: 2px; }
-.news-item { flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; }
+.news-row {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(148,163,184,0.14);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.news-row:first-child { padding-top: 2px; }
+.news-row:last-child { border-bottom: none; padding-bottom: 0; }
 .news-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
-.news-thumb { width: 80px; height: 60px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: var(--btn-bg); border: 1px solid var(--bd); }
+.news-a {
+  color: #f8fafc; text-decoration: none;
+  font-size: 0.88rem; font-weight: 600; line-height: 1.4;
+}
+.news-a:active { color: var(--cyan); }
+.news-src { font-size: 0.72rem; color: var(--sub); }
+.news-thumb {
+  width: 78px; height: 58px; border-radius: 10px;
+  object-fit: cover; flex-shrink: 0;
+  background: #132342; border: 1px solid rgba(148,163,184,0.2);
+}
+
+.pre { white-space: pre-wrap; font-size: 0.86rem; color: #e2e8f0; line-height: 1.65; }
+
+/* ===== BOTTOM MOBILE TAB BAR ===== */
+.bottom-nav {
+  position: fixed;
+  left: 50%; transform: translateX(-50%);
+  bottom: 0; width: 100%; max-width: 480px;
+  background: var(--nav-bg);
+  backdrop-filter: blur(18px);
+  border-top: 1px solid rgba(96, 165, 250, 0.2);
+  padding: 8px 6px calc(env(safe-area-inset-bottom, 0px) + 8px);
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  z-index: 50;
+}
+.nav-btn {
+  background: none; border: none; color: var(--sub);
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font-size: 0.68rem; font-weight: 700; cursor: pointer; padding: 4px 2px;
+}
+.nav-btn .nav-ico {
+  width: 34px; height: 28px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.05rem; transition: background 0.2s, color 0.2s;
+}
+.nav-btn.on { color: var(--cyan); }
+.nav-btn.on .nav-ico {
+  background: rgba(56, 189, 248, 0.18);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.28);
+}
+
+@media (max-width: 360px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split-grid { grid-template-columns: 1fr; }
+  .greeting { font-size: 1.7rem; }
+}
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <div>
-      <h1>☀️ 아침 브리핑</h1>
-      <div class="sub" id="upd">데이터를 불러오는 중입니다...</div>
+<div class="app">
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="topbar">
+      <div class="brand"><span class="brand-dot"></span>Namyang Nexmo</div>
+      <div class="top-actions">
+        <button class="icon-btn" id="rf" title="새로고침" aria-label="새로고침">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+        </button>
+      </div>
     </div>
-    <button id="rf">새로고침</button>
+
+    <h1 class="greeting">Good <span>Morning!</span></h1>
+    <p class="subtitle">오늘도 생산기술2팀의<br>성공을 응원합니다. 😊</p>
+
+    <div class="meta-pill">
+      <span id="datePill">📅 날짜 확인 중</span>
+      <span class="meta-sep">|</span>
+      <span id="weatherPill">☀️ 날씨 불러오는 중...</span>
+    </div>
+    <div class="upd-caption" id="upd">데이터를 불러오는 중입니다...</div>
   </header>
-  
-  <section class="card">
-    <h2>🌤 날씨</h2>
-    <div class="pre" id="weather">-</div>
-  </section>
-  
-  <section class="card" id="evCard" hidden>
-    <h2>📅 오늘 일정</h2>
-    <div class="pre" id="events"></div>
-  </section>
 
-  <section class="card">
-    <h2>📈 미국 증시 & 환율</h2>
-    <div class="pre" id="market">-</div>
-  </section>
+  <main class="content">
+    <!-- 4-COLUMN MARKET KPI STRIP (Home & Market) -->
+    <section class="section" data-views="home market">
+      <div class="kpi-grid" id="kpiGrid"></div>
+    </section>
 
-  <section class="card">
-    <h2>🔥 실시간 핫딜</h2>
-    <div class="pre" id="hotdeals" hidden>-</div>
-    <ul id="hotdealsList"></ul>
-  </section>
+    <!-- FULL MARKET DETAILS (Market tab only) -->
+    <section class="section" data-views="market" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar"></span>미국 마감 증시 &amp; 환율 상세</h2>
+        </div>
+        <div class="pre" id="marketFull">-</div>
+      </div>
+    </section>
 
-  <section class="card">
-    <h2>🔍 일별 인기 검색어</h2>
-    <div class="pre" id="trends">-</div>
-  </section>
-  
-  <section class="card">
-    <h2>📰 뉴스 요약</h2>
-    <div class="pre" id="summary">-</div>
-  </section>
-  
-  <section class="card">
-    <h2>기사 목록</h2>
-    <div class="tabs" id="tabs"></div>
-    <ul id="list"></ul>
-  </section>
-</main>
+    <!-- CARD 1: 오늘의 핵심 뉴스 (Home only) -->
+    <section class="section" data-views="home">
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar"></span>오늘의 핵심 뉴스</h2>
+          <button class="more-btn" data-go="news">더보기 &gt;</button>
+        </div>
+        <div class="feat-grid">
+          <img class="feat-thumb" id="featThumb" src="hero-car.jpg" alt="핵심 뉴스 썸네일" loading="lazy" referrerpolicy="no-referrer">
+          <ul class="top-news-list" id="topNewsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARD 2: 생산기술 & 부품업계 트렌드 + 인기 검색어 (Home & Market) -->
+    <section class="section" data-views="home market">
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar purple"></span>생산기술 &amp; AI·부품 트렌드</h2>
+          <button class="more-btn" data-go="news">더보기 &gt;</button>
+        </div>
+        <div class="trend-grid">
+          <img class="trend-thumb" id="trendThumb" src="factory-thumb.jpg" alt="생산기술 트렌드" loading="lazy" referrerpolicy="no-referrer">
+          <ul class="check-list" id="trendNewsList"></ul>
+        </div>
+        <div class="trend-chips" id="trendChips"></div>
+      </div>
+    </section>
+
+    <!-- CARD 3: 팀장 인사이트 / 뉴스 요약 (Home only) -->
+    <section class="section" data-views="home">
+      <div class="insight-card">
+        <div class="insight-head">💡 오늘의 브리핑 인사이트</div>
+        <div class="insight-body">
+          <div class="insight-text" id="summary">-</div>
+          <svg class="insight-chart" viewBox="0 0 80 70" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8"/>
+                <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.35"/>
+              </linearGradient>
+            </defs>
+            <rect x="8" y="46" width="10" height="20" rx="3" fill="url(#barGrad)"/>
+            <rect x="24" y="38" width="10" height="28" rx="3" fill="url(#barGrad)"/>
+            <rect x="40" y="28" width="10" height="38" rx="3" fill="url(#barGrad)"/>
+            <rect x="56" y="18" width="10" height="48" rx="3" fill="url(#barGrad)"/>
+            <path d="M8 40 L28 31 L46 22 L68 8" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M60 7 L69 7 L68 16" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARD 4: 오늘의 일정 & ACTION (Home & Schedule) -->
+    <section class="section" data-views="home schedule">
+      <div class="split-grid">
+        <div class="mini-card">
+          <div class="mini-head">📅 오늘의 일정</div>
+          <div class="sched-text" id="events">-</div>
+        </div>
+        <div class="mini-card">
+          <div class="mini-head">✅ 오늘의 ACTION</div>
+          <ul class="action-list" id="actionList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL WEATHER CARD (Schedule tab) -->
+    <section class="section" data-views="schedule" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar teal"></span>상세 날씨 정보</h2>
+        </div>
+        <div class="pre" id="weatherFull">-</div>
+      </div>
+    </section>
+
+    <!-- CARD 5: 실시간 핫딜 (Home & Deals) -->
+    <section class="section" data-views="home deals">
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar orange"></span>실시간 핫딜</h2>
+          <button class="more-btn" data-go="deals">전체보기 &gt;</button>
+        </div>
+        <div class="pre" id="hotdeals" hidden>-</div>
+        <ul class="deal-list" id="hotdealsList"></ul>
+      </div>
+    </section>
+
+    <!-- FULL TABBED NEWS LIST (News tab) -->
+    <section class="section" data-views="news" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title"><span class="bar"></span>카테고리별 전체 뉴스</h2>
+        </div>
+        <div class="tabs" id="tabs"></div>
+        <ul class="full-news-list" id="list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- FIXED BOTTOM MOBILE NAVIGATION -->
+  <nav class="bottom-nav" aria-label="하단 메뉴">
+    <button class="nav-btn on" data-view="home"><span class="nav-ico">🏠</span>홈</button>
+    <button class="nav-btn" data-view="market"><span class="nav-ico">📊</span>증시</button>
+    <button class="nav-btn" data-view="news"><span class="nav-ico">📰</span>뉴스</button>
+    <button class="nav-btn" data-view="deals"><span class="nav-ico">🔥</span>핫딜</button>
+    <button class="nav-btn" data-view="schedule"><span class="nav-ico">✅</span>일정</button>
+  </nav>
+</div>
+
 <script>
 const $ = id => document.getElementById(id);
-let news = {}, cur = null;
+let news = {}, cur = null, activeView = "home";
+
+const DEFAULT_ACTIONS = [
+  "글로벌 자동차 시장 동향 점검",
+  "주요 부품사 동향 모니터링",
+  "생산기술 대응방안 검토"
+];
+
+function setView(view) {
+  activeView = view;
+  document.querySelectorAll(".section[data-views]").forEach(sec => {
+    const allowed = sec.dataset.views.split(" ");
+    sec.hidden = !allowed.includes(view);
+  });
+  document.querySelectorAll(".nav-btn").forEach(b => {
+    b.classList.toggle("on", b.dataset.view === view);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll(".nav-btn").forEach(b => {
+  b.addEventListener("click", () => setView(b.dataset.view));
+});
+document.querySelectorAll(".more-btn[data-go]").forEach(b => {
+  b.addEventListener("click", () => setView(b.dataset.go));
+});
+
+function renderActions() {
+  const key = "nexmo_actions_" + new Date().toISOString().slice(0, 10);
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(key) || "{}"); } catch {}
+  const ul = $("actionList");
+  ul.textContent = "";
+  DEFAULT_ACTIONS.forEach((label, idx) => {
+    const li = document.createElement("li");
+    li.className = "action-item" + (state[idx] ? " done" : "");
+    const cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.checked = !!state[idx];
+    const sp = document.createElement("span");
+    sp.textContent = label;
+    cb.addEventListener("change", () => {
+      state[idx] = cb.checked;
+      li.classList.toggle("done", cb.checked);
+      try { localStorage.setItem(key, JSON.stringify(state)); } catch {}
+    });
+    li.append(cb, sp);
+    ul.append(li);
+  });
+}
+
+function makeWaveSvg(color, path) {
+  return `<svg class="kpi-wave" viewBox="0 0 100 26" preserveAspectRatio="none" aria-hidden="true">
+    <path d="${path}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round"/>
+  </svg>`;
+}
+
+function renderKpiCards(marketText) {
+  const lines = (marketText || "").split("\n").map(s => s.trim()).filter(Boolean);
+  const parsed = {};
+  for (const line of lines) {
+    const m = line.match(/^[•\-]?\s*([^:]+):\s*(.+)$/);
+    if (m) parsed[m[1].trim()] = m[2].trim();
+  }
+  const cleanVal = (raw) => {
+    if (!raw) return "-";
+    return raw.split("(")[0].trim();
+  };
+  const cards = [
+    { icon: "📈", label: "S&P500 · VOO", val: cleanVal(parsed["VOO"]), color: "#38bdf8", wave: "M2 20 Q22 14 40 16 T75 10 T98 5" },
+    { icon: "💻", label: "나스닥 · QQQ", val: cleanVal(parsed["QQQ"]), color: "#818cf8", wave: "M2 18 Q25 22 45 12 T78 14 T98 6" },
+    { icon: "⚡", label: "반도체 · SOXL", val: cleanVal(parsed["SOXL"]), color: "#2dd4bf", wave: "M2 22 Q20 10 42 15 T74 8 T98 4" },
+    { icon: "💱", label: "환율 USD/KRW", val: cleanVal(parsed["환율"]), color: "#fbbf24", wave: "M2 15 Q28 19 52 12 T80 14 T98 8" }
+  ];
+  const grid = $("kpiGrid");
+  grid.textContent = "";
+  for (const c of cards) {
+    const el = document.createElement("div");
+    el.className = "kpi-card";
+    el.innerHTML = `
+      <div>
+        <div class="kpi-icon">${c.icon}</div>
+        <div class="kpi-label">${c.label}</div>
+        <div class="kpi-val">${c.val}</div>
+      </div>
+      ${makeWaveSvg(c.color, c.wave)}
+    `;
+    el.addEventListener("click", () => setView("market"));
+    grid.append(el);
+  }
+}
+
+function renderFeaturedNews(newsObj) {
+  const priorityCats = ["남양넥스모", "현대차", "기아", "AI·빅테크", "자동차 부품"];
+  const picked = [];
+  for (const cat of priorityCats) {
+    const arr = newsObj[cat] || [];
+    if (arr.length && picked.length < 3) {
+      picked.push({ ...arr[0], cat });
+    }
+  }
+  if (picked.length < 3) {
+    for (const [cat, arr] of Object.entries(newsObj)) {
+      for (const it of (arr || [])) {
+        if (picked.length >= 3) break;
+        if (!picked.some(p => p.title === it.title)) picked.push({ ...it, cat });
+      }
+    }
+  }
+
+  const firstWithImg = picked.find(p => p.image && /^https?:\/\//.test(p.image));
+  const thumb = $("featThumb");
+  thumb.src = firstWithImg ? firstWithImg.image : "hero-car.jpg";
+  thumb.onerror = () => { thumb.src = "hero-car.jpg"; };
+
+  const ul = $("topNewsList");
+  ul.textContent = "";
+  if (!picked.length) {
+    ul.innerHTML = '<li class="top-news-item"><span class="news-src">최근 24시간 핵심 뉴스가 없습니다.</span></li>';
+    return;
+  }
+  picked.forEach((it, i) => {
+    const li = document.createElement("li");
+    li.className = "top-news-item";
+    const num = document.createElement("span");
+    num.className = "num-badge";
+    num.textContent = String(i + 1);
+    const a = document.createElement("a");
+    a.className = "top-news-link";
+    a.textContent = it.title;
+    if (/^https?:\/\//.test(it.link || "")) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
+    const pill = document.createElement("span");
+    pill.className = "cat-pill";
+    pill.textContent = it.cat.replace("자동차 부품", "부품사");
+    li.append(num, a, pill);
+    ul.append(li);
+  });
+}
+
+function renderTrendCard(newsObj, trendsText) {
+  const pool = [...(newsObj["자동차 부품"] || []), ...(newsObj["AI·빅테크"] || [])];
+  const imgItem = pool.find(it => it.image && /^https?:\/\//.test(it.image));
+  const tImg = $("trendThumb");
+  tImg.src = imgItem ? imgItem.image : "factory-thumb.jpg";
+  tImg.onerror = () => { tImg.src = "factory-thumb.jpg"; };
+
+  const ul = $("trendNewsList");
+  ul.textContent = "";
+  const top3 = pool.slice(0, 3);
+  if (!top3.length) {
+    ul.innerHTML = '<li><span class="check-dot">✓</span><span>최신 부품·AI 트렌드 수집 대기 중</span></li>';
+  } else {
+    for (const it of top3) {
+      const li = document.createElement("li");
+      const dot = document.createElement("span");
+      dot.className = "check-dot"; dot.textContent = "✓";
+      const a = document.createElement("a");
+      a.textContent = it.title;
+      if (/^https?:\/\//.test(it.link || "")) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
+      li.append(dot, a);
+      ul.append(li);
+    }
+  }
+
+  const chips = $("trendChips");
+  chips.textContent = "";
+  const lines = (trendsText || "").split("\n").map(s => s.trim()).filter(Boolean);
+  for (const line of lines) {
+    const sp = document.createElement("span");
+    sp.className = "chip";
+    sp.textContent = "🔥 " + line;
+    chips.append(sp);
+  }
+}
+
+function renderHotDeals(d) {
+  const dl = $("hotdealsList"), dp = $("hotdeals");
+  dl.textContent = "";
+  if (Array.isArray(d.hotdeals_list) && d.hotdeals_list.length) {
+    dp.hidden = true;
+    for (const it of d.hotdeals_list) {
+      const li = document.createElement("li");
+      li.className = "deal-item";
+      const badge = document.createElement("span");
+      badge.className = "deal-badge"; badge.textContent = "HOT";
+      const a = document.createElement("a");
+      a.className = "deal-link"; a.textContent = it.title;
+      if (/^https?:\/\//.test(it.link || "")) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
+      li.append(badge, a);
+      dl.append(li);
+    }
+  } else {
+    dp.hidden = false;
+    dp.textContent = d.hotdeals || "실시간 핫딜 데이터가 없습니다.";
+  }
+}
 
 function renderList() {
   const ul = $("list"); ul.textContent = "";
   const items = news[cur] || [];
-  if (!items.length) { 
-    const li = document.createElement("li"); 
-    li.className = "sub"; li.style.padding = "20px 0"; li.style.textAlign = "center"; 
-    li.textContent = "최근 24시간 기사가 없습니다."; 
-    ul.append(li); 
-    return; 
+  if (!items.length) {
+    const li = document.createElement("li");
+    li.className = "news-src"; li.style.padding = "20px 0"; li.style.textAlign = "center";
+    li.textContent = "최근 24시간 기사가 없습니다.";
+    ul.append(li);
+    return;
   }
   for (const it of items) {
     const li = document.createElement("li");
-    li.className = "news-item";
+    li.className = "news-row";
     const body = document.createElement("div");
     body.className = "news-body";
     const a = document.createElement("a");
+    a.className = "news-a";
     a.textContent = it.title;
-    if (/^https?:\/\//.test(it.link)) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
+    if (/^https?:\/\//.test(it.link || "")) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
     body.append(a);
-    if (it.source) { const s = document.createElement("span"); s.className = "sub"; s.textContent = it.source; body.append(s); }
+    if (it.source) {
+      const s = document.createElement("span");
+      s.className = "news-src"; s.textContent = it.source;
+      body.append(s);
+    }
     li.append(body);
     if (it.image && /^https?:\/\//.test(it.image)) {
       const img = document.createElement("img");
@@ -176,6 +858,7 @@ function renderList() {
     ul.append(li);
   }
 }
+
 function renderTabs() {
   const t = $("tabs"); t.textContent = "";
   for (const k of Object.keys(news)) {
@@ -186,48 +869,53 @@ function renderTabs() {
     t.append(b);
   }
 }
+
 async function load() {
-  $("upd").textContent = "데이터를 불러오는 중입니다...";
+  const rf = $("rf");
+  rf.classList.add("spin");
+  $("upd").textContent = "최신 브리핑 불러오는 중...";
   try {
     const r = await fetch("data.json", { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
+
     const dt = new Date(d.updated);
+    const days = ["일", "월", "화", "수", "목", "금", "토"];
+    const yyyy = dt.getFullYear();
+    const mm = String(dt.getMonth() + 1).padStart(2, "0");
+    const dd = String(dt.getDate()).padStart(2, "0");
+    $("datePill").textContent = `📅 ${yyyy}.${mm}.${dd} (${days[dt.getDay()]})`;
     $("upd").textContent = "업데이트 " + dt.toLocaleString("ko-KR", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
-    
-    $("weather").textContent = d.weather || "-";
-    $("market").textContent = d.market || "데이터 없음";
-    const hdEl = $("hotdeals"), hdList = $("hotdealsList");
-    hdList.textContent = "";
-    if (Array.isArray(d.hotdeals_list) && d.hotdeals_list.length) {
-      hdEl.hidden = true;
-      for (const it of d.hotdeals_list) {
-        const li = document.createElement("li"), a = document.createElement("a");
-        a.textContent = it.title || "";
-        if (/^https?:\/\//.test(it.link)) { a.href = it.link; a.target = "_blank"; a.rel = "noopener"; }
-        li.append(a);
-        hdList.append(li);
-      }
-    } else {
-      hdEl.hidden = false;
-      hdEl.textContent = d.hotdeals || "데이터 없음";
-    }
-    $("trends").textContent = d.trends || "데이터 없음";
-    $("summary").textContent = d.summary || "-";
-    
-    $("evCard").hidden = !d.events; 
-    if (d.events) $("events").textContent = d.events;
-    
+
+    const wLines = (d.weather || "").split("\n").map(s => s.trim()).filter(Boolean);
+    $("weatherPill").textContent = wLines[0] ? `☀️ ${wLines[0]}` : "☀️ 날씨 정보 없음";
+    $("weatherFull").textContent = d.weather || "-";
+
+    renderKpiCards(d.market || "");
+    $("marketFull").textContent = d.market || "데이터 없음";
+
+    $("summary").textContent = d.summary || "오늘의 뉴스 요약이 없습니다.";
+    $("events").textContent = d.events ? d.events : (wLines.slice(1).join("\n") || "등록된 일정 없음");
+
+    renderHotDeals(d);
     news = d.news || {};
     if (!(cur in news)) cur = Object.keys(news)[0];
-    renderTabs(); renderList();
+    renderFeaturedNews(news);
+    renderTrendCard(news, d.trends || "");
+    renderTabs();
+    renderList();
   } catch (e) {
-    $("upd").textContent = "데이터가 없습니다. GitHub Actions를 실행해 주세요.";
+    $("upd").textContent = "데이터를 불러오지 못했습니다. 새로고침을 눌러주세요.";
+  } finally {
+    rf.classList.remove("spin");
   }
 }
+
 $("rf").onclick = load;
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+renderActions();
+setView("home");
 load();
 </script>
 </body>
