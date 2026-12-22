@@ -1,4 +1,5 @@
-"""매일 아침 브리핑: 날씨 + 일정 + 한미 증시/환율(1개월 차트) + 구글트렌드 + 핵심/생산기술 뉴스 + 핵심기사 본문 요약 -> 텔레그램 및 웹 연동"""
+"""매일 아침 브리핑: 날씨 + 일정 + 한미 증시/환율(4대 지표 1개월 차트) + 구글트렌드 + 핵심/생산기술 뉴스 + 핵심기사 본문 요약 -> 텔레그램 및 웹 연동"""
+import html
 import json
 import os
 import re
@@ -10,7 +11,7 @@ from zoneinfo import ZoneInfo
 import feedparser
 import requests
 import yfinance as yf
-from urllib.parse import quote
+from urllib.parse import quote, urlparse, parse_qs
 
 KST = ZoneInfo("Asia/Seoul")
 NOW = datetime.now(KST)
@@ -19,7 +20,8 @@ HTTP_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    )
+    ),
+    "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
 }
 
 # ---------- 설정 ----------
@@ -27,7 +29,6 @@ LAT = float(os.getenv("LAT", "37.32"))    # 기본값: 안산
 LON = float(os.getenv("LON", "126.83"))
 PLACE = os.getenv("PLACE", "안산")
 
-# 뉴스 카테고리 명확 분리
 # [그룹 A: 오늘의 핵심 뉴스] 남양넥스모, 자동차, 자동차 부품사
 # [그룹 B: 생산기술 & AI·부품 트렌드] 자동차 생산기술, AI·제조 트렌드
 NEWS_QUERIES = {
@@ -96,10 +97,9 @@ def get_events() -> str:
 
 
 def get_market_data() -> tuple[str, list]:
-    """한국(코스피·코스닥) + 미국(나스닥·S&P500) + 원/달러 환율 및 1개월 차트 시계열"""
+    """4대 핵심 지표: 코스피 · 나스닥 · S&P 500 · 원/달러 환율 (1개월 시계열 포함)"""
     specs = [
         ("KOSPI", "코스피", "^KS11", "pt", "KR"),
-        ("KOSDAQ", "코스닥", "^KQ11", "pt", "KR"),
         ("NASDAQ", "나스닥", "^IXIC", "pt", "US"),
         ("SP500", "S&P 500", "^GSPC", "pt", "US"),
         ("USDKRW", "원/달러 환율", "USDKRW=X", "원", "FX"),
@@ -125,10 +125,7 @@ def get_market_data() -> tuple[str, list]:
 
             arrow = "▲" if diff > 0 else ("▼" if diff < 0 else "–")
             sign = "+" if diff > 0 else ""
-            if unit == "원":
-                val_str = f"{latest:,.1f}원"
-            else:
-                val_str = f"{latest:,.2f}"
+            val_str = f"{latest:,.1f}원" if unit == "원" else f"{latest:,.2f}"
             lines.append(f"• {label}: {val_str} ({arrow} {sign}{pct:.2f}%)")
 
             series.append({
@@ -162,10 +159,7 @@ def get_google_trends() -> str:
             traffic = entry.get("ht_approx_traffic", "").strip()
             if not title:
                 continue
-            if traffic:
-                lines.append(f"{idx}. {title} ({traffic})")
-            else:
-                lines.append(f"{idx}. {title}")
+            lines.append(f"{idx}. {title} ({traffic})" if traffic else f"{idx}. {title}")
     except Exception:
         pass
     return "\n".join(lines) if lines else "트렌드를 가져오지 못했어요."
@@ -198,25 +192,9 @@ def extract_article_image(entry, clean_title: str) -> str:
         summary_html = entry.get("summary", "") or ""
         m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', summary_html, re.IGNORECASE)
         if m and not _is_generic_google_img(m.group(1)):
-            return m.group(1).replace("&amp;", "&")
+            return html.unescape(m.group(1))
     except Exception:
         pass
-
-    link = (entry.get("link") or "").strip()
-    if link.startswith("http"):
-        try:
-            resp = requests.get(link, headers=HTTP_HEADERS, timeout=4, allow_redirects=True)
-            if resp.ok and resp.text:
-                head = resp.text[:40000]
-                for pat in (
-                    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']',
-                    r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
-                ):
-                    m = re.search(pat, head, re.IGNORECASE)
-                    if m and not _is_generic_google_img(m.group(1)):
-                        return m.group(1).replace("&amp;", "&")
-        except Exception:
-            pass
 
     if clean_title:
         try:
@@ -229,7 +207,7 @@ def extract_article_image(entry, clean_title: str) -> str:
             if resp.ok and resp.text:
                 m = re.search(r"<News:Image[^>]*>(https?://[^<]+)</News:Image>", resp.text, re.IGNORECASE)
                 if m:
-                    return m.group(1).strip().replace("&amp;", "&")
+                    return html.unescape(m.group(1).strip())
         except Exception:
             pass
 
@@ -246,14 +224,14 @@ def get_news() -> dict:
         items = []
         try:
             for e in feedparser.parse(url).entries:
-                title = e.get("title", "").strip()
+                title = html.unescape(e.get("title", "").strip())
                 key = title.rsplit(" - ", 1)[0]
                 if not title or key in seen:
                     continue
                 seen.add(key)
                 item = {
                     "title": title,
-                    "summary": re.sub(r"<[^>]+>", " ", e.get("summary", "") or "").strip(),
+                    "summary": "",
                     "link": e.get("link", ""),
                     "image": "",
                 }
@@ -276,35 +254,74 @@ def get_news() -> dict:
     return news
 
 
-def _fetch_article_body_text(url: str) -> str:
-    """핵심 기사 1건의 본문 텍스트 추출 (og:description + <p> 본문 조합)"""
-    if not url or not url.startswith("http"):
+def _resolve_via_bing_rss(clean_title: str) -> tuple[str, str]:
+    """Google News 래핑 URL을 우회해 Bing News RSS에서 실제 언론사 원문 URL과 본문 스니펫 추출"""
+    if not clean_title:
+        return "", ""
+    try:
+        bing_url = (
+            "https://www.bing.com/news/search?q="
+            + quote(clean_title[:60])
+            + "&format=rss&mkt=ko-KR"
+        )
+        resp = requests.get(bing_url, headers=HTTP_HEADERS, timeout=5)
+        if not resp.ok:
+            return "", ""
+        feed = feedparser.parse(resp.content)
+        for entry in feed.entries[:3]:
+            raw_link = (entry.get("link") or "").strip()
+            real_url = ""
+            if "bing.com/news/apiclick" in raw_link:
+                qs = parse_qs(urlparse(raw_link).query)
+                real_url = (qs.get("url") or [""])[0]
+            elif raw_link.startswith("http"):
+                real_url = raw_link
+            snippet = html.unescape(re.sub(r"<[^>]+>", " ", entry.get("summary", "") or ""))
+            snippet = re.sub(r"\s+", " ", snippet).strip()
+            if real_url or snippet:
+                return real_url, snippet
+    except Exception:
+        pass
+    return "", ""
+
+
+def _fetch_real_article_body(url: str) -> str:
+    """실제 언론사 URL에서 본문 문단(<p> + og:description) 추출"""
+    if not url or not url.startswith("http") or "news.google.com" in url:
         return ""
     try:
         resp = requests.get(url, headers=HTTP_HEADERS, timeout=6, allow_redirects=True)
-        if not resp.ok or not resp.text:
+        if not resp.ok or not resp.content:
             return ""
+        if not resp.encoding or resp.encoding.lower() in ("iso-8859-1", "latin-1"):
+            resp.encoding = resp.apparent_encoding or "utf-8"
         html_text = resp.text
-        chunks = []
 
+        chunks = []
         for pat in (
-            r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']{20,})["\']',
-            r'<meta[^>]+content=["\']([^"\']{20,})["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']',
+            r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']{25,})["\']',
+            r'<meta[^>]+content=["\']([^"\']{25,})["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']',
         ):
-            m = re.search(pat, html_text[:30000], re.IGNORECASE)
+            m = re.search(pat, html_text[:35000], re.IGNORECASE)
             if m:
-                desc = re.sub(r"\s+", " ", m.group(1)).strip()
+                desc = html.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
                 if desc and "Google 뉴스" not in desc:
                     chunks.append(desc)
                     break
 
-        cleaned = re.sub(r"<(script|style|noscript|header|footer|nav|aside)[^>]*>.*?</\1>", " ", html_text, flags=re.IGNORECASE | re.DOTALL)
+        cleaned = re.sub(
+            r"<(script|style|noscript|header|footer|nav|aside|figure|figcaption)[^>]*>.*?</\1>",
+            " ", html_text, flags=re.IGNORECASE | re.DOTALL
+        )
         for p in re.findall(r"<p[^>]*>(.*?)</p>", cleaned, flags=re.IGNORECASE | re.DOTALL):
-            txt = re.sub(r"<[^>]+>", " ", p)
+            txt = html.unescape(re.sub(r"<[^>]+>", " ", p))
             txt = re.sub(r"\s+", " ", txt).strip()
-            if len(txt) >= 35 and not any(bad in txt for bad in ("무단전재", "재배포 금지", "저작권자", "구독", "로그인")):
-                chunks.append(txt)
-            if sum(len(c) for c in chunks) > 1500:
+            if len(txt) < 35 or len(txt) > 500:
+                continue
+            if any(bad in txt for bad in ("무단전재", "재배포 금지", "저작권자", "기자 =", "구독", "로그인", "Copyright", "이메일")):
+                continue
+            chunks.append(txt)
+            if sum(len(c) for c in chunks) > 1800:
                 break
 
         return "\n".join(chunks)
@@ -312,17 +329,25 @@ def _fetch_article_body_text(url: str) -> str:
         return ""
 
 
-def _split_clean_sentences(text: str, max_count: int = 3) -> list[str]:
+def _split_clean_sentences(text: str, clean_title: str = "", max_count: int = 3) -> list[str]:
     if not text:
         return []
+    text = html.unescape(text)
+    text = re.sub(r"\u00a0", " ", text)
     raw_sents = re.split(r"(?<=[.다요!?])\s+|\n+", text)
     picked = []
     seen = set()
+    title_norm = re.sub(r"\s+", "", clean_title)[:20]
+
     for s in raw_sents:
+        s = re.sub(r"^\[[^\]]{1,25}\]\s*", "", s)
         s = re.sub(r"\s+", " ", s).strip(" •-·")
-        if len(s) < 22 or len(s) > 180:
+        if len(s) < 25 or len(s) > 190:
             continue
-        if s in seen or "Google 뉴스" in s:
+        s_norm = re.sub(r"\s+", "", s)
+        if title_norm and s_norm.startswith(title_norm) and len(s) < len(clean_title) + 18:
+            continue
+        if s in seen or "Google 뉴스" in s or "&nbsp" in s:
             continue
         seen.add(s)
         picked.append(s)
@@ -332,18 +357,14 @@ def _split_clean_sentences(text: str, max_count: int = 3) -> list[str]:
 
 
 def build_featured_insight(news: dict) -> tuple[dict, str]:
-    """핵심 뉴스 중 가장 중요한 1건의 본문을 요약해 인사이트 카드 데이터 생성 (중복 제거)"""
+    """핵심 뉴스 후보 중 실제 본문을 확보할 수 있는 최우선 1건의 본문을 요약"""
     pick_order = ["남양넥스모", "자동차 부품사", "자동차 생산기술", "자동차", "AI·제조 트렌드"]
-    chosen = None
-    chosen_cat = ""
+    candidates = []
     for cat in pick_order:
-        items = news.get(cat) or []
-        if items:
-            chosen = items[0]
-            chosen_cat = cat
-            break
+        for it in (news.get(cat) or [])[:2]:
+            candidates.append((cat, it))
 
-    if not chosen:
+    if not candidates:
         empty_insight = {
             "category": "",
             "title": "오늘의 핵심 기사 없음",
@@ -354,16 +375,33 @@ def build_featured_insight(news: dict) -> tuple[dict, str]:
         }
         return empty_insight, "오늘의 핵심 기사가 없습니다."
 
-    raw_title = chosen["title"]
-    clean_title, _, source = raw_title.rpartition(" - ")
-    if not clean_title:
-        clean_title, source = raw_title, ""
+    best_result = None
+    for cat, item in candidates[:6]:
+        raw_title = item["title"]
+        clean_title, _, source = raw_title.rpartition(" - ")
+        if not clean_title:
+            clean_title, source = raw_title, ""
 
-    body_text = _fetch_article_body_text(chosen.get("link", ""))
-    fallback_text = chosen.get("summary", "")
-    source_text = body_text if len(body_text) >= 60 else fallback_text
+        real_url, bing_snippet = _resolve_via_bing_rss(clean_title)
+        body_text = _fetch_real_article_body(real_url)
+        combined_text = "\n".join(t for t in (body_text, bing_snippet) if t).strip()
+        bullets = _split_clean_sentences(combined_text, clean_title=clean_title, max_count=3)
 
-    bullets = []
+        if len(bullets) >= 2:
+            best_result = (cat, item, clean_title, source, real_url or item.get("link", ""), combined_text, bullets)
+            break
+        if best_result is None and bullets:
+            best_result = (cat, item, clean_title, source, real_url or item.get("link", ""), combined_text, bullets)
+
+    if best_result is None:
+        cat, item = candidates[0]
+        clean_title, _, source = item["title"].rpartition(" - ")
+        if not clean_title:
+            clean_title, source = item["title"], ""
+        best_result = (cat, item, clean_title, source, item.get("link", ""), "", [])
+
+    chosen_cat, chosen, clean_title, source, final_link, source_text, bullets = best_result
+
     if os.getenv("ANTHROPIC_API_KEY") and source_text:
         try:
             import anthropic
@@ -378,29 +416,28 @@ def build_featured_insight(news: dict) -> tuple[dict, str]:
                         f"핵심 내용 3줄을 한국어로 간결하게 요약해 주세요.\n"
                         f"- 각 줄은 '• '로 시작하는 순수 텍스트 (마크다운 **, # 금지)\n"
                         f"- 본문에 없는 사실은 절대 추측하지 말 것\n\n"
-                        f"제목: {clean_title}\n본문:\n{source_text[:2000]}"
+                        f"제목: {clean_title}\n본문:\n{source_text[:2200]}"
                     ),
                 }],
             )
             lines = [ln.strip().lstrip("•-· ").strip() for ln in msg.content[0].text.strip().splitlines() if ln.strip()]
-            bullets = [ln for ln in lines if len(ln) >= 10][:3]
+            ai_bullets = [ln for ln in lines if len(ln) >= 12][:3]
+            if ai_bullets:
+                bullets = ai_bullets
         except Exception as e:
             print(f"AI 핵심 기사 요약 오류: {e}")
 
     if not bullets:
-        bullets = _split_clean_sentences(source_text, max_count=3)
-
-    if not bullets:
         bullets = [
-            f"[{chosen_cat}] 분야의 오늘 가장 주목할 헤드라인입니다.",
-            "원문 링크를 통해 상세 수치와 업계 동향을 확인해 보세요.",
+            f"[{chosen_cat}] 분야의 오늘 가장 주목할 핵심 기사입니다.",
+            "원문 링크를 눌러 전체 본문과 상세 수치를 확인해 보세요.",
         ]
 
     insight = {
         "category": chosen_cat,
         "title": clean_title,
         "source": source,
-        "link": chosen.get("link", ""),
+        "link": final_link,
         "image": chosen.get("image", ""),
         "bullets": bullets,
     }
