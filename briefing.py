@@ -1,4 +1,4 @@
-"""매일 아침 브리핑: 날씨 + 일정 + 미국증시/환율 + 구글트렌드 + 뉴스 요약 -> 텔레그램 및 웹 연동"""
+"""매일 아침 브리핑: 날씨 + 일정 + 한미 증시/환율(1개월 차트) + 구글트렌드 + 핵심/생산기술 뉴스 + 핵심기사 본문 요약 -> 텔레그램 및 웹 연동"""
 import json
 import os
 import re
@@ -15,22 +15,29 @@ from urllib.parse import quote
 KST = ZoneInfo("Asia/Seoul")
 NOW = datetime.now(KST)
 
-HTTP_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
+HTTP_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    )
+}
 
 # ---------- 설정 ----------
 LAT = float(os.getenv("LAT", "37.32"))    # 기본값: 안산
 LON = float(os.getenv("LON", "126.83"))
 PLACE = os.getenv("PLACE", "안산")
 
-# 키워드별 구글 뉴스 검색 (이름: (검색어, 최대 기사 수))
+# 뉴스 카테고리 명확 분리
+# [그룹 A: 오늘의 핵심 뉴스] 남양넥스모, 자동차, 자동차 부품사
+# [그룹 B: 생산기술 & AI·부품 트렌드] 자동차 생산기술, AI·제조 트렌드
 NEWS_QUERIES = {
-    "남양넥스모": ("남양넥스모", 8),
-    "자동차 부품": ("자동차 부품 OR 자동차부품 OR 부품사", 6),
-    "현대차": ("현대차 OR 현대자동차", 6),
-    "기아": ("기아 자동차 OR 기아차", 6),
-    "AI·빅테크": ('"생성형 AI" OR 오픈AI OR 제미나이 OR 엔비디아 OR 휴머노이드 OR 피지컬AI', 6),
+    "남양넥스모": ("남양넥스모", 6),
+    "자동차": ("현대차 OR 기아 OR 완성차 OR 전기차", 6),
+    "자동차 부품사": ("자동차 부품 OR 자동차부품 OR 부품사 OR 현대모비스 OR 한온시스템 OR HL만도", 6),
+    "자동차 생산기술": ('("자동차 부품" OR "완성차" OR "전기차" OR "현대차" OR "기아") (생산기술 OR 스마트팩토리 OR 공정자동화 OR 용접 OR 프레스 OR 금형 OR 주조 OR 로봇)', 6),
+    "AI·제조 트렌드": ('("피지컬 AI" OR "제조 AI" OR "휴머노이드" OR "스마트공장" OR "산업용 로봇") (자동차 OR 공장 OR 제조 OR 부품)', 6),
 }
-NEWS_WINDOW = "when:1d"
+NEWS_WINDOW = "when:2d"
 
 WMO = {0: "맑음", 1: "대체로 맑음", 2: "구름 조금", 3: "흐림", 45: "안개", 48: "안개",
        51: "약한 이슬비", 53: "이슬비", 55: "강한 이슬비", 61: "약한 비", 63: "비",
@@ -54,7 +61,7 @@ def get_weather() -> str:
         d = r.json()
         cur, day = d["current"], d["daily"]
         desc = WMO.get(day["weather_code"][0], "정보 없음")
-        
+
         return (f"{PLACE} 현재 {cur['temperature_2m']:.1f}°C · 오늘 {desc}\n"
                 f"최저 {day['temperature_2m_min'][0]:.0f}° / 최고 {day['temperature_2m_max'][0]:.0f}°\n"
                 f"강수확률 {day['precipitation_probability_max'][0]}%")
@@ -88,35 +95,60 @@ def get_events() -> str:
         return f"일정을 가져오지 못했어요 ({e})"
 
 
-def get_market_data() -> str:
-    """미국 마감 증시 및 환율 (원화 환산 포함)"""
-    tickers = {"VOO": "VOO", "QQQ": "QQQ", "TQQQ": "TQQQ", "SOXL": "SOXL", "SCHD": "SCHD"}
+def get_market_data() -> tuple[str, list]:
+    """한국(코스피·코스닥) + 미국(나스닥·S&P500) + 원/달러 환율 및 1개월 차트 시계열"""
+    specs = [
+        ("KOSPI", "코스피", "^KS11", "pt", "KR"),
+        ("KOSDAQ", "코스닥", "^KQ11", "pt", "KR"),
+        ("NASDAQ", "나스닥", "^IXIC", "pt", "US"),
+        ("SP500", "S&P 500", "^GSPC", "pt", "US"),
+        ("USDKRW", "원/달러 환율", "USDKRW=X", "원", "FX"),
+    ]
     lines = []
-    exchange_rate = None
-    
-    # 1. 환율 먼저 조회
-    try:
-        krw_data = yf.Ticker("USDKRW=X").history(period="1d")
-        if not krw_data.empty:
-            exchange_rate = krw_data['Close'].iloc[-1]
-            lines.append(f"• 환율: {exchange_rate:,.1f}원")
-    except Exception:
-        pass
+    series = []
 
-    # 2. ETF 조회 및 환율 기반 원화 환산
-    for name, ticker in tickers.items():
+    for key, label, symbol, unit, group in specs:
         try:
-            data = yf.Ticker(ticker).history(period="1d")
-            if not data.empty:
-                close = data['Close'].iloc[-1]
-                if exchange_rate:
-                    krw_price = close * exchange_rate
-                    lines.append(f"• {name}: ${close:,.2f} (약 {krw_price:,.0f}원)")
-                else:
-                    lines.append(f"• {name}: ${close:,.2f}")
-        except Exception:
-            pass
-    return "\n".join(lines) if lines else "시장 데이터를 가져오지 못했어요."
+            hist = yf.Ticker(symbol).history(period="1mo")
+            if hist.empty or "Close" not in hist:
+                continue
+            closes_s = hist["Close"].dropna()
+            if closes_s.empty:
+                continue
+
+            closes = [round(float(v), 2) for v in closes_s.tolist()]
+            dates = [idx.strftime("%m/%d") for idx in closes_s.index]
+            latest = closes[-1]
+            prev = closes[-2] if len(closes) >= 2 else latest
+            diff = round(latest - prev, 2)
+            pct = round((diff / prev) * 100, 2) if prev else 0.0
+
+            arrow = "▲" if diff > 0 else ("▼" if diff < 0 else "–")
+            sign = "+" if diff > 0 else ""
+            if unit == "원":
+                val_str = f"{latest:,.1f}원"
+            else:
+                val_str = f"{latest:,.2f}"
+            lines.append(f"• {label}: {val_str} ({arrow} {sign}{pct:.2f}%)")
+
+            series.append({
+                "key": key,
+                "label": label,
+                "group": group,
+                "unit": unit,
+                "price": latest,
+                "change": diff,
+                "change_pct": pct,
+                "high_1m": max(closes),
+                "low_1m": min(closes),
+                "dates": dates,
+                "closes": closes,
+            })
+        except Exception as e:
+            print(f"시장 조회 오류 ({label}): {e}")
+
+    text = "\n".join(lines) if lines else "시장 데이터를 가져오지 못했어요."
+    return text, series
 
 
 def get_google_trends() -> str:
@@ -139,49 +171,65 @@ def get_google_trends() -> str:
     return "\n".join(lines) if lines else "트렌드를 가져오지 못했어요."
 
 
-def extract_article_image(entry, clean_title: str) -> str:
-    """기사 엔트리에서 썸네일 이미지 URL 추출 (RSS 미디어 -> 본문 img -> og/twitter 메타 -> Bing 뉴스 RSS)"""
-    for key in ("media_content", "media_thumbnail"):
-        for m in entry.get(key) or []:
-            u = (m.get("url") or "").strip() if isinstance(m, dict) else ""
-            if u.startswith(("http://", "https://")):
-                return u
-
-    summary_html = entry.get("summary", "") or ""
-    m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', summary_html, re.IGNORECASE)
-    if m:
-        return m.group(1).replace("&amp;", "&").strip()
-
-    skip_tokens = (
-        "news.google.com",
-        "googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc",
+def _is_generic_google_img(url: str) -> bool:
+    if not url:
+        return True
+    lower = url.lower()
+    return (
+        "news.google.com" in lower
+        or "gstatic.com" in lower
+        or "j6_cofbogxhri9im864nl_ligxvsqp2aupskei7z0cnnfdfgumwuy20nuuhkreqyrpy4beeibuc" in lower
     )
+
+
+def extract_article_image(entry, clean_title: str) -> str:
+    """RSS 미디어 태그 -> 기사 og:image -> Bing News RSS 썸네일 순으로 안전하게 이미지 추출"""
+    try:
+        for field in ("media_content", "media_thumbnail"):
+            media = entry.get(field) or []
+            for m in media:
+                u = (m.get("url") or "").strip()
+                if u.startswith("http") and not _is_generic_google_img(u):
+                    return u
+    except Exception:
+        pass
+
+    try:
+        summary_html = entry.get("summary", "") or ""
+        m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', summary_html, re.IGNORECASE)
+        if m and not _is_generic_google_img(m.group(1)):
+            return m.group(1).replace("&amp;", "&")
+    except Exception:
+        pass
+
     link = (entry.get("link") or "").strip()
-    if link.startswith(("http://", "https://")):
+    if link.startswith("http"):
         try:
-            r = requests.get(link, headers=HTTP_HEADERS, timeout=4, allow_redirects=True)
-            if r.ok:
-                html = r.text[:100000]
+            resp = requests.get(link, headers=HTTP_HEADERS, timeout=4, allow_redirects=True)
+            if resp.ok and resp.text:
+                head = resp.text[:40000]
                 for pat in (
                     r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']',
                     r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
                 ):
-                    mm = re.search(pat, html, re.IGNORECASE)
-                    if mm:
-                        img_url = mm.group(1).replace("&amp;", "&").strip()
-                        if not any(tok in img_url for tok in skip_tokens):
-                            return img_url
+                    m = re.search(pat, head, re.IGNORECASE)
+                    if m and not _is_generic_google_img(m.group(1)):
+                        return m.group(1).replace("&amp;", "&")
         except Exception:
             pass
 
     if clean_title:
         try:
-            bing_url = f"https://www.bing.com/news/search?q={quote(clean_title[:45])}&format=rss&mkt=ko-KR"
-            br = requests.get(bing_url, headers=HTTP_HEADERS, timeout=4)
-            if br.ok:
-                bm = re.search(r'<News:Image[^>]*>(https?://[^<]+)</News:Image>', br.text, re.IGNORECASE)
-                if bm:
-                    return bm.group(1).replace("&amp;", "&").strip()
+            bing_url = (
+                "https://www.bing.com/news/search?q="
+                + quote(clean_title[:45])
+                + "&format=rss&mkt=ko-KR"
+            )
+            resp = requests.get(bing_url, headers=HTTP_HEADERS, timeout=4)
+            if resp.ok and resp.text:
+                m = re.search(r"<News:Image[^>]*>(https?://[^<]+)</News:Image>", resp.text, re.IGNORECASE)
+                if m:
+                    return m.group(1).strip().replace("&amp;", "&")
         except Exception:
             pass
 
@@ -189,7 +237,8 @@ def extract_article_image(entry, clean_title: str) -> str:
 
 
 def get_news() -> dict:
-    news, seen, targets = {}, set(), []
+    news, seen = {}, set()
+    pending = []
     for name, (query, limit) in NEWS_QUERIES.items():
         url = ("https://news.google.com/rss/search?q="
                + quote(f"{query} {NEWS_WINDOW}")
@@ -202,61 +251,161 @@ def get_news() -> dict:
                 if not title or key in seen:
                     continue
                 seen.add(key)
-                it = {"title": title, "summary": "", "link": e.get("link", ""), "image": ""}
-                items.append(it)
-                targets.append((it, e, key))
+                item = {
+                    "title": title,
+                    "summary": re.sub(r"<[^>]+>", " ", e.get("summary", "") or "").strip(),
+                    "link": e.get("link", ""),
+                    "image": "",
+                }
+                items.append(item)
+                pending.append((item, e, key))
                 if len(items) >= limit:
                     break
         except Exception:
             pass
         news[name] = items
 
-    def _fill_image(pair):
-        it, entry, clean_title = pair
-        it["image"] = extract_article_image(entry, clean_title)
+    def _populate(task):
+        item, entry, clean_title = task
+        item["image"] = extract_article_image(entry, clean_title)
 
-    if targets:
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            list(pool.map(_fill_image, targets[:30]))
+    if pending:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            list(ex.map(_populate, pending[:30]))
+
     return news
 
 
-def summarize_news(news: dict) -> str:
-    raw = "\n".join(
-        f"[{src}] {it['title']}"
-        for src, items in news.items() for it in items
-    )
-    if not raw.strip():
-        return "뉴스를 가져오지 못했어요."
-
-    # 변경점: 클로드 API 키가 없어서 텍스트만 뽑아올 때도 무조건 각 섹션당 1개만 노출
-    if not os.getenv("ANTHROPIC_API_KEY"):
-        return "\n".join(
-            f"[{src}]\n• {items[0]['title']}"
-            for src, items in news.items() if items
-        )
-
+def _fetch_article_body_text(url: str) -> str:
+    """핵심 기사 1건의 본문 텍스트 추출 (og:description + <p> 본문 조합)"""
+    if not url or not url.startswith("http"):
+        return ""
     try:
-        import anthropic
-        client = anthropic.Anthropic()
-        msg = client.messages.create(
-            model=os.getenv("CLAUDE_MODEL", "claude-3-5-haiku-latest"),
-            max_tokens=1000,
-            messages=[{
-                "role": "user",
-                "content": (
-                    "아래는 최근 24시간 동안의 관련 뉴스 헤드라인입니다(남양넥스모, 자동차 부품, 현대차, 기아, AI·빅테크). "
-                    "다음 형식으로 한국어로 정리해 주세요.\n"
-                    "1) '[남양넥스모]' 섹션을 맨 위에 두고, 관련 기사가 없으면 '오늘 관련 기사 없음'이라고 한 줄만 쓰기\n"
-                    "2) 그다음 '[자동차 부품]', '[현대차·기아]', '[AI·빅테크]' 섹션을 순서대로 작성하되, 각 섹션별로 가장 핵심적인 기사를 **오직 1개씩만** 골라서 '• '로 시작하는 한 줄 요약으로 작성하기 (절대로 섹션당 2개 이상 작성하지 말 것)\n"
-                    "3) 웹 UI에 노출되므로 마크다운 기호(**, # 등)를 절대 사용하지 말고 순수 텍스트로만 작성할 것.\n"
-                    "4) 제목에 없는 내용은 추측하지 말고 사실만 쓰기. 다른 설명이나 인사말은 붙이지 않기.\n\n" + raw
-                ),
-            }],
-        )
-        return msg.content[0].text.strip()
-    except Exception as e:
-        return f"AI 뉴스 요약 중 오류가 발생했습니다: {e}"
+        resp = requests.get(url, headers=HTTP_HEADERS, timeout=6, allow_redirects=True)
+        if not resp.ok or not resp.text:
+            return ""
+        html_text = resp.text
+        chunks = []
+
+        for pat in (
+            r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']{20,})["\']',
+            r'<meta[^>]+content=["\']([^"\']{20,})["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']',
+        ):
+            m = re.search(pat, html_text[:30000], re.IGNORECASE)
+            if m:
+                desc = re.sub(r"\s+", " ", m.group(1)).strip()
+                if desc and "Google 뉴스" not in desc:
+                    chunks.append(desc)
+                    break
+
+        cleaned = re.sub(r"<(script|style|noscript|header|footer|nav|aside)[^>]*>.*?</\1>", " ", html_text, flags=re.IGNORECASE | re.DOTALL)
+        for p in re.findall(r"<p[^>]*>(.*?)</p>", cleaned, flags=re.IGNORECASE | re.DOTALL):
+            txt = re.sub(r"<[^>]+>", " ", p)
+            txt = re.sub(r"\s+", " ", txt).strip()
+            if len(txt) >= 35 and not any(bad in txt for bad in ("무단전재", "재배포 금지", "저작권자", "구독", "로그인")):
+                chunks.append(txt)
+            if sum(len(c) for c in chunks) > 1500:
+                break
+
+        return "\n".join(chunks)
+    except Exception:
+        return ""
+
+
+def _split_clean_sentences(text: str, max_count: int = 3) -> list[str]:
+    if not text:
+        return []
+    raw_sents = re.split(r"(?<=[.다요!?])\s+|\n+", text)
+    picked = []
+    seen = set()
+    for s in raw_sents:
+        s = re.sub(r"\s+", " ", s).strip(" •-·")
+        if len(s) < 22 or len(s) > 180:
+            continue
+        if s in seen or "Google 뉴스" in s:
+            continue
+        seen.add(s)
+        picked.append(s)
+        if len(picked) >= max_count:
+            break
+    return picked
+
+
+def build_featured_insight(news: dict) -> tuple[dict, str]:
+    """핵심 뉴스 중 가장 중요한 1건의 본문을 요약해 인사이트 카드 데이터 생성 (중복 제거)"""
+    pick_order = ["남양넥스모", "자동차 부품사", "자동차 생산기술", "자동차", "AI·제조 트렌드"]
+    chosen = None
+    chosen_cat = ""
+    for cat in pick_order:
+        items = news.get(cat) or []
+        if items:
+            chosen = items[0]
+            chosen_cat = cat
+            break
+
+    if not chosen:
+        empty_insight = {
+            "category": "",
+            "title": "오늘의 핵심 기사 없음",
+            "source": "",
+            "link": "",
+            "image": "",
+            "bullets": ["최근 48시간 내 수집된 주요 기사가 없습니다."],
+        }
+        return empty_insight, "오늘의 핵심 기사가 없습니다."
+
+    raw_title = chosen["title"]
+    clean_title, _, source = raw_title.rpartition(" - ")
+    if not clean_title:
+        clean_title, source = raw_title, ""
+
+    body_text = _fetch_article_body_text(chosen.get("link", ""))
+    fallback_text = chosen.get("summary", "")
+    source_text = body_text if len(body_text) >= 60 else fallback_text
+
+    bullets = []
+    if os.getenv("ANTHROPIC_API_KEY") and source_text:
+        try:
+            import anthropic
+            client = anthropic.Anthropic()
+            msg = client.messages.create(
+                model=os.getenv("CLAUDE_MODEL", "claude-3-5-haiku-latest"),
+                max_tokens=500,
+                messages=[{
+                    "role": "user",
+                    "content": (
+                        f"다음 자동차·부품 관련 기사 1건의 본문을 읽고, 자동차 부품사 생산기술팀 관점에서 "
+                        f"핵심 내용 3줄을 한국어로 간결하게 요약해 주세요.\n"
+                        f"- 각 줄은 '• '로 시작하는 순수 텍스트 (마크다운 **, # 금지)\n"
+                        f"- 본문에 없는 사실은 절대 추측하지 말 것\n\n"
+                        f"제목: {clean_title}\n본문:\n{source_text[:2000]}"
+                    ),
+                }],
+            )
+            lines = [ln.strip().lstrip("•-· ").strip() for ln in msg.content[0].text.strip().splitlines() if ln.strip()]
+            bullets = [ln for ln in lines if len(ln) >= 10][:3]
+        except Exception as e:
+            print(f"AI 핵심 기사 요약 오류: {e}")
+
+    if not bullets:
+        bullets = _split_clean_sentences(source_text, max_count=3)
+
+    if not bullets:
+        bullets = [
+            f"[{chosen_cat}] 분야의 오늘 가장 주목할 헤드라인입니다.",
+            "원문 링크를 통해 상세 수치와 업계 동향을 확인해 보세요.",
+        ]
+
+    insight = {
+        "category": chosen_cat,
+        "title": clean_title,
+        "source": source,
+        "link": chosen.get("link", ""),
+        "image": chosen.get("image", ""),
+        "bullets": bullets,
+    }
+    summary_text = f"[{chosen_cat}] {clean_title}\n" + "\n".join(f"• {b}" for b in bullets)
+    return insight, summary_text
 
 
 def send_telegram(text: str) -> None:
@@ -272,7 +421,16 @@ def send_telegram(text: str) -> None:
     r.raise_for_status()
 
 
-def write_data(weather: str, events: str, market: str, trends: str, summary: str, news: dict) -> None:
+def write_data(
+    weather: str,
+    events: str,
+    market: str,
+    market_series: list,
+    trends: str,
+    summary: str,
+    featured_insight: dict,
+    news: dict,
+) -> None:
     """앱(docs/index.html)이 읽는 data.json 생성"""
     def split(title: str):
         t, _, src = title.rpartition(" - ")
@@ -283,11 +441,15 @@ def write_data(weather: str, events: str, market: str, trends: str, summary: str
         "weather": weather,
         "events": events if os.getenv("PUBLISH_EVENTS") == "1" else None,
         "market": market,
+        "market_series": market_series,
         "trends": trends,
         "summary": summary,
+        "featured_insight": featured_insight,
         "news": {
-            k: [dict(zip(("title", "source"), split(it["title"])), link=it["link"], image=it.get("image", ""))
-                for it in v]
+            k: [
+                dict(zip(("title", "source"), split(it["title"])), link=it["link"], image=it.get("image", ""))
+                for it in v
+            ]
             for k, v in news.items()
         },
     }
@@ -298,28 +460,25 @@ def write_data(weather: str, events: str, market: str, trends: str, summary: str
 
 def main() -> None:
     weekday = "월화수목금토일"[NOW.weekday()]
-    
-    # 1. 데이터 수집
+
     weather = get_weather()
     events = get_events()
-    market = get_market_data()
+    market, market_series = get_market_data()
     trends = get_google_trends()
     news = get_news()
-    summary = summarize_news(news)
-    
-    # 2. 웹페이지용 JSON 데이터 쓰기
-    write_data(weather, events, market, trends, summary, news)
+    featured_insight, summary = build_featured_insight(news)
 
-    # 3. 텔레그램 메시지 조립 및 전송
+    write_data(weather, events, market, market_series, trends, summary, featured_insight, news)
+
     message = (
         f"☀️ {NOW:%Y.%m.%d}({weekday}) 아침 브리핑\n\n"
         f"🌤 날씨\n{weather}\n\n"
         f"📅 오늘 일정\n{events}\n\n"
         f"📈 증시 & 환율\n{market}\n\n"
-        f"🔍 인기 검색어\n{trends}\n\n"
-        f"📰 주요 뉴스 요약\n{summary}"
+        f"🔍 인기 검색어 TOP 5\n{trends}\n\n"
+        f"💡 오늘의 핵심 기사 요약\n{summary}"
     )
-    
+
     if os.getenv("DRY_RUN"):
         print(message)
     else:
