@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T11:42+09:00",
- "weather": "안산 현재 1.8°C · 오늘 강한 이슬비\n최저 -7° / 최고 2°\n강수확률 100%",
+ "updated": "2027-01-01T11:44+09:00",
+ "weather": "안산 현재 -8.2°C · 오늘 약한 눈\n최저 -10° / 최고 -4°\n강수확률 0%",
  "events": null,
- "market": "• 코스피: 5,177.80 (▼ -1.16%)\n• 나스닥: 24,729.82 (▼ -0.83%)\n• S&P 500: 7,331.44 (▼ -0.84%)\n• 원/달러 환율: 1,330.7원 (▲ +0.01%)",
+ "market": "• 코스피: 5,177.80 (▼ -1.16%)\n• 나스닥: 24,493.17 (▼ -0.96%)\n• S&P 500: 7,265.61 (▼ -0.90%)\n• 원/달러 환율: 1,333.6원 (▲ +0.23%)",
  "market_series": [
   {
    "key": "KOSPI",
@@ -68,131 +68,12 @@
    "label": "나스닥",
    "group": "US",
    "unit": "pt",
-   "price": 24729.82,
-   "change": -206.51,
-   "change_pct": -0.83,
+   "price": 24493.17,
+   "change": -236.65,
+   "change_pct": -0.96,
    "high_1m": 25187.15,
    "low_1m": 23106.43,
    "dates": [
-    "11/30",
-    "12/01",
-    "12/02",
-    "12/03",
-    "12/04",
-    "12/07",
-    "12/08",
-    "12/09",
-    "12/10",
-    "12/11",
-    "12/14",
-    "12/15",
-    "12/16",
-    "12/17",
-    "12/18",
-    "12/21",
-    "12/22",
-    "12/23",
-    "12/24",
-    "12/28",
-    "12/29",
-    "12/30"
-   ],
-   "closes": [
-    24479.21,
-    24800.05,
-    24689.01,
-    24773.02,
-    24186.78,
-    23826.04,
-    24026.11,
-    24063.38,
-    23334.34,
-    23587.96,
-    23308.75,
-    23106.43,
-    23448.5,
-    24420.18,
-    24888.18,
-    25017.28,
-    24745.98,
-    25028.96,
-    25187.15,
-    25090.63,
-    24936.33,
-    24729.82
-   ]
-  },
-  {
-   "key": "SP500",
-   "label": "S&P 500",
-   "group": "US",
-   "unit": "pt",
-   "price": 7331.44,
-   "change": -61.96,
-   "change_pct": -0.84,
-   "high_1m": 7430.93,
-   "low_1m": 6893.46,
-   "dates": [
-    "11/30",
-    "12/01",
-    "12/02",
-    "12/03",
-    "12/04",
-    "12/07",
-    "12/08",
-    "12/09",
-    "12/10",
-    "12/11",
-    "12/14",
-    "12/15",
-    "12/16",
-    "12/17",
-    "12/18",
-    "12/21",
-    "12/22",
-    "12/23",
-    "12/24",
-    "12/28",
-    "12/29",
-    "12/30"
-   ],
-   "closes": [
-    7344.73,
-    7404.2,
-    7401.26,
-    7405.98,
-    7297.07,
-    7222.54,
-    7257.08,
-    7258.07,
-    7046.57,
-    7066.17,
-    6984.58,
-    6893.46,
-    6974.08,
-    7196.6,
-    7301.33,
-    7349.16,
-    7318.07,
-    7378.44,
-    7430.93,
-    7418.97,
-    7393.4,
-    7331.44
-   ]
-  },
-  {
-   "key": "USDKRW",
-   "label": "원/달러 환율",
-   "group": "FX",
-   "unit": "원",
-   "price": 1330.68,
-   "change": 0.13,
-   "change_pct": 0.01,
-   "high_1m": 1353.2,
-   "low_1m": 1311.71,
-   "dates": [
-    "11/30",
     "12/01",
     "12/02",
     "12/03",
@@ -217,7 +98,124 @@
     "12/31"
    ],
    "closes": [
-    1331.47,
+    24800.05,
+    24689.01,
+    24773.02,
+    24186.78,
+    23826.04,
+    24026.11,
+    24063.38,
+    23334.34,
+    23587.96,
+    23308.75,
+    23106.43,
+    23448.5,
+    24420.18,
+    24888.18,
+    25017.28,
+    24745.98,
+    25028.96,
+    25187.15,
+    25090.63,
+    24936.33,
+    24729.82,
+    24493.17
+   ]
+  },
+  {
+   "key": "SP500",
+   "label": "S&P 500",
+   "group": "US",
+   "unit": "pt",
+   "price": 7265.61,
+   "change": -65.83,
+   "change_pct": -0.9,
+   "high_1m": 7430.93,
+   "low_1m": 6893.46,
+   "dates": [
+    "12/01",
+    "12/02",
+    "12/03",
+    "12/04",
+    "12/07",
+    "12/08",
+    "12/09",
+    "12/10",
+    "12/11",
+    "12/14",
+    "12/15",
+    "12/16",
+    "12/17",
+    "12/18",
+    "12/21",
+    "12/22",
+    "12/23",
+    "12/24",
+    "12/28",
+    "12/29",
+    "12/30",
+    "12/31"
+   ],
+   "closes": [
+    7404.2,
+    7401.26,
+    7405.98,
+    7297.07,
+    7222.54,
+    7257.08,
+    7258.07,
+    7046.57,
+    7066.17,
+    6984.58,
+    6893.46,
+    6974.08,
+    7196.6,
+    7301.33,
+    7349.16,
+    7318.07,
+    7378.44,
+    7430.93,
+    7418.97,
+    7393.4,
+    7331.44,
+    7265.61
+   ]
+  },
+  {
+   "key": "USDKRW",
+   "label": "원/달러 환율",
+   "group": "FX",
+   "unit": "원",
+   "price": 1333.61,
+   "change": 3.06,
+   "change_pct": 0.23,
+   "high_1m": 1353.2,
+   "low_1m": 1311.71,
+   "dates": [
+    "12/01",
+    "12/02",
+    "12/03",
+    "12/04",
+    "12/07",
+    "12/08",
+    "12/09",
+    "12/10",
+    "12/11",
+    "12/14",
+    "12/15",
+    "12/16",
+    "12/17",
+    "12/18",
+    "12/21",
+    "12/22",
+    "12/23",
+    "12/24",
+    "12/28",
+    "12/29",
+    "12/30",
+    "12/31"
+   ],
+   "closes": [
     1323.98,
     1327.48,
     1325.58,
@@ -239,176 +237,182 @@
     1333.25,
     1337.14,
     1330.55,
-    1330.68
+    1333.61
    ]
   }
  ],
- "trends": "1. 연휴 (1000+)\n2. 캄보디아 (500+)\n3. 차태현 (500+)\n4. 이상일 (100+)\n5. 굿파트너 (10000+)",
- "summary": "[자동차 부품사] [서울특별시 동대문구 공고 제2026-1863호] 답십리 자동차 부품상가 도시정비형 재개발정비사업 73-23 정비계획 및 도시관리계획(장안평 일대 지구단위계획 및 자동차부품 중앙상가 특별계획구역 세부개발계획) 변경(안)에 대한 공람공고\n• 서울 동대문구 장안평 일대의 도시재생활성화계획의 핵심 전략 거점인 동대문구 답십리 자동차부품상가의 재개발사업이 본격적으로 추진된다.\n• 동대문구(구청장 유덕열)는 답십리자동차부품상가 도시정비형 재개발사업 정비구역지정 고시에 따라 답십리동 952번지 일대 1만7914㎡ 부지에 최고높이 105m, 상한용적율 840%를 적용받은 7개 동, 최고 29층 규모의 주상복합 단지를 조성한다고 10일 밝혔다.\n• 이곳에는 603세대 공동주택과 판매시설 및 업무시설 등이 들어설 예정이다.",
+ "trends": "1. 김상환 (2000+)\n2. 여자 월드컵 (200+)\n3. 대구신문 (5000+)\n4. 용인반도체클러스터 (500+)\n5. 신춘문예 (100+)",
+ "summary": "[자동차 부품사] 트럼프, 캐나다산 자동차·부품 관세 35%로 인상… 무역 갈등 심화\n• 도널드 트럼프 미국 대통령이 캐나다에 대한 승용차 관세를 35%로 올리고, 자동차 부품에도 같은 세율을 부과하겠다고 발표하고 \"한국도 흑자국\"이라고 언급했습니다.\n• 트럼프 대통령은 외국산 수입품이 미국의 국가 안보를 위협한다고 판단될 경우 관세 부과 등으로 대응할 수 있도록 한 무역 확장법 232조를 근거로 포고문에 서명하며 이같이 밝혔습니다.",
  "featured_insight": {
   "category": "자동차 부품사",
-  "title": "[서울특별시 동대문구 공고 제2026-1863호] 답십리 자동차 부품상가 도시정비형 재개발정비사업 73-23 정비계획 및 도시관리계획(장안평 일대 지구단위계획 및 자동차부품 중앙상가 특별계획구역 세부개발계획) 변경(안)에 대한 공람공고",
-  "source": "한국도시환경헤럴드",
-  "link": "https://biz.heraldcorp.com/article/2419301",
-  "image": "",
+  "title": "트럼프, 캐나다산 자동차·부품 관세 35%로 인상… 무역 갈등 심화",
+  "source": "CEO Economy",
+  "link": "https://www.ytn.co.kr/_ln/0104_202701011134217974",
+  "image": "http://www.bing.com/th?id=ONUT.O9FVjqgiFstLqb4Ru0_cQw&pid=News",
   "bullets": [
-   "서울 동대문구 장안평 일대의 도시재생활성화계획의 핵심 전략 거점인 동대문구 답십리 자동차부품상가의 재개발사업이 본격적으로 추진된다.",
-   "동대문구(구청장 유덕열)는 답십리자동차부품상가 도시정비형 재개발사업 정비구역지정 고시에 따라 답십리동 952번지 일대 1만7914㎡ 부지에 최고높이 105m, 상한용적율 840%를 적용받은 7개 동, 최고 29층 규모의 주상복합 단지를 조성한다고 10일 밝혔다.",
-   "이곳에는 603세대 공동주택과 판매시설 및 업무시설 등이 들어설 예정이다."
+   "도널드 트럼프 미국 대통령이 캐나다에 대한 승용차 관세를 35%로 올리고, 자동차 부품에도 같은 세율을 부과하겠다고 발표하고 \"한국도 흑자국\"이라고 언급했습니다.",
+   "트럼프 대통령은 외국산 수입품이 미국의 국가 안보를 위협한다고 판단될 경우 관세 부과 등으로 대응할 수 있도록 한 무역 확장법 232조를 근거로 포고문에 서명하며 이같이 밝혔습니다."
   ]
  },
  "news": {
-  "남양넥스모": [],
+  "남양넥스모": [
+   {
+    "title": "“멈춤의 기술, 미래를 지배한다” 현대차·기아 ‘브레이크 테크 서밋’ 개최",
+    "source": "다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1meG9lcmpCSGNzdEc4Q2NNVDJYbkN1c19CUTYtRmp0UlpxY0g4MnFnNWFuQVR4eGYzdVlFZGlpc2w4MWlFM0s0dVIzeGQ?oc=5",
+    "image": ""
+   }
+  ],
   "자동차": [
    {
-    "title": "고객에게 필요한 차량 운영 서비스를 기획하다, 기아 PBV솔루션 직무 | TEAM HMG | 영상미디어 | 현대자동차그룹",
-    "source": "Hyundai Motor Group",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMElDeEI4em9NSXJKc0hFRGRMUm9rbXVMd2YzenJxMzJCZ2haX0N5NXduYnRkN2k0ai1vcXg3NmdSNVNPNHZlQTRJQWhOdmlrZVd3dTJmNnRUWXphNXUxRGN5ZzFDQnJ5U3diSlFtWGUyZlVBT1ZXM3ZpX0NqUGc1TEF3RU82Tk1SVlBNZTRPLVpOQ1hCUkE?oc=5",
-    "image": ""
+    "title": "작년에 살걸 그랬나…전기차 세제 혜택 193만원 줄고 하이브리드는 ‘0원’",
+    "source": "주간조선",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NZ0VTVEtmc254aVhRc2xvSV9scXZxOHZ0dUtXaVZKLVVFbWQyUUhTanNBbTJWZWNnYzJNSlZwUnFDYThRS3RFMDlPTVBZY3B3Z3JXUk9DcDVOV2EyY2VOeE9CaHhQVnBZYVJJ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.LYk76xXVKC8GBv0V69Vd9Q&pid=News"
    },
    {
-    "title": "中 전기차 경쟁력은 '412만원 싼 재료비'...현대차, '30%' 절감 나서",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZNEZJaHNySDBzdnNKYnJ0a2h0bWVUOUNhUTRJaGlRd0lWYVJkdG9UQ2FVZGppWHAtUTJEZzk3NFhDdmlPQk1vYUxYdW40SzhzMThDNl81VmdidS1U?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.ghpsc67hn6z5-4Bbjps4sg&pid=News"
-   },
-   {
-    "title": "겉은 유럽차, 속은 중국 기술… 유럽 완성차의 중국 생태계 역수입과 EU의 역내 조달 장벽",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZTk5rZkhfbzd3TWRPMHJzaktPeG9CTG1UYzN5MHhON2ZXV2w1d2doTHRpb1FaYlp3Z1gzZi1ubGZOSkU1X2FGamhZQTU?oc=5",
-    "image": ""
-   },
-   {
-    "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
+    "title": "전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료",
     "source": "연합뉴스",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBidWxTZDZFSzVlM214SERZQVd0ckVhMGdhWTZUREE5VXBRcUhZSDhtaHQ0Y1hTSDRFZXdMNTlOR2huTDlPRVlDSTV5a1RRS3lZUkxiME1feHFFMnfSAWBBVV95cUxPc20tNmJ0U1NkbFBVWlp1YUxwX2xfSjUyLXNfR3FCaVd2SVM3WVVHRFhCZ3ZudFBQODAzbzZoMlFVTnFTNlp6VEVoVWgtR3BzMjFaeGtTdlVUR05SV3J4UTE?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.kQbqDusRWuqowkTlvghbaQ&pid=News"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVanU0VDU0RjFIZUtqSXRYQVB1aHdUZWpMMVFud3lSdzBRdnA0dXBoQURHVG4wN3dyUklIenZrUEdaMnN0aUtSVHhLdjlaUnNtb1JIQmYwMk1rRGPSAWBBVV95cUxORmFRTERoaXFxejM4Vkphb0FGdjdFU1lOWk1yTUhpbEoyV3N4LUxZZW4wQ2s5cDd3aDdXa1BucVlKUlc1d1F1djFMSXpGUVRQWlRzeFRIY3Y4bHRzLXZ4cnc?oc=5",
+    "image": ""
    },
    {
-    "title": "현대차, 싱가포르 혁신센터 리더십 '전면 쇄신'…현지 'AI 최고 권위자'까지 영입",
+    "title": "현대차·기아, 미국 3분기 신차 등록서 12.2%로 포드 제치고 첫 3위 등극",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRlg0dU1vMkFqZzY5bmtwOWFJRGd2d3lzZ3hSbDJBd05NWXJEUGdLY0ZrQkhpbXJLN2tYbms0LWxkc0xhcm9lMGIydy1UQlpqMnVMQm1oMTZXY01TekloWG15UjVDb1R4ZVBwSnc5SUx1ZFFDbG9EeldPMkJPM3dSbmRn?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.YaPoK4yx53fU907BbK8jlg&pid=News"
+   },
+   {
+    "title": "[미리보는 CES 2027] 기아 '로봇'·벤츠 '로보택시'·BMW '전기 M3'…미래차 패권 경쟁",
     "source": "더구루",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sekQxMjU1WnZ2YkJPNElEMXZfbDZNS21RWUdnRHB0YXpPa0psSk9PR2Y0RV9KVDFwdXFoUEhhcUxMcDdEWXFsS1ByeVVKNWdGV291MnlycDlrR1llWVJRVXJvaw?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.8jKH5e1F9bSsXPksOX9Etw&pid=News"
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rNFdKbDlvSG9TT29GV0xVeWp1UDg1UFFpVllXUUYwQy1XS3BBRGlrWHoxYzRZX0xHUEVJb3QyOUVpSlMyWmtIWU5ma0pYTXVMdWRHMXN5U2pkbE9wUTVsbVNQeUFlUQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.ReYqG4LY1ygXfYvZPNPS9g&pid=News"
    },
    {
-    "title": "\"전기차 사면 260만원 준다\"…돈 뿌리는 중국 '파격 지원' [차이나 워치]",
-    "source": "한국경제",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kSmVHM0dxcmdoanJXeGxqX3U4NkM4SGxHYlpEZ1FGbnV0SktDNEtILXI2Y0Q4aEg2N0NHdEpVSUpBTXBYSVh4MEt4Yk1KdWdWcmxGUEFUb20ydw?oc=5",
-    "image": "http://www.bing.com/th?id=ORMS.4a7fbe0d56f7ac9c6ddbe51be93ae266&pid=News"
+    "title": "美 장벽에 中 추격…수출로 달려온 K-자동차, 성장 공식 바뀐다",
+    "source": "에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aNHlPdmVfNjc0Y0QwU3NDN0UzM3NUTXlxVFNwSmZaRnRRM0llTEJPMlVLdmFEQXVDazBLczI4MDd5OGRkQ0NTOHp1dmpaVUlWTTB5ZFBkdzJ1ZFBmZ2dTNk16QQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.gRwVFuVx6BxSPQJ3ftf9PQ&pid=News"
+   },
+   {
+    "title": "작년에 살 걸 그랬나…전기차 세금 혜택 193만원 줄고 하이브리드는 ‘0원’",
+    "source": "경기일보",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vaTU0QlBqNVIyMXNiT0NKMGZ6YmFuTEtIMnZ0UVZ2ME1VVEwyeWkxMFl6dldTYXE3Z0Fxa3pYOUZiODd3cjRDaEZpUUc4d2prR0o4RzhKN254MWM?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.7_PBQF0iF0hj0FDti3gfow&pid=News"
    }
   ],
   "자동차 부품사": [
    {
-    "title": "[서울특별시 동대문구 공고 제2026-1863호] 답십리 자동차 부품상가 도시정비형 재개발정비사업 73-23 정비계획 및 도시관리계획(장안평 일대 지구단위계획 및 자동차부품 중앙상가 특별계획구역 세부개발계획) 변경(안)에 대한 공람공고",
-    "source": "한국도시환경헤럴드",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWHZLem5CTW5ZUnRtZUZjU2pWLW9MWGkyOWdzZ0lKMlpjaU9KR255SWVTRmtzZkFRQVJsSm5xbVhaM3BFVkM0Y3B5el9KSm8yaGlUcGFFTjFTWGw1R0VNZ0RJYmxYUXNYT3VvZnN30gFwQVVfeXFMTl9vZkJvZnpNb3dEOUxJUm9VdXF6SUNaNDZCOGRfUlFqOVgxd1FTZTN2dk82ekxta1hJNHdGSGVWTTB3Tk4wOVhGMTljbEpYOG5FcXktN3otTzZZQ21fYW1xV3E5S3dvUUUtbm5FdXR2cA?oc=5",
-    "image": ""
+    "title": "트럼프, 캐나다산 자동차·부품 관세 35%로 인상… 무역 갈등 심화",
+    "source": "CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVZVX2lSUmFGNFVnYzRRb1ZhbU16OXVFdkhhQWZ1SlRPenlQZ2tNTzRqSVRYbWRnM0VVMExQU3gzYUZ5ZlNIRDdld0xwSFN5TUpROF9Hdk9ST3lpU1JiWmNvMzBETlFCRnJFVmFhN2w0eFZHU21UWS0wVHg5UnZ3aE5yZEptWEZTd3ZMaXFnSlVxQ3VMTGl5a1hzclktbUJXelZaZXkxcFZFUWZReEE?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.O9FVjqgiFstLqb4Ru0_cQw&pid=News"
    },
    {
-    "title": "폐차 알루미늄 100% 재활용…美, 전기모터 부품 제작",
-    "source": "에너지안전신문",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETzQzZS1IQ05tcGR6N010dF84V1JFOWE5cXpTMkE4eTR6N01DdXVJODlJdVVjOG1Ja1BaOWIwRVNZSUtUbDdIMFNXbC1TRUxCZ01tSjk4VnBScndGUkpvTXZfUnI?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.ZXPHUucsKDofzqcfCWEw4g&pid=News"
+    "title": "트럼프, 캐나다산 자동차 관세 25%서 35%로… 핵심 부품도 35%",
+    "source": "IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LSGZwb0FRSHpwbzBHdEhNLWY1SnZiaG5PUWtUM0pySzd6V1ZNX3lrQXVDWnpJa2p5RlR1dF80czNvbXpPYXB0QVBEdWhkTlMtZG51ek9iTkpBTTNjUUlGbXFpNFh5OV91cGZyU0RYTV_SAXRBVV95cUxOa0hBV1VGZWd6WnFtdUxTdks1STctVjA5R1B2ZGRDX3U3TFhrempMN3RvQXIwcDIxTndwYjNGWktRa0h2NVNhWjR5VVdwMjdrMlVLVEljWDJMZDhmSVJoMFFtb0ZLU1hMa3NQY2pxODhLUWc2Nw?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.O9FVjqgiFstLqb4Ru0_cQw&pid=News"
    },
    {
-    "title": "LG전자, 전장부품 넘어 AI로 차량 기능 통합…‘온스파이어’ 첫선",
-    "source": "더트래커",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yMzg1MDFkWXJSVFVPbVpHV3NyeEpUX0c2RHRuY3hQXy1iRjRlUXRNcHdCUGlqd3YwN01PUmw0TWUyR1pmVkNRVjBQTzU5NWNxN09EQmtaNTY?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.KABzdyoRSo95M5wsCO3EUw&pid=News"
+    "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…美 공장 지으면 10%로 낮춘다",
+    "source": "한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQUN2TTZHTlZQcE1ndU1WSVQ3cEpmYWxCRDZmTlpwanRUUHE4aVNILUtPcTVlVUJrVWw0YmJiY2hISDh1VU9oa3VEQ29CbS1XOGw1OW45Vy1wQQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.O9FVjqgiFstLqb4Ru0_cQw&pid=News"
    },
    {
-    "title": "현대차 ‘수원하이테크센터’ 로봇이 부품 나르고 데이터로 결함 잡고",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GR3cwY19INDJtdTBLaExhUmpfdlpfdHJEUHNtNkpJalpqLVZHQVo4dEN4ZHJrQXduUWEwckZrY2hNMDVTNjVaRWlPcjY0LWt3VFlaQ2VJZ0lCMjdGQmhaWE1rSjBjMS1FeGM0RWRLd2JBQQ?oc=5",
-    "image": ""
+    "title": "트럼프, 캐나다산 자동차·부품에 35% 관세 부과",
+    "source": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sei1oZ1NSeEh0S0RmVkY2SGdwRXY4eElvQ3NLYjlITHdGZXJ3VUFZOFVENWVwYThQdVpTaVREakstUmVjd3ZLQUNiam5SNWU3R0Nyc1FGSTlBNlRERFZlN19rMmhybW1Fa3c?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.O9FVjqgiFstLqb4Ru0_cQw&pid=News"
    },
    {
-    "title": "램프 떼고 로봇 손 잡는다···백철승의 현대모비스 '大개조'",
-    "source": "서울파이낸스",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RYm0wYktOYXF2aE95NklvU1RndE1KdWtTNUQ3UlNjcGx6b3hlZWQxekZXN0JIQU9XU3JqN0J6NE9MZGoyc0c2MnVuNWY4enp0bDNHUmVGMEYwT3RRdlVUX1dSNkVhMXFLZHc?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.uJxy4WmlSDuhzzZQ-V3SYg&pid=News"
+    "title": "트럼프, 캐나다산 자동차·부품 관세 35%로 올리기로",
+    "source": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GeEQ1NDJSOU10aWR2VDAyNXRBTUNNTnZjeGlSeG1PY3FwS2xGRUhHNlE0NExlajZjY3d5S09qaTdWbHI1MXlEQW1sbw?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.HUk-C1i9ZkzwgxgB0yZs0Q&pid=News"
    },
    {
-    "title": "美 관세·中 경쟁 심화…자동차 부품株, 내년 '옥석 가리기' 본격화",
-    "source": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40V09nU2NBUlN2eHNqSWhDbmdxSl91Y1JCamFoYzBzWHZyU091ODE2MGJySy1OaHZJNG52LWNXVEN2VHBYdjdSR0h4WDJReXR6SjBPRlRLSlhVVXZKel96ddIBeEFVX3lxTFBBMXNqckxIeDNrOWY4RUV3MFlQdHpONjZ5QUxMN0M3OHVMRUZrbnQ4TjhjWS1qYnRBdzBPc3k3WlZoYWhTNFktOF9jc0J4RWo5VVc1NkJOWUpBV0NPbm1XLWR3Q3RRN3FsVlhyZklLRUhJc2JhYnlOeA?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.vW_vMMTj1Ggo8tI5x2-igA&pid=News"
+    "title": "[굿모닝! 이 법안] 자동차 부품기업의 로봇산업 전환 지원법 대기 중",
+    "source": "굿모닝경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rcW5FeW52NEd1OV9nbmhRbFNuWkZaUzNjbnV6ZlJwRHF5TGdtNXBXclF6VkdzLU5ackg5YTMxSHg4TlBUeTdxR3N6VnI0U3FtTUpEaHZlR3VkRndCZ1J2dEpQejZoVjE0a0x2Tg?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.w9aTwqugY6_CYfpqVYpy_A&pid=News"
    }
   ],
   "자동차 생산기술": [
    {
-    "title": "현대차·기아, 스마트 팩토리 혁신 제조 공유 ‘이포레스트 테크데이 2024’ 개최",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwaUc4RU5JdXBUY0hNekJ1MzZrTzNkY0doZ1Bvd3BsLWVjS0VJLWpPOEVSTjlneUdWZGx1Z29xc3JTU1plN2VzejJXQzFXYzNlSGxEZllzUlNqSk9GcFE?oc=5",
+    "title": "“로봇 노동자 때문에”…현대차 노조 파업에 외신이 주목하는 이유 [잇슈 머니]",
+    "source": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvSkM2ejFsQWZPMlV2RjZ0bkxuZFIxYTBiWlVWcWk4Ql92ZFNoUjJkS0RaNlU4Q1V3cnFzV3Izd1N2cVpUNnhFVFNXN0dzM05TV1VMSEU5Z280V2liVEFMS1hmWFdKeFNOZTNDTVp3?oc=5",
     "image": ""
+   },
+   {
+    "title": "현대차그룹, 물류센터 넘어 집 앞까지…로봇 사업 영토 확장",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcV9tbDRYTVltYThyZWZwbm1wQTRjUVZlTEU1aWZWWUltZWZkMjRidEZzVEJJSHlMLXJHN012RG5Iek5CXzV0V1YtbkpHclQyV0twQTh0SUxrZnhBQTlVVFdtQ2NBcm14OHBLVXA5U2NsZ2s5RkxyRnB5VnVvYnZvM3JocG0?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.hQungGpHIt9TVTNSKUyTFg&pid=News"
+   },
+   {
+    "title": "테슬라, 3세대 옵티머스 공개…전기차 넘어 AI 로봇 사업 가속",
+    "source": "산경투데이",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMMkYtT3M4djJ1MFRmSE90M3NRVWp6bGV5dFdwbldLZDhxTnZYcDRld2MtVnM3TTViWkVpOGJsN2VOZWM0Zmh2WXJTbUJpNDRwMmtZM2Zfa3FQR1B3WnJOV2xCRmNZWWtmNHk1cHpwTkvSAXRBVV95cUxQQm9PVlY1Ym1mQ3prR0t3cy1oeHI2NzFUaU1kUXgxeHVXR05MNklvYzRLMzRQWnluZDBNVnFjVC1ueU5PYmVtNVV6Z1ltQjU3OVFxZzlOY1FINGhhU2Z4aUZwemc4SDNsNjlTamV0ZS1majhSMw?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.x7rBqV_ZrHef_pbCHZ3KWw&pid=News"
+   },
+   {
+    "title": "현대차 ‘수원하이테크센터’ 로봇이 부품 나르고 데이터로 결함 잡고",
+    "source": "다나와 자동차",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUGhfb1FfT192T2FRalRhOWVCMUJoaTRtcW1TaTRUVmJObTgydjVCV3I0c2lZN0ZOcUxULTJabm0taWU3Y1VsSUJUc0FvTTNqOWR3OGM1cllKNzVJS21DcjJSTTN5YkxKWE9XbloxTVRjX3JOZm83WGZxbE1DeUF1Q0xaNmlJa1F4T3RGVmpla0gzc1dqRVlyRC1YTVlBeHNBdlRMUDNKbTlrY2NHNDRzOXk5bE5wVjNPbk1nSkFR?oc=5",
+    "image": ""
+   },
+   {
+    "title": "테슬라 ‘옵티머스 3세대’ 공개…완성차업계 휴머노이드 시장 각축전",
+    "source": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRMThEa3I0b0g1UHRXU1VLbFJSSEtpTGp3SkMydndzNlBwV3hMaGZWOHctdnBKZlNvVmNjaWJlX0ZSdU9FZllYNU9KSHFJZ2JhRzROSQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.x7rBqV_ZrHef_pbCHZ3KWw&pid=News"
    },
    {
     "title": "[ET단상] 중국발 전기차·로봇 공세, 정부 지원책 시급",
     "source": "전자신문",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54eEZaMFRuak5pSXNPYnllU2ZBQVp2dUF6eEZia05WZ1FXWjFQcHo4VzlkQWc4N2dpMzdfaVNxcFBGUllzV050a1h5eGRQUQ?oc=5",
     "image": "http://www.bing.com/th?id=ONUT.BOA-MduY4KoyewojHvFp-g&pid=News"
-   },
-   {
-    "title": "공장 밖으로 나온 현대차그룹 로봇···물류·배송으로 보폭 확장",
-    "source": "뉴스웨이",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GRU0ybW1ERXAtakp4T2hIeVVST3dwOTA2Z0JJSkYyWTQ2c3hVWk03V1NwZzNHRFA1WHd5a0lFaklDRnRLMWphY1FpY01CcFNGSGNMbVZ2WG1USGxSb3FsNHI2VHVSOHhEWmc?oc=5",
-    "image": ""
-   },
-   {
-    "title": "'로봇이 로봇 만든다'…현대차그룹 보스턴다이나믹스, 생산라인 자동화 추진",
-    "source": "뉴시스",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQzV3YkhRbmNCOVh6MExmQW9XUkRkbWpibHBSQmNTZzgzc2g0ZWtUWGlPWHJHYURvS2pvSUQ5TnF2VC1XQjRxaTN4eVRQYUxMYkN1U0FINVF5ZTFEckEwR9IBeEFVX3lxTE9kaGNRQ2VuUnAzdk00YUFhSGlQZl9uUzNtUUludVpPS2V3TWtjQzZmUkFtVmRFRmg2WXlaZW5pSGJwMllJdk53aFUtVGJPVXN5b2Z4dkotYzJBLXpfTnNFRlY4MjBrbDQyRnZCcjZVeDl6SFZRbnBxMA?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.GDiGRUIegURmrub7xukURw&pid=News"
-   },
-   {
-    "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
-    "source": "지디넷코리아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92c29GeFRHbTdwSHFNU0xwLW5zTm53YmFvRTM0WmlyVlh1RXBPaFNOQTNIRnZ6Q1R2RDJ2bTJWWlZ5Mm9xcjlWWTh1QWh3SEdFMzg3RmtR?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.Tcx99SjtfljWWSSxPw_QBg&pid=News"
-   },
-   {
-    "title": "[모닝 리포트] \"로봇·조선株 실적 눈높이 쑥…STX엔진 내년 영업익 전망 8%↑\"",
-    "source": "뉴스핌",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82X3o5RkxyZ2hDTGNDZWt0Z3JobXRvVnZqSVFVOE9uc2pfWWt2YlRGemJoVnpRQ2pMNl91b0lBZzBhNEVlMHJyWG16cWNfSzZhSWp0aV9mVkM3T004?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.Vpk3N8UVDXy6DPGiDsgrQA&pid=News"
    }
   ],
   "AI·제조 트렌드": [
    {
-    "title": "2027년 국내생산세액공제 신설·지방 R&D 세제 우대… 제조 AI·피지컬 AI 실증 본격화",
-    "source": "기계신문",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MV05BUko2a3hrelVhcEd4MUoyWHBiZU1IblBveUlDVVhHNlVSdnRhVHhTelZqR194R0xhLXE0VndMc1YxZW5YQVVEMEE0VndmWDZBQk5RVmc1Ym1uSEN1YnN2ZGRNdw?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.CtqPAdK8hEYhtNzcjHVzfw&pid=News"
-   },
-   {
-    "title": "이젬코, 화장품 스마트공장 구축·AI 활용 방안 제시",
-    "source": "코스모닝",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlcWh3bGVkOGQzOGJGMGtpR05RNzVlNFdIZE5Vd0xEZjhfekFmcmZlbFkwRVlKOG9PeFhXdEtyTHo0cWZiREZKQVFzUklTNzM5UXB3b2dKNFhqdzdiWFpYMXlHZw?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.0HzmGPdDQHsXjuNXauLOTQ&pid=News"
-   },
-   {
-    "title": "전국 1370여 산업단지 AI 전환 본격화…정부·기관·대학, 제조 AI 혁신에 힘 모은다",
-    "source": "인공지능신문",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YQVhveEh3ZjRNVlgwaUM2MkROSmZNd19PbWxrYlJTbjljaU9jRmhKcU9VVFNqWWx3LUdybFhXLTJOcEJfOGhYU2JKWDRDVWxtdGlHYWFSMl9zbUdidWJORm9DbERSazA?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.IJFn0RSf_EB8Yu2mmaVnAQ&pid=News"
-   },
-   {
-    "title": "BMW, 차세대 휴머노이드 로봇 피겨 03 미국 공장 투입… 물류 자동화 가속",
-    "source": "다나와 자동차",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0oyZmVPTmY3cklwOHZ0UUY0MHl3SXdrTXN2dk56UkVOUWxabE10di1JTm5LV3BmdjBhVkdQaUNteElzUHhJazI2RVhSMWs5X3JNS0FVeHhQNG85cThMbHlZdERpZE9HMTItNkRIZ2t0dWM2YXpyUUNRSU5ZVUR4RWhhMVJXbWJEMDM5TWhUSmk2dldadGl4eGpCeTV0UjhmV2w5ZQ?oc=5",
+    "title": "[전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시장…상용화 선두는 물류, 휴머노이드는 검증 중",
+    "source": "글로벌이코노믹",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWTFSWElzZ3piSGVDU3lGZ3M3dzEwXzIzeXhWelRFRndxTlQ2X0IyWHJ6RG5zNXcySFBVWDZPUjRBM2gxb203ekNnN1g4WkEtdVlOUUt3RFlOS1Zoai12a3VsdmgxRllHRFlYb0sxd2hITF9Pc2NMbDNBMURxbWdvTHR3?oc=5",
     "image": ""
    },
    {
-    "title": "中휴머노이드, '양산 5000대' 시대…공장 넘어 유치원·요양원으로",
-    "source": "이데일리",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEJsVzgxQ1FGUjdGLXZYSi1SWVFhWWlwQVFuZlNvZEJIMHBxN2lxSExjaVMybjdBNlVFbUpLckJqYTNVM1kxUk1fYkxtLWZhUFJKYkgyWE1EODJJdEJpMWFSYU9VdFlod2tuTWdBbWI1MkhCQk1ROFFhdUZobEpNXw?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.rffP4hEfGSppA3gDxnjUMQ&pid=News"
+    "title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까",
+    "source": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3B5XzlwU1UzaFJ3cWFjdFRaMFlueVlnam95anhFT0JMR0x5NDdYZm5KRnlYWm9rOTdlcWlQaXcyUWYxTldBZktGdUg4bzVHeWpBeEhOYzdLdWlDdGlsQ3lnS3VKOG1hU0REVEhYUTdiR2tYSnE2YkIwTTV2VWhOTC1NVQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.CGj2JZEH8_hSw1buQc5mOQ&pid=News"
    },
    {
-    "title": "중기부, 제조 피지컬AI 전환 등 돕는다…소상공인 산재보험·대출이자 지원",
-    "source": "머니투데이",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zaHNJdUw2VnQ1X3JYVU9UNjVEYjB4ZmR2WTR0d3Nxa3hHM1J2cG5uNUxRSmdQMDFGRWNUdVBHNGxLeFMwRl80NEFOalo4NHhVcWdTazhzd2l0Z1Jfam0xb0RBR3VHY2xta2dz0gFwQVVfeXFMTjlUbFNYOEZnYmVXdU5BNU81QlVlczhjTnJENWVMMzU5eWFUckxoVEV2RTkyZFJFNUF4aV9Ka3hkWjhyMjZzTm51YmoxdnpyRWc3VFRTdXhQeXBDSHNOeHBGakR1Vkx5TFBJM1dtVVYySg?oc=5",
-    "image": "http://www.bing.com/th?id=ONUT.jo3Bj9nRXkDVOoQn-XPoLA&pid=News"
+    "title": "K휴머노이드, 美中 ‘로봇 패권’ 격파 나선다",
+    "source": "동아일보",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnRExlWWxoUnp5OGpBX1lIY2dnM2xVd0VoWXNIQjY0cUNQS09PWE41cWVMdkRVMVVDVC02MHpHa3BZUndSeFdpblRDTmVKc2VjNFQtNVdQZzhBUlJ0SjV3X3Jpc1BIOTUzNkJuamhYcF9yQk8wSFg3OXVOeTZtUdIBZkFVX3lxTE5TVGM0c1FWeXpVMk9XSU1WZWJKS1lIUmtLV0toRFhfakNnU25EMktuNnhWWUdDVEc1SnFFeVlhSGxvVEZQeEJ6X1EzaDMwZE1McVpDYWlEOU1kZzRORnNGSjBTMk1fZw?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.g19y_ioFMsAT4T8DlIVTIQ&pid=News"
+   },
+   {
+    "title": "피지컬 AI가 여는 '정미년' 새해 …2027 로봇 산업 주요 트렌드",
+    "source": "로봇신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDRWdlcnJKMV9QV01NcVpqNEt0VDN0eW9UcmZHLThXcjVNUmZCT2RxcHhKcUVnUjFZSzR5R2NkN1J5YU5nUk0xcENJYW1UdkZWLU5vVl9oQTBMVUlsajQ3Xy1FTXBqQVE3SGRjQQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.7rFBfs0ZpaJQhXrKKl2N2w&pid=News"
+   },
+   {
+    "title": "\"위험·유해 공정에 피지컬AI 투입\"…실증해 본다[새해 달라지는 것]",
+    "source": "뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UaEhpY2s0a2lyLTgtWTJhS1JQc1B3X3B1M0ZCemxyNzB5bWc2WW5GR3B2dk9LSkpOWGMtbnU2cGt2V1BKaldBcjcyZDVJakZXQldnSS1NbjVEUTdZelJtatIBeEFVX3lxTE5uZmxSX19kV3AwWkNsb0hBcTAxOFM3Slg2ZWpOWXBNN3RKaGNJNjJTX3BwQ01BNWdPYVdXTXJmMExGZVUxV1RhdnEzRElIakgwQy0wck1qZ3NBN2hQUGFtY1FRblM4MXc0dXI2LVRZbHpqUml4eW1IYQ?oc=5",
+    "image": "http://www.bing.com/th?id=ONUT.L2mPuv0ziF_8iDi-kybosQ&pid=News"
+   },
+   {
+    "title": "24시간 공장 앞당기는 휴머노이드…로봇값보다 비싼 ‘현장 적응’",
+    "source": ":: 위즈경제 ::",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CUHVzcUMtXzMybUR5THp6QzA0Q3F3aHJIQUhGZzVVZUJ6RFRYZWxPN1Z5cVlMeUV3SFFHbU9yNXRiR2NucEEyQXR2NFVrMHUxY2xEdQ?oc=5",
+    "image": ""
    }
   ]
  }
